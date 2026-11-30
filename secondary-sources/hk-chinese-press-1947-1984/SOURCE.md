@@ -23,7 +23,7 @@ See the leads under each item in the primary folder.
 
 ### press-archives-16: 英代辦嘉維接獲中共照會 拆除九龍城砦房屋中共表示不能同意
 
-- **Status:** Read on 2026-11-18; a checker checked a sample of the facts on 2026-11-19.
+- **Status:** Read on 2026-11-18; a checker checked a sample of the facts on 2026-11-19. A second checker checked all 8 facts against the scans on 2026-11-27 and fixed 2.
 - **Citation:** Wah Kiu Yat Po (華僑日報), 「英代辦嘉維接獲中共照會 拆除九龍城砦房屋中共表示不能同意 英外交部發言人拒作任何評論」 (法新社倫敦十七日電 and 新華社), 18 January 1963, front page, archive.org item NPWK19630118, leaf n0, https://archive.org/details/NPWK19630118/page/n0
 - **Class:** primary (A wire report made at the time (1963). It belongs in primary-sources/. The narration is kind secondary; the words of the Chinese note that the report quotes are kind primary.)
 - **Date of the record:** 1963-01-18

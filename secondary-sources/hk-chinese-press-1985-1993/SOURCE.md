@@ -48,7 +48,7 @@ See the leads under each item in the primary folder.
 
 ### top-services-3: 城寨供水商晤清拆委員要求每口井賠償廿萬元答應繼續供水直至城寨居民全部遷出為止目前區內有水井六十口清拆委會明討論 (大公報 1987-06-19)
 
-- **Status:** Read on 2026-11-17; a checker checked a sample of the facts on 2026-11-19.
+- **Status:** Read on 2026-11-17; a checker checked a sample of the facts on 2026-11-19. A second checker checked all 19 facts against the scans on 2026-11-27 and fixed 2.
 - **Citation:** 大公報 (Ta Kung Pao), 「城寨供水商晤清拆委員 要求每口井賠償廿萬元 答應繼續供水直至城寨居民全部遷出 目前區內有水井六十口」, 19 June 1987, 港聞 page; and 蕭錦行, 「擔水婆與供水商」 (特稿), same issue, 港聞・文教 第七版; archive.org item NPTKP19870619, leaf n6, https://archive.org/details/NPTKP19870619/page/n6
 - **Class:** primary (A news report made the day after the visit (1987), with a reporter's feature of the same day. The feature's history of the 1950s-60s is secondary, and the facts from it are marked so. The item belongs in primary-sources/.)
 - **Date of the record:** 1987-06-19
@@ -56,14 +56,14 @@ See the leads under each item in the primary folder.
 
 | Page | Fact | Words in the source |
 |---|---|---|
-| NPTKP19870619, leaf n6, left half (港聞・文教, 第七版), top left: 特稿 by 本報記者 蕭錦行 | In the early years of Hong Kong the City had only some tens of single-storey houses and wooden huts, and the people dug wells. | "九龍城寨只有數十戶平房及木屋" (The Walled City had only a few tens of single-storey houses and wooden huts.) |
+| NPTKP19870619, leaf n6, left half (港聞・文教, 第七版), top left: 特稿 by 本報記者 蕭錦行 | In the early years of Hong Kong the City had only some tens of single-storey houses and wooden huts, and the people dug wells. | "九龍城寨只有數十户平房及木屋" (The Walled City had only a few tens of single-storey houses and wooden huts.) |
 | NPTKP19870619, leaf n6, left half (港聞・文教, 第七版), top left: 特稿 by 本報記者 蕭錦行 | In the early 1950s the old big wells were not enough. People sometimes queued for water, or used water from the hill streams nearby. | "居民有時須排隊輪候食水，或使用附近的山坑水" (Residents sometimes had to queue for water, or use water from nearby hill streams.) |
 | NPTKP19870619, leaf n6, left half (港聞・文教, 第七版), top left: 特稿 by 本報記者 蕭錦行 | Some residents paid others to carry water for them. These carriers were mostly women, called 擔水婆 (water-carrying women), the first water suppliers of the City. | "這班靠勞力代人擔水的人主要是女性" (These people who carried water for others by their labour were mainly women.) |
 | NPTKP19870619, leaf n6, left half (港聞・文教, 第七版), top left: 特稿 by 本報記者 蕭錦行 | In the 1960s multi-storey buildings appeared, and residents had deep wells drilled. | "居民便委託專人鑽探深水井" (Residents then engaged specialists to drill deep wells.) |
 
 ### top-services-17: 房署續登記城寨居民 (大公報 1987-01-21)
 
-- **Status:** Read on 2026-11-17; a checker checked a sample of the facts on 2026-11-19.
+- **Status:** Read on 2026-11-17; a checker checked a sample of the facts on 2026-11-19. A second checker checked all 19 facts against the scans on 2026-11-27 and fixed 2.
 - **Citation:** Ta Kung Pao (大公報), 「房署續登記城寨居民」, 21 January 1987; and, on the same page, 本報記者 蕭錦行, 「城砦屋契考起專家」 (特稿), archive.org item NPTKP19870121, leaf n3, https://archive.org/details/NPTKP19870121/page/n3
 - **Class:** primary (A Hong Kong daily newspaper report printed the day after the events it reports. It belongs in primary-sources/.)
 - **Date of the record:** 1987-01-21
@@ -71,7 +71,7 @@ See the leads under each item in the primary folder.
 
 | Page | Fact | Words in the source |
 |---|---|---|
-| NPTKP19870121, leaf n3 (港聞 page), right half, middle (特稿 by 蕭錦行) | In the rest of Hong Kong an owner registered a sale at the Land Office (田土廳) of the Registrar General's Department (註冊總署). The City had not been Crown land, so no sale of a building in the City was registered there. This is the reporter's background text in the feature; it gives no speaker. | "所有的樓宇交易均無需向田土廳登記" (No building transactions had to be registered with the Land Office.) |
+| NPTKP19870121, leaf n3 (港聞 page), right half, middle (特稿 by 蕭錦行) | In the rest of Hong Kong an owner registered a sale at the Land Office (田土廳) of the Registrar General's Department (註冊總署). The City had not been Crown land, so sales of buildings in the City did not need to be registered there. This is the reporter's background text in the feature; it gives no speaker. | "所有的樓宇交易均無需向田土廳登記" (No building transactions had to be registered with the Land Office.) |
 | NPTKP19870121, leaf n3 (港聞 page), right half, middle (特稿 by 蕭錦行) | The paper says that a red deed was a land deed that the Empress Dowager Cixi (慈禧太后) gave herself, and that Hong Kong had only a few. White deeds came from officials of the rank of the Viceroy of Liangguang (兩廣總督); some ancestral halls (祠堂) still held them. | "現時本港仍有一些祠堂的地契是「白契」" (Some ancestral halls in Hong Kong still hold 'white deeds' as land deeds.) |
 
 ### zh-press-16: 百五十名機動部隊封鎖現場清拆和平進行僅有輕微衝突士多東主拒遷警員合力拋走 / 九龍城砦百年滄桑
@@ -93,7 +93,7 @@ See the leads under each item in the primary folder.
 
 ### lead-l0215-2: 訂出補償方法料星期三財委會通過 清拆補償逾27億元 城寨坊會暫不評論
 
-- **Status:** Read on 2026-11-21; a checker checked a sample of the facts on 2026-11-21.
+- **Status:** Read on 2026-11-21; a checker checked a sample of the facts on 2026-11-21. A second checker checked all 13 facts against the scans on 2026-11-27 and fixed 4.
 - **Citation:** Wah Kiu Yat Po (華僑日報), 「訂出補償方法料星期三財委會通過」「清拆補償逾27億元」「城寨坊會暫不評論」 (特訊, initial 慕), 6 December 1987, 第五張第二頁 (本港新聞), archive.org item NPWK19871206, leaf n17, https://archive.org/details/NPWK19871206/page/n17
 - **Class:** primary (A news report of the time on the compensation plan before the Finance Committee meeting.)
 - **Date of the record:** 1987-12-06

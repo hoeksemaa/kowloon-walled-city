@@ -36,7 +36,7 @@ See the leads under each item in the primary folder.
 
 ### top-china-4: 香港工商日報 1948-01-16
 
-- **Status:** Partly read on 2026-11-18; a checker checked a sample of the facts on 2026-11-20. An earlier run of this chunk fetched the full-size images of leaves n0 and n4 on 2026-11-18. On 2026-11-20 I read, from cropped and enlarged images, the front-page lead (with the statement of Vice Minister 葉公超) and the article on the talks of the European Department. The print is heavy and some columns are blotted. Not read: the front-page item 對九龍城拆屋損失由英方賠償 and the City items on leaf n4 (寶安縣長, 城內居民) that the OCR headlines name.
+- **Status:** Partly read on 2026-11-18; a checker checked a sample of the facts on 2026-11-20. An earlier run of this chunk fetched the full-size images of leaves n0 and n4 on 2026-11-18. On 2026-11-20 I read, from cropped and enlarged images, the front-page lead (with the statement of Vice Minister 葉公超) and the article on the talks of the European Department. The print is heavy and some columns are blotted. Not read: the front-page item 對九龍城拆屋損失由英方賠償 and the City items on leaf n4 (寶安縣長, 城內居民) that the OCR headlines name. A second checker checked all 6 facts against the scans on 2026-11-27 and fixed 2.
 - **Citation:** Kung Sheung Daily News (工商日報), Hong Kong, 16 Jan 1948, front page: 「我對九龍事件所提抗議 英方迄未答覆 王外長施諦文再度磋商 據傳雙方意見業已接近」 and 「外部歐洲司長與英參贊會談」. Internet Archive item NPKS19480116, https://archive.org/details/NPKS19480116
 - **Class:** primary (A Hong Kong newspaper of the time, printing Central News Agency dispatches from Nanjing of 15 Jan 1948. The Vice Minister's account of 1898-1899 is background history.)
 - **Date of the record:** 1948-01-16 (dispatches of 1948-01-15)
@@ -44,8 +44,8 @@ See the leads under each item in the primary folder.
 
 | Page | Fact | Words in the source |
 |---|---|---|
-| Kung Sheung Daily News (工商日報), 16 Jan 1948, archive.org NPKS19480116, leaf n0 (第一張第一頁), lead 「我對九龍事件所提抗議 英方迄未答覆」 | Vice Foreign Minister 葉公超 said that Kowloon was divided into an inner city and an outer city, and that the lease to Britain was made in 1898. | "外交部次長葉公超，對九龍事件談稱：九龍分內城外城兩區" (Vice Foreign Minister 葉公超 said of the Kowloon incident: Kowloon is divided into inner city and outer city areas) |
-| Kung Sheung Daily News (工商日報), 16 Jan 1948, archive.org NPKS19480116, leaf n0 (第一張第一頁), lead 「我對九龍事件所提抗議 英方迄未答覆」 | INFERRED: 葉公超 said that when Britain extended its lease, the local people resisted, killed more than 40 British soldiers, and had their own dead; and that under the old treaty the administration was China's. | "曾打死英兵四十餘名，我亦有死傷" (killed more than forty British soldiers; we also had dead and wounded) |
+| Kung Sheung Daily News (工商日報), 16 Jan 1948, archive.org NPKS19480116, leaf n0 (第一張第一頁), lead 「我對九龍事件所提抗議 英方迄未答覆」 | Vice Foreign Minister 葉公超 said that Kowloon was divided into an inner city and an outer city; the outer city, by the sea, had been leased to Britain, and in 1898 Britain asked to extend the leased land. | "外交部次長葉公超，對九龍事件談稱：九龍分內城外城兩區" (Vice Foreign Minister 葉公超 said of the Kowloon incident: Kowloon is divided into inner city and outer city areas) |
+| Kung Sheung Daily News (工商日報), 16 Jan 1948, archive.org NPKS19480116, leaf n0 (第一張第一頁), lead 「我對九龍事件所提抗議 英方迄未答覆」 | 葉公超 said that in 1899, when Britain again asked to extend its lease and brought four warships to threaten the old city of Kowloon, the Chinese local official left, but the people resisted, killed more than 40 British soldiers, and had dead and wounded of their own; and that by the treaty the administration of the old city was China's. | "曾打死英兵四十餘名，我亦有死傷" (killed more than forty British soldiers; we also had dead and wounded) |
 
 ### top-china-12: 對九龍城事件 時昭瀛發表談話 對事件真象有所說明 外部刻仍與英交涉中 (中央日報 1948-01-10, 第二版; with 社論「抗議九龍城拆屋事件」)
 
