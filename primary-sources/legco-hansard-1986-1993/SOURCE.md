@@ -171,56 +171,83 @@ text layer, so the search covered them. Chinese Hansard is not yet searched.
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** catalogued on 2026-11-21 by the source search of 2026-11 (the leads of its reading). An item is
-  read only when its own Status line says so. "What it gives" is the short note of the agent that resolved the
-  lead. It is not a checked fact.
+- **Status:** read: 3 of 3 items read by the reading of the source search of 2026-11.
+  A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l1465: Hong Kong Legislative Council, Official Record of Proceedings, 12 November 1986 (Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986, first and second reading moved; question on bus accidents)
 
-- **Creator:** Legislative Council of Hong Kong (香港立法局)
-- **Date:** 1986-11-12
-- **Kind:** document
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Hong Kong Legislative Council, Official Report of Proceedings, Wednesday 12 November 1986, pp. 395-396 (members), 402-403 (question 5), 417-419 (First and Second Reading of Bills), 425-426 (Dr. Ip, debate on care and services for the elderly). https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861112.pdf
 - **Class:** primary (The verbatim record of a LegCo sitting of the time.)
-- **Value:** medium
-- **Language:** en
-- **Access:** cert-error
-- **Licence:** © The Legislative Council; copies only for personal or internal use, with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html); not an open licence
-- **Link:** https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861112.pdf
-- **Other links:** https://www.legco.gov.hk/yr86-87/english/lc_sitg/yr8687.htm, https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861126.pdf
-- **Proof that it exists:** PDF of 65 pages; PDF p. 23: 'I move that the Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986 be read the Second time. This Bill is intended to facilitate the prosecution of offences relating to the illegal pra[ctice]'; page header 'HONG KONG LEGISLATIVE COUNCIL- 12 November 1986'.
-- **What it gives (resolver's note, not checked):** The government's own account, in Nov 1986, of why the penalties for unregistered doctors and dentists were raised: the gaps in the three ordinances, prosecution on indictment, the new heavier offences and the revised penalties. This is the law that the City's unregistered dentists and doctors faced in December 1986. It does not name the City.
-- **Lead:** L1465 (cited by lead-l0257, hk-chinese-press-1985-1993)
-- **Notes:** legco.gov.hk serves an incomplete certificate chain: simple fetch tools fail, a browser (or curl as used for the other Hansards of the folder) works. Read PDF pp. 23-24 (the bill) and p. 17 (bus question, not about the City). Keep the PDF in local/ only (licence), as for the other Hansards.
+- **Date of the record:** 1986-11-12
+- **Files:**
+  - `lead-l1465-h861112-24a6250f.pdf` (in `local/`, not in git): PDF (65 pages, 358,648 bytes, with a text layer) of the LegCo Official Report of Proceedings, 12 November 1986. The site fails on its certificate and timed out; the Wayback copy https://web.archive.org/web/20230216083610id_/https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861112.pdf serves the same file. Keep it in local/ only.; https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861112.pdf; 358648 bytes; SHA-256 `071bc1ca00ea37732bf4d6f181114b8bb387a3f961b3e1635dd6d4e92f555d59`; licence: © The Legislative Council; copies only for personal or internal use, with acknowledgement; not an open licence (as recorded for the other Hansards of the folder). (https://www.legco.gov.hk/en/general/disclaimer.html)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. 395 (PDF p. 1) | The Legislative Council met on Wednesday 12 November 1986 at 2.30 p.m., with the Governor, Sir Edward Youde, as President. | "Wednesday, 12 November 1986 The Council met at half-past Two o'clock" |
+| p. 417 (PDF p. 23) | The Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986 and the Antibiotics (Amendment) Bill 1986 were read the first time. | "Bills read the First time and ordered to be set down for Second Reading" |
+| p. 417 (PDF p. 23); p. 395 (PDF p. 1) | INFERRED: The Secretary for Health and Welfare moved the second reading. In the list of members present, the name John Walter Chambers stands with that title (INFERRED from the layout of the list). | "THE HONOURABLE JOHN WALTER CHAMBERS, J.P. SECRETARY FOR HEALTH AND WELFARE" |
+| p. 417 (PDF p. 23) | The bill amends three laws: the Medical Registration Ordinance, the Medical Clinics Ordinance and the Dentists Registration Ordinance. | "A Bill to amend the Medical Registration Ordinance, the Medical Clinics Ordinance and the Dentists Registration Ordinance" |
+| p. 417 (PDF p. 23) | The aim of the bill: to make it easier to prosecute the illegal practice of medicine and dentistry, and to raise the penalties. | "intended to facilitate the prosecution of offences relating to the illegal practice of medicine and dentistry, and to increase the penalties" |
+| p. 417 (PDF p. 23) | The need came from a court case of December 1984. The operator of an illegal clinic was prosecuted for running the clinic and for illegal possession and use of antibiotics and poisons. | "a court case in December 1984, in which the operator of an illegal clinic was prosecuted" |
+| p. 417 (PDF p. 23) | The police enquiry began with complaints from patients. Some of them had serious permanent disabilities after treatment at the illegal clinic. | "some of whom had suffered serious permanent disabilities after receiving treatment at an illegal clinic" |
+| p. 417 (PDF p. 23) | First defect of the old law: the offences could be tried only summarily, in a magistrates' court. | "they are only triable summarily in a magistrates' court" |
+| p. 417 (PDF p. 23) | Second defect: a prosecution could be barred if it did not start within six months of the offence. | "prosecutions may be debarred if proceedings do not commence within six months of the offence" |
+| p. 417 (PDF p. 23) | Third defect: the penalties were too low for cases where the diagnosis and treatment injured the patient. | "the present level of penalties is inadequate to deal with the more serious offences" |
+| p. 418 (PDF p. 24) | Clause 4 makes fraudulent registration as a medical practitioner an indictable offence with a higher penalty. | "fraudulent registration as a medical practitioner becomes an indictable offence" |
+| p. 418 (PDF p. 24) | Clause 5 separates two offences. Pretending to be qualified stays a summary offence with a higher maximum fine. Actual illegal practice becomes triable summarily or on indictment, with much heavier penalties. | "Illegal practice will be made an offence triable summarily or on indictment and will be subject to much more severe penalties" |
+| p. 418 (PDF p. 24) | When illegal practice injures a patient, the proposed penalty is a fine of up to $100,000 and three years in prison on summary conviction, or seven years in prison on indictment. | "a maximum fine of $100,000 and imprisonment for three years on summary conviction and imprisonment for seven years" |
+| p. 418 (PDF p. 24) | Clause 6 raises the penalty for a person who is not a registered doctor and claims to treat diseases of the eye. | "claims to be capable of treating diseases of the eye" |
+| p. 418 (PDF p. 24) | Clause 8: offences of managing an unregistered clinic, or practising medicine in one, can be prosecuted on indictment. A new, heavier offence covers treatment that injures the patient. | "prosecutions relating to offences of managing or practising medicine in an unregistered clinic may proceed by indictment" |
+| p. 418 (PDF p. 24) | The bill changes the Dentists Registration Ordinance in the same way. The speech gives no separate figures for dentistry. | "The Bill also amends the Dentists Registration Ordinance along similar lines." |
+| p. 418 (PDF p. 24) | The heavier penalties do not apply to traditional Chinese medicine, to registered pharmacists, physiotherapists, occupational therapists, optometrists, medical laboratory technicians or radiographers, or to first aid treatment. | "the provisions will not apply to the practice of traditional Chinese medicine" |
+| p. 418 (PDF p. 24) | Doctors trained in western medicine in China are not affected: they can still qualify to practise in Hong Kong through the Licentiate Scheme. | "Nor will Chinese doctors trained in western medicine be affected since they can continue to become qualified ... under the Licentiate Scheme" |
+| p. 418 (PDF p. 24) | The debate on the second reading was adjourned that day. | "Motion made. That the debate on the Second Reading of the Bill be adjourned. Question put and agreed to." |
+| p. 419 (PDF p. 25) | The Antibiotics (Amendment) Bill 1986 came from the same illegal-clinic case. It raises the penalties for unlawful sale and possession of antibiotics, and extends the time limit for a summary prosecution from six to 12 months. | "raising the level of penalties for the unlawful sale and possession of antibiotics" |
+| p. 425 (PDF p. 31) | In the same sitting, Dr. Henrietta Ip said that a study by dental students of 118 old people in the David Trench Home found 29 per cent with no teeth, 60 per cent needing dentures and 53 per cent who had not seen a dentist for over 10 years. | "29 per cent were found to be without any teeth, 60 per cent require dentures, 53 per cent have not visited dentists for more than 10 years" |
+| p. 426 (PDF p. 32) | Dr. Ip said that the government dental service gave old people who were not civil servants or on public assistance only free extractions, treatment in hospital, and treatment for teaching. | "is confined to (1) free dental extraction. (2) treatment of medically related dental problems while hospitalised" |
+| p. 426 (PDF p. 32) | Dr. Ip said that the government's general dental clinics gave nothing but extractions. | "These general dental clinics, so called, but which we all know cater for nothing else but dental extractions" |
+| pp. 402-403 (PDF pp. 8-9) | In question 5, Dr. Tse said that a survey by Kowloon City District Board members found that the noise at the Kowloon City Road flyover was far above the planning limit. The Secretary for Lands and Works said that only replanning and redevelopment would solve it, and that compensation was not the answer. | "the noise pollution problem encountered by residents living on both sides of the flyover at Kowloon City Road far exceeded" |
+
+- **Leads:**
+  - LegCo Official Report of Proceedings of the later sitting that resumed the second-reading debate and passed the bill (perhaps 26 November 1986, https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861126.pdf; not checked: the fetch timed out).
+  - The text of the Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986 as gazetted, with the penalties for dentistry (not given in the speech).
+  - Press reports of the court case of December 1984 against the operator of an illegal clinic (p. 417; the operator and the place are not named).
 ### lead-l1301: Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 8 July 1981: Medical Clinics (Amendment) Bill 1981, second reading (pp. 1046-1047)
 
-- **Creator:** Legislative Council of Hong Kong (香港立法局); speech of the Director of Medical and Health Services
-- **Date:** 1981-07-08
-- **Kind:** document
-- **Class:** primary (The official record of the LegCo sitting, made at the time.)
-- **Value:** medium
-- **Language:** en
-- **Access:** cert-error
-- **Licence:** Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); the LegCo notice allows copies only 'for personal or internal use' with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html). Not an open licence.
-- **Link:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810708.pdf
-- **Other links:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/yr8081.htm
-- **Proof that it exists:** 'HONG KONG LEGISLATIVE COUNCIL―8 July 1981 ... OFFICIAL REPORT OF PROCEEDINGS Wednesday, 8 July 1981'; heading 'MEDICAL CLINICS (AMENDMENT) BILL 1981'
-- **What it gives (resolver's note, not checked):** Why the law changed in 1981: the maximum penalty for running or treating in an unregistered clinic rose from a fine of $1,000 and three months to $50,000 and five years; unregistered clinics run by people who could not pass the Licentiate Examinations (held each year since 1977) were the most common offence; 70 persons were convicted under the Ordinance in 1980. It does not name the City.
-- **Lead:** L1301 (cited by lead-l0639, hk-chinese-press-1947-1984)
-- **Notes:** WebFetch gives 'unable to verify the first certificate' for legco.gov.hk; a normal browser (Playwright) opens it at once (HTTP 200, 227 KB PDF for 22 July; Last-Modified Aug 2005). The repo's folder starts in 1986: put it there with a note, or make a new folder legco-hansard-1981 (INFERRED choice). Read it with pdftotext.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 8 July 1981: Medical Clinics (Amendment) Bill 1981, first reading (p. 1022) and second reading moved by the Director of Medical and Health Services, Dr the Hon. Thong Kah-leong (pp. 1046-1047). https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810708.pdf
+- **Class:** primary (The official verbatim report of a sitting, made at the time. It is from 1981, before the span of the folder legco-hansard-1986-1993; the folder legco-and-urban-council-1919-1997 fits its date (INFERRED choice; the main agent decides).)
+- **Date of the record:** 1981-07-08
+- **Files:**
+  - `lead-l1301-h810708-705e93c5.pdf` (in `local/`, not in git): PDF of the LegCo Official Report of Proceedings, 8 July 1981 (543 KB, text layer); the Medical Clinics (Amendment) Bill 1981 is at pp. 1022 and 1046-1047. The server sends no intermediate certificate: a fetch must add 'Hongkong Post e-Cert SSL CA 3 - 17' (http://www1.eCert.gov.hk/root/ecert_ssl_ca_3-17.crt) to the CA bundle.; https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810708.pdf; 543510 bytes; SHA-256 `14edd9f2a038d8a657fbae783ab0b74e65818937581875c4fca418f4eb3e80f8`; licence: Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); reproduction permitted free of charge only 'for personal or internal use within an organisation', not for gain, with acknowledgement. Not an open licence. (https://www.legco.gov.hk/en/general/disclaimer.html)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| LegCo Official Report, 8 July 1981, p. 1046 | On 8 July 1981 the Director of Medical and Health Services moved the second reading of the Medical Clinics (Amendment) Bill 1981. The bill raised the penalties in section 14 of the Medical Clinics Ordinance. | "the Bill seeks to increase the penalties prescribed in section 14 of the principal Ordinance" |
+| LegCo Official Report, 8 July 1981, p. 1046 | The penalties had not changed since the Ordinance was made in 1963. The Director said that they were too low to deter, and that the courts and the police had criticised them. | "The level of penalties has remained unchanged since the legislation was enacted in 1963." |
+| LegCo Official Report, 8 July 1981, p. 1046 | The police said that a very serious view must be taken of persons who ran unregistered clinics. In 1979 a magistrate said that such clinics put patients' lives at risk. | "A Magistrate also commented in 1979 that patients' lives were being put at risk" |
+| LegCo Official Report, 8 July 1981, p. 1046 | In recent years the most common offences were unregistered clinics run by persons who could not be registered. Often these persons could not pass the Licentiate Examinations, which had been held every year since the first one in 1977. | "the most common type of offences the Police have been called upon to deal with have involved unregistered clinics run by unregistrable persons" |
+| LegCo Official Report, 8 July 1981, p. 1046 | In 1980, 70 persons were convicted of offences under the Medical Clinics Ordinance. Several of them were convicted of more than one offence. | "70 persons were convicted of offences under the Ordinance in 1980." |
+| LegCo Official Report, 8 July 1981, p. 1046 | For the most serious offences (section 14(a) and (b): to run or take part in the management of an unregistered clinic, or to diagnose, prescribe or treat in one), the maximum penalty rose from a fine of $1,000 and three months in prison to $50,000 and five years. | "the maximum penalties are increased from a fine of $1,000 and three months imprisonment to $50,000 and five years respectively" |
+| LegCo Official Report, 8 July 1981, p. 1046 | One penalty replaced the old separate penalties for first, second and later offences, so that the courts could fit the penalty to the gravity of each offence. | "For these offences one penalty has been proposed to replace existing penalties which referred to first, second or subsequent offences." |
+| LegCo Official Report, 8 July 1981, pp. 1046-1047 | The bill also made clear that the person or sponsoring organisation registered for a clinic must display its registration certificate (section 5(4)). The debate was then adjourned. | "this obligation falls on the person or sponsoring organization which is registered in respect of the clinic" |
+| LegCo Official Report, 8 July 1981, p. 1046 | INFERRED: INFERRED: the speech does not name the City. The new penalties applied to all unregistered clinics, and thus also to the unregistered doctors' clinics of the City that the repo's other sources describe. | "unregistered clinics run by unregistrable persons" |
+
+- **Leads:**
+  - Medical Clinics (Amendment) Ordinance 1981: its text in the Government Gazette, Legal Supplement, July 1981 (the supplement number is not known; the bill was debated in LegCo on 8 and 22 July 1981).
 ### lead-l1301-2: Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 22 July 1981: Medical Clinics (Amendment) Bill 1981, second reading resumed, committee and third reading (pp. 1099, 1103, 1105)
 
-- **Creator:** Legislative Council of Hong Kong (香港立法局)
-- **Date:** 1981-07-22
-- **Kind:** document
-- **Class:** primary (The official record of the LegCo sitting, made at the time.)
-- **Value:** low
-- **Language:** en
-- **Access:** cert-error
-- **Licence:** Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); the LegCo notice allows copies only 'for personal or internal use' with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html). Not an open licence.
-- **Link:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810722.pdf
-- **Proof that it exists:** 'HONG KONG LEGISLATIVE COUNCIL―22 July 1981 ... OFFICIAL REPORT OF PROCEEDINGS Wednesday, 22 July 1981 ... PRESENT HIS EXCELLENCY THE ACTING GOVERNOR (PRESIDENT)'; p. 1099 'MEDICAL CLINICS (AMENDMENT) BILL 1981 Resumption of debate on second reading (8 July 1981) ... Bill read the second time.'
-- **What it gives (resolver's note, not checked):** The bill passed on 22 July 1981 without debate: second reading, clauses 1 to 3 agreed in committee, reported without amendment and read the third time. It confirms the date of the 新診所法例 of the 1981 press.
-- **Lead:** L1301 (cited by lead-l0639, hk-chinese-press-1947-1984)
-- **Notes:** Same access note as lead-l1301. The Ordinance text (Medical Clinics (Amendment) Ordinance 1981) is in the Government Gazette Legal Supplement of July 1981 (print); the revised Cap. 343 of 1987 that the repo holds (lead-l0313) already has the new s. 14.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 22 July 1981: Medical Clinics (Amendment) Bill 1981, resumption of debate on second reading (p. 1099), committee (p. 1103) and third reading (pp. 1104-1105). https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810722.pdf
+- **Class:** primary (The official verbatim report of a sitting, made at the time. It is from 1981, before the span of the folder legco-hansard-1986-1993; the folder legco-and-urban-council-1919-1997 fits its date (INFERRED choice; the main agent decides).)
+- **Date of the record:** 1981-07-22
+- **Files:**
+  - `lead-l1301-2-h810722-a026fa0b.pdf` (in `local/`, not in git): PDF of the LegCo Official Report of Proceedings, 22 July 1981 (228 KB, text layer); the Medical Clinics (Amendment) Bill 1981 is at pp. 1099, 1103 and 1105. The server sends no intermediate certificate: a fetch must add 'Hongkong Post e-Cert SSL CA 3 - 17' (http://www1.eCert.gov.hk/root/ecert_ssl_ca_3-17.crt) to the CA bundle.; https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810722.pdf; 227763 bytes; SHA-256 `294d80ae6e71736354a3c1b5506b8d918a42fa5d920fae3d4e13d3a35ef9fa4e`; licence: Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); reproduction permitted free of charge only 'for personal or internal use within an organisation', not for gain, with acknowledgement. Not an open licence. (https://www.legco.gov.hk/en/general/disclaimer.html)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| LegCo Official Report, 22 July 1981, p. 1099 | On 22 July 1981 the debate on the second reading of the Medical Clinics (Amendment) Bill 1981 (adjourned on 8 July 1981) resumed. The question was put and agreed to without debate, and the bill went to a committee of the whole Council. | "Resumption of debate on second reading (8 July 1981)" |
+| LegCo Official Report, 22 July 1981, p. 1103 | In committee, clauses 1 to 3 of the bill were agreed to, with no amendment. | "Clauses 1 to 3 were agreed to." |
+| LegCo Official Report, 22 July 1981, pp. 1104-1105 | The Attorney General reported that the bill had passed through committee without amendment. The Council read it the third time and passed it, with ten other bills, on 22 July 1981. | "had passed through Committee without amendment" |

@@ -1625,7 +1625,7 @@ testimony given later: tag its facts "retrospective (year)".
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 106 of 106 items read by the reading of the source search of 2026-11.
+- **Status:** read: 127 of 127 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l0536-2: 大公報 1983-08-08: 「許家屯昨往訪九龍城 詢問城寨管理及居民生活情況 對居民生活上許多不便表關切」
@@ -4082,357 +4082,453 @@ testimony given later: tag its facts "retrospective (year)".
 
 ### lead-l1266: 大公報 (Ta Kung Pao) 1978-12-02: 「老翁被判死刑謀殺蔡伯雄罪名昨成立」
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1978-12-02
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPTKP19781202
-- **Other links:** https://archive.org/metadata/NPTKP19781202, https://archive.org/download/NPTKP19781202/NPTKP19781202.pdf
-- **Proof that it exists:** archive.org item NPTKP19781202, title '大公報 1978-12-02'; its OCR headline list has 「老翁被判死刑謀殺蔡伯雄罪名昨成立」
-- **What it gives (resolver's note, not checked):** The verdict of 1 Dec 1978: an old man of the City was sentenced to death for the murder of 蔡伯雄 at No. 5 長安里 (killed 17 May 1978). INFERRED: the report sums up the trial (evidence, the defendant's account).
-- **Lead:** L1266 (cited by lead-l0168, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known. Not a report of the first days of the trial; it is the nearest open record found.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 2 December 1978, 第二張 第五版 (p. 5): 「老翁被判死刑 謀殺蔡伯雄罪名昨成立」 (本報訊). Internet Archive item NPTKP19781202, leaf n4, https://archive.org/details/NPTKP19781202
+- **Class:** primary (A daily newspaper report of the verdict of 1 Dec 1978, made at the time.)
+- **Date of the record:** 1978-12-02
+- **Files:**
+  - `lead-l1266-n4-9abcb7c0.jpg` (in `local/`, not in git): Page image of leaf n4 (pp. 4-5 spread) of 大公報 2 Dec 1978, with the verdict report on p. 5 (about 3 MB); https://archive.org/download/NPTKP19781202/page/n4.jpg; 3041284 bytes; SHA-256 `41ec006a4577e6c37ffa60546847cce1338db527de07fecbdcb96baf6247fe5a`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPTKP19781202)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. 5 (第二張 第五版), archive.org leaf n4, col. 1-3 | On 1 Dec 1978 the Supreme Court (最高法院) finished the trial of a 63-year-old man charged with the murder of a 70-year-old man; the man had given himself up at a police station after the killing. | "一名六十三歲男子涉嫌謀殺另一名七十歲老翁後，自行往警署投案" (a 63-year-old man, suspected of murdering another man, aged 70, went to a police station himself and gave himself up) |
+| p. 5 (第二張 第五版), archive.org leaf n4, col. 4-8 | The jury came back after three hours and found the defendant guilty with one voice; the judge (按察司, named as 費柏) passed the sentence of death by hanging. | "陪審團經過三小時的退庭商議後回報法官，一致裁定被告罪名成立" (after three hours of deliberation out of court the jury reported to the judge and unanimously found the defendant guilty) |
+| p. 5 (第二張 第五版), archive.org leaf n4, col. 9-11 | The defendant was 孫仁, aged 63. He was charged with murdering 蔡伯雄, a man of 70, in Kowloon Walled City (九龍城砦) on 17 May 1978. | "被告：孫仁，六十三歲，被控於本年五月十七日，在九龍城砦謀殺七十歲男子蔡伯雄" (the defendant: 孫仁, 63, charged with murdering the 70-year-old man 蔡伯雄 in Kowloon Walled City on 17 May this year) |
+| p. 5 (第二張 第五版), archive.org leaf n4, lower band, col. 2-5 | The court heard that a delivery man, taking goods to a building in the City, heard a quarrel and saw the defendant quarrelling with 蔡伯雄 and then stabbing him hard with a knife. | "一名送貨員在送貨往九龍城砦一樓宇時，聽到有嘈吵聲" (a delivery man, while delivering goods to a building in Kowloon Walled City, heard the noise of a quarrel) |
+| p. 5 (第二張 第五版), archive.org leaf n4, lower band, col. 6-9 | INFERRED: After the stabbing the defendant opened the door and fled; the next day he went to a police station and gave himself up. A library stamp covers some words. INFERRED: the one who fled is the defendant (the 工商日報 report of the same day, lead-l1266-2, says he left by taxi). | "翌日，被告自行前往警署投案" (the next day the defendant went to the police station himself and gave himself up) |
+| p. 5 (第二張 第五版), archive.org leaf n4, whole article | The report does not give the address in the City or the trade of the men. | "在九龍城砦謀殺七十歲男子蔡伯雄" (murdered the 70-year-old man 蔡伯雄 in Kowloon Walled City) |
+
+- **Leads:**
+  - The Supreme Court (最高法院) criminal file of the murder trial of 孫仁 for the killing of 蔡伯雄 in Kowloon Walled City on 17 May 1978 (verdict 1 Dec 1978); Hong Kong Public Records Office
+  - The press reports of the killing of 17-18 May 1978 and of the opening of the trial (Nov 1978), which can give the address and the trades
 ### lead-l1266-2: 香港工商日報 (Kung Sheung Daily News) 1978-12-02: the fragments 「老翁」 「死刑」
 
-- **Creator:** Kung Sheung Daily News (香港工商日報)
-- **Date:** 1978-12-02
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPKS19781202
-- **Other links:** https://archive.org/metadata/NPKS19781202, https://archive.org/download/NPKS19781202/NPKS19781202.pdf
-- **Proof that it exists:** archive.org item NPKS19781202, title '香港工商日報 1978-12-02'; its OCR headline list has the fragments 「老翁」 「死刑」
-- **What it gives (resolver's note, not checked):** INFERRED: the same verdict of 1 Dec 1978 (the OCR fragments 老翁 and 死刑 stand together); not confirmed that it is the City case.
-- **Lead:** L1266 (cited by lead-l0168, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known; check the page.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Daily News (香港工商日報), Hong Kong, 2 December 1978, p. 6 (第六頁): 「刺死老友 剪斷大腸 老翁謀殺罪成立 難逃法網判死刑」 (本報訊). Internet Archive item NPKS19781202, leaf n5, https://archive.org/details/NPKS19781202
+- **Class:** primary (A daily newspaper report of the verdict of 1 Dec 1978 and of the facts heard in court, made at the time. It confirms the finder's guess: the fragments 老翁 and 死刑 belong to the City case.)
+- **Date of the record:** 1978-12-02
+- **Files:**
+  - `lead-l1266-2-n5-a8214d90.jpg` (in `local/`, not in git): Page image of p. 6 of 工商日報 2 Dec 1978, with the verdict report at the top right (about 5 MB); https://archive.org/download/NPKS19781202/page/n5.jpg; 4911444 bytes; SHA-256 `79ff403e9c46a974e6b2d81e8b449d9b2805ab27806c912a913a7e8626d6b2f0`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPKS19781202)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, col. 1-3 | A 68-year-old man was charged with stabbing his old friend to death and then cutting his intestines to pieces with scissors; he gave himself up to the police afterwards. | "一名六十八歲老翁涉嫌將其老友刺至腹裂腸流慘死後，還取利剪將其腸剪至寸碎" (a 68-year-old man was suspected of stabbing his old friend until his belly split and his intestines spilled out and he died a cruel death, and then of taking sharp scissors and cutting his intestines to pieces) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, col. 4-8 | The case was heard in the High Court (高院) and ended on 1 Dec 1978: seven male jurors deliberated for 2 hours 10 minutes and found him guilty of murder unanimously; the judge sentenced him to death and his face changed colour in court. | "七名男性陪審員退庭商議兩小時十分鐘後，卒一致裁定所控被告謀殺罪名成立" (after the seven male jurors had deliberated out of court for two hours and ten minutes, they at last unanimously found the defendant guilty of murder as charged) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, col. 9-12 | INFERRED: The defendant was 孫仁, aged 68, a Chiu Chow (潮州) man. He was charged with murdering 蔡伯雄, aged 69, on 17 May 1978 at No. 5 長安里, 西城道, in Kowloon Walled City (the paper writes 九龍砦). INFERRED: 西城道 is the Sai Shing Road (西城路) of the repo's data. | "被控於本年五月十七日，在九龍砦西城道長安里五號謀殺老翁蔡伯雄（六十九歲）" (charged with murdering the old man 蔡伯雄 (69) on 17 May this year at No. 5 長安里, 西城道, 九龍砦 (the Kowloon walled city)) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, col. 12-13 | The defence counsel was the barrister 布朗 and the prosecutor was the Crown Counsel 祈理夫 (names as printed in Chinese). | "被告由布朗大律師代辯" (the defendant was defended by barrister 布朗) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, last col. | The two men were old friends and fellow Chiu Chow people who had known each other in their home village and often visited each other after coming to Hong Kong. | "被告與死者份屬老友兼潮州同鄉，在鄉間已相識，來港後時有往還" (the defendant and the dead man were old friends and Chiu Chow fellow-villagers who knew each other back home and often visited each other after coming to Hong Kong) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band last col. to lower band col. 1 | On the day, a delivery man brought goods to a neighbour of the dead man at that address; on the staircase he heard a quarrel from the dead man's flat and looked in through a window. | "一名送貨員送貨到上址死者的鄰居，在梯間聞嘈吵聲由死者的屋內傳出" (a delivery man delivering goods to a neighbour of the dead man at the above address heard, on the staircase, the noise of a quarrel coming from the dead man's home) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, lower band, col. 1-3 | Through the window the delivery man saw the two men fighting; the dead man fell; then the defendant took out sharp scissors and cut his intestines. | "乃從窗口望入屋內，發現死者正與被告互相糾纏毆鬥" (so he looked into the home through the window and saw the dead man grappling and fighting with the defendant) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, lower band, col. 6-8 | The delivery man wanted to call the police but could not find a policeman nearby; the defendant soon left by taxi, and the delivery man went back to his shop to report. | "正欲報警，却碰不見警察" (he was about to call the police, but could not find a policeman) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, lower band, col. 8-9 | The next morning the defendant took a newspaper to the Western police station (西區警署) on Hong Kong Island and gave himself up, saying he was connected with the killing in the paper. | "翌日上午被告持一份報紙到本港西區警署自首" (the next morning the defendant took a newspaper to the Western police station in Hong Kong and gave himself up) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, lower band, last 4 col. | The defendant told the police the dead man had spread rumours to harm him; that day he went to beg him to stop and gave him a gold coin, but the dead man refused and demanded the deed of his house (屋契), his only property, and they fought. | "要索取他擁有唯一財產屋契，因此發生衝突" ([he] demanded the house deed, the only property he owned, and so the clash happened) |
+| p. 6 (第六頁), archive.org leaf n5, top right article, upper band, col. 1 | This report gives different ages from the Ta Kung Pao report of the same day (lead-l1266): here the defendant is 68 and the dead man 69; there 63 and 70. It also gives 2 hours 10 minutes for the jury, not three hours. | "一名六十八歲老翁" (a 68-year-old man) |
+
+- **Leads:**
+  - The High Court (高院) criminal file of the trial of 孫仁 for the murder of 蔡伯雄 at No. 5 長安里, Kowloon Walled City, 17 May 1978; verdict 1 Dec 1978 (Hong Kong Public Records Office)
+  - The newspaper of 17-18 May 1978 that 孫仁 took to the Western police station: the first reports of the killing at No. 5 長安里
 ### lead-l1281: 華僑日報 (Wah Kiu Yat Po) 1978-12-01: the fragments 「九龍城寨」 「塑膠廠」 「三男女」
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1978-12-01
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPWK19781201
-- **Other links:** https://archive.org/metadata/NPWK19781201, https://archive.org/download/NPWK19781201/NPWK19781201.pdf
-- **Proof that it exists:** archive.org item NPWK19781201, title '華僑日報 1978-12-01'; its OCR headline list has the fragments 「九龍城寨」 「塑膠廠」 「三男女」
-- **What it gives (resolver's note, not checked):** The fire of 30 Nov 1978 in a plastics works in the City (on Lung Chun Road (龍津道)): the building, the injured (INFERRED three, 「三男女」), the damage.
-- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Wah Kiu Yat Po (華僑日報), Hong Kong, 1 December 1978, 第三張第三頁 (本港新聞): 「荃灣青山道焚燬織造廠 損失近百萬元 九龍城寨塑膠廠大火三男女傷」, last paragraph (又訊). Internet Archive item NPWK19781201, leaf n10, https://archive.org/details/NPWK19781201
+- **Class:** primary (A daily newspaper report of a fire of the day before (30 Nov 1978), made at the time.)
+- **Date of the record:** 1978-12-01
+- **Files:**
+  - `lead-l1281-n10-560caeba.jpg` (in `local/`, not in git): Page image of 第三張第三頁 of 華僑日報 1 Dec 1978, with the fire report at the top right (about 6 MB); https://archive.org/download/NPWK19781201/page/n10.jpg; 5956751 bytes; SHA-256 `572bcf074212d9ef68eb3edf852a61cb401b9f4b17c001230abb8d8924edcacd`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPWK19781201)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | The sub-headline says a plastics works in Kowloon Walled City (九龍城寨) had a big fire in which three men and women were hurt. | "九龍城寨塑膠廠大火三男女傷" (big fire at a Kowloon Walled City plastics works; three men and women hurt) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | INFERRED: The paragraph gives the place as the plastics works 新興塑膠廠 on the 3rd floor of No. 4 Lung Chun Road (龍津道), Kowloon City. The paper gives only the Chinese name of the works; the 工商日報 and 大公報 of the same day give No. 4A. INFERRED: the body writes 九龍城, not 九龍城寨; the City is named only in the sub-headline, and the text does not say if No. 4 was inside the City or on its edge. | "九龍城龍津道四號三樓新興塑膠廠" (the 新興 plastics works, 3rd floor, No. 4 Lung Chun Road, Kowloon City) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | The fire broke out suddenly at 12:03 pm (as printed; the 工商日報 and 大公報 of the same day give 12:13) on 30 Nov 1978 ('yesterday noon' in the issue of 1 Dec) and was a third-alarm fire (三級火警). | "昨日中午十二時三分，該廠突然發生火警" (at 12:03 noon yesterday a fire suddenly broke out in the works) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | A man, a woman and a child inside could not get out in time and were hurt; firemen got them out and sent them to hospital. | "屋內一男一女及一名小童走避不及，在火警中受傷" (a man, a woman and a child inside could not escape in time and were hurt in the fire) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | The fire was fierce and spread to the 3rd floor of No. 3 next door. | "由於火勢猛烈，三號三樓也遭波及" (because the fire was fierce, the 3rd floor of No. 3 was also affected) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | The fire was put out at 12:54 pm, 51 minutes after it began. | "迄昨日中午十二時五十四分，火警被撲熄" (by 12:54 noon yesterday the fire was put out) |
+| 第三張第三頁 (本港新聞), archive.org leaf n10, top right article 「荃灣青山道焚燬織造廠 損失近百萬元」, sub-headline and last paragraph (又訊) | The paragraph does not give the cause, the damage, the names of the injured or the trade of the works beyond 'plastics'. | "初步消息稱，兩名男女及一名小童受傷" (first reports said two men and women and a child were hurt) |
+
+- **Leads:**
+  - Fire Services Department incident record of the third-alarm fire at No. 4 Lung Chun Road (龍津道), 3rd floor, 新興塑膠廠, 30 Nov 1978, 12:03-12:54 pm
 ### lead-l1281-2: 香港工商日報 (Kung Sheung Daily News) 1978-12-01: the fragments 「城砦」 「塑膠廠」
 
-- **Creator:** Kung Sheung Daily News (香港工商日報)
-- **Date:** 1978-12-01
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPKS19781201
-- **Other links:** https://archive.org/metadata/NPKS19781201, https://archive.org/download/NPKS19781201/NPKS19781201.pdf
-- **Proof that it exists:** archive.org item NPKS19781201, title '香港工商日報 1978-12-01'; its OCR headline list has the fragments 「城砦」 「塑膠廠」
-- **What it gives (resolver's note, not checked):** The same fire, reported as a plastics works in the City.
-- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Daily News (香港工商日報), Hong Kong, 1 December 1978, p. 7 (第七頁): 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊). Internet Archive item NPKS19781201, leaf n6, https://archive.org/details/NPKS19781201
+- **Class:** primary (A daily newspaper report of a fire of the day before (30 Nov 1978), made at the time.)
+- **Date of the record:** 1978-12-01
+- **Files:**
+  - `lead-l1281-2-n6-e44f38f9.jpg` (in `local/`, not in git): Page image of p. 7 of 工商日報 1 Dec 1978, with the City fire item at the lower right (about 4.6 MB); https://archive.org/download/NPKS19781201/page/n6.jpg; 4609451 bytes; SHA-256 `f61fd63f0b2571d88b04dda9fa8152e601ce6ee588b7116d0ac87deab1da08d4`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPKS19781201)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | A home-style plastics works (家庭式膠廠) in Kowloon Walled City (九龍城砦) had a third-alarm fire on 30 Nov 1978 ('yesterday noon' in the issue of 1 Dec). | "九龍城砦一家庭式膠廠，昨午發生三級大火" (a home-style plastics works in Kowloon Walled City had a third-alarm fire yesterday noon) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | The fire burned for about half an hour before it was put out, and the workshop where it started was completely burned out. | "起火工廠盡付一炬" (the works where the fire began was completely destroyed) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | A man, a woman and a child were hurt. The injured man stayed in hospital; the other two were well enough to go home. | "除男傷者尚需留醫外，其餘兩人已無碍出院" (apart from the injured man, who still had to stay in hospital, the other two were out of danger and discharged) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | The cause was thought to be a leak of electricity (faulty wiring). | "起火原因疑與漏電有關" (the cause of the fire was suspected to be related to electrical leakage) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | The place was the workshop 新興工藝社 on the 3rd floor of No. 4A Lung Chun Road (龍津道), inside Kowloon Walled City. The paper gives only the Chinese name. | "火警現場爲九龍城砦龍津道四號A三樓新興工藝社" (the scene of the fire was the 新興 workshop, 3rd floor, No. 4A Lung Chun Road, Kowloon Walled City) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | It was a home-style workshop whose trade was spray-painting plastic dolls (塑膠公仔噴油), the work of painting small plastic toys. | "上址爲一家庭式工場，專門承做爲塑膠公仔噴油" (the above address was a home-style workshop that specialised in taking orders for spray-painting plastic dolls) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | The fire broke out suddenly at 12:13 pm (the 大公報 of the same day also gives 12:13; the 華僑日報 gives 12:03) and spread out of control; the man, woman and child could not escape in time, and firemen got them out. | "昨日中午十二時十三分，該廠突發生火警，火勢一發不可收拾" (at 12:13 noon yesterday a fire suddenly broke out in the works and quickly got out of control) |
+| p. 7 (第七頁), archive.org leaf n6, item 「城砦三級火 塑膠廠焚燬 三人被燒傷」 (本報訊), lower right | The firemen put the fire out at 12:54 pm. | "中午十二時五十四分已將火撲滅" (at 12:54 noon the fire had been put out) |
 ### lead-l1281-3: 大公報 (Ta Kung Pao) 1978-12-01: 「荃灣一織造廠大火大批棉紗被焚毀損失一百萬元九龍城一膠廠電線冒火燃燒傷三人」
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1978-12-01
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPTKP19781201
-- **Other links:** https://archive.org/metadata/NPTKP19781201, https://archive.org/download/NPTKP19781201/NPTKP19781201.pdf
-- **Proof that it exists:** archive.org item NPTKP19781201, title '大公報 1978-12-01'; its OCR headline list has 「荃灣一織造廠大火大批棉紗被焚毀損失一百萬元九龍城一膠廠電線冒火燃燒傷三人」
-- **What it gives (resolver's note, not checked):** The same fire: wiring in a plastics works in Kowloon City caught fire and burned three people (the headline says 九龍城, not the City).
-- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 1 December 1978, 第二張 第八版 (p. 8): 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊). Internet Archive item NPTKP19781201, leaf n7, https://archive.org/details/NPTKP19781201
+- **Class:** primary (A daily newspaper report of a fire of the day before (30 Nov 1978), made at the time.)
+- **Date of the record:** 1978-12-01
+- **Files:**
+  - `lead-l1281-3-n7-40ad065b.jpg` (in `local/`, not in git): Page image of 第二張 第八版 of 大公報 1 Dec 1978, with the fire report (about 5 MB); https://archive.org/download/NPTKP19781201/page/n7.jpg; 3418743 bytes; SHA-256 `bddb0bca2bebc05ea3cbb7da7c7fb0b9cd45d72d6ef7bc549fb63674064acc26`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPTKP19781201)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), headline and lede | The paper reports two fires on 30 Nov 1978, one in Kowloon and one in Tsuen Wan, with three people hurt; the sub-headline says wiring in a plastics works in Kowloon City caught fire and burned three people. | "九龍城一膠廠電線冒火燃燒傷三人" (wiring caught fire in a plastics works in Kowloon City, burning three people) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 1, last columns, to band 2 | INFERRED: The second fire began at 12:13 pm on 30 Nov 1978 at the plastics works 新興塑膠廠 on the 3rd floor of an eight-storey building at No. 4A Lung Chun Road (龍津道), Kowloon City. The paper gives only the Chinese name. INFERRED: the article says 九龍城, not the City; the 工商日報 of the same day (lead-l1281-2) puts No. 4A in the City. | "現場是九龍城龍津道四號A一幢八層高大廈三樓的新興塑膠廠" (the scene was the 新興 plastics works on the 3rd floor of an eight-storey building at No. 4A Lung Chun Road, Kowloon City) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 2 | The works was working at the time when the wiring suddenly caught fire and lit the plastic raw materials; the fire spread fast. | "當時廠內正開工，電線突然冒火，燃着塑膠原料，火勢迅即蔓延" (at the time the works was operating; the wiring suddenly caught fire and set the plastic raw material alight, and the fire spread quickly) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 2 | The residents of every floor of the building fled in confusion. | "大廈各層住客狼狽逃生，情況混亂" (the residents of each floor of the building fled in a panic; it was chaotic) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 2 to band 3 | The firemen used four hoses and six smoke teams (煙霧隊, breathing-apparatus teams), and brought three injured people out of the fire. | "動用四條滅火喉及六隊煙霧隊灌救，並在火場內救出三名傷者" (used four fire hoses and six smoke teams to fight the fire, and rescued three injured people from inside) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 3 | A woman of 42 and a boy of two were treated and went home; a man of 24 stayed in hospital. | "其中一名四十二歲女子及一名兩歲男童敷藥後出院，另一名廿四歲男子則需留醫" (of them a 42-year-old woman and a two-year-old boy were discharged after treatment; a 24-year-old man had to stay in hospital) |
+| 第二張 第八版 (p. 8), archive.org leaf n7, article 「荃灣一織造廠大火 大批棉紗被焚毀損失一百萬元 九龍城一膠廠電線冒火燃燒傷三人」 (本報訊), band 3, last column | The fire was put out at 12:54 pm. | "火警於下午十二時五十四分被撲熄" (the fire was put out at 12:54 pm) |
 ### lead-l1283: 華僑日報 (Wah Kiu Yat Po) 1977-06-22: the fragment 「九龍城寨大并街」 (OCR 并 for 井)
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1977-06-22
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the fire of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPWK19770622
-- **Other links:** https://archive.org/metadata/NPWK19770622, https://archive.org/download/NPWK19770622/NPWK19770622.pdf
-- **Proof that it exists:** archive.org item NPWK19770622, title '華僑日報 1977-06-22'; its OCR headline list has the fragment 「九龍城寨大并街」 (OCR 并 for 井)
-- **What it gives (resolver's note, not checked):** The fire of 21 Jun 1977 at Tai Chang Street (大井街) in the City: the damage and the cause (INFERRED from the headline fragment).
-- **Lead:** L1283 (cited by lead-l0212, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Wah Kiu Yat Po (華僑日報), Hong Kong, 22 June 1977, 第二張第一頁 (本港新聞): 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊). Internet Archive item NPWK19770622, leaf n4, https://archive.org/details/NPWK19770622
+- **Class:** primary (A daily newspaper report of a fire of the day before (21 Jun 1977), made at the time.)
+- **Date of the record:** 1977-06-22
+- **Files:**
+  - `lead-l1283-n4-a9bb860e.jpg` (in `local/`, not in git): Page image of 第二張第一頁 of 華僑日報 22 Jun 1977, with the fire report at the top left; https://archive.org/download/NPWK19770622/page/n4.jpg; 4652705 bytes; SHA-256 `cfab92faf03eba885c923371790b264a62c50cabf61f9e2e4ea677c44e511c24`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPWK19770622)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | A fire broke out at about 3 am on 21 Jun 1977 ('yesterday' in the issue of 22 Jun) on the 2nd floor of No. 17 Tai Chang Street (大井街) in Kowloon Walled City (九龍城砦). | "昨日凌晨三時左右，九龍城砦大井街十七號二樓發生火警" (at about 3 am yesterday a fire broke out on the 2nd floor of No. 17 大井街, Kowloon Walled City) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | Five men and women were hurt, and three of them had to stay in hospital. | "有五名男女受傷，其中三人需入院留醫" (five men and women were hurt, three of whom had to be admitted to hospital) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | The cause was not known; it was thought that a drug addict (道友) had got in to take drugs and started the fire. | "火警原因未明，疑是道友潛入吸毒引致起火" (the cause of the fire is unknown; it is suspected that a drug addict sneaked in to take drugs and caused it) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | The building was an old four-storey block waiting to be pulled down; the residents of the 2nd floor, where the fire began, had already moved out, and all the injured lived on the 3rd floor. | "該處爲一幢待拆的四層高舊樓。起火處的二樓居民已遷出，傷者都是三樓的居民" (the place is an old four-storey building awaiting demolition; the 2nd-floor residents where the fire began had moved out, and the injured were all 3rd-floor residents) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | Neighbours woke up and fought the fire with basins of water. | "附近居民從睡夢中驚醒來，紛紛以盆盛水救火" (the nearby residents woke from sleep and one after another fought the fire with basins of water) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | The fire engines could not get near the building because the lanes were too narrow. | "消防車到場因路窄而無法直接進入現場附近" (the fire engines arrived but, because the road was narrow, could not get directly near the scene) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | Flames from the windows reached the glass and steel windows of No. 48 Lung Chun Road (龍津路) next door; firemen then set up powerful hoses there and got the fire under control. | "火燄從窗口噴出波及毗鄰的龍津路四十八號的玻璃鋼窗" (flames shot from the windows and reached the glass-and-steel windows of No. 48 龍津路 next door) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | The fire was out by a little after 3 am. The 2nd floor of No. 48 Lung Chun Road had some loss from water and from burnt glass and steel windows. | "大火到三時許即被撲滅" (the big fire was put out a little after three o'clock) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | INFERRED: The injured were a man of 30, a woman of 28 and a girl of 5, who stayed in hospital, and two boys of 7 and 9, who were treated and went home. The paper gives their names; three of them have the surname 呂 (INFERRED: a family). Some characters of the names are hard to read on the scan. | "受傷的五名居民爲李元勝，男，三十歲" (the five injured residents were 李元勝, male, 30) |
+| 第二張第一頁 (本港新聞), archive.org leaf n4, top left article 「九龍城寨大井街大火 五名男女受傷 時在凌晨幸及時灌救未被波及」 (特訊) | The injured were burned as they fled from the 3rd floor down through the staircase of the 2nd floor soon after the fire began. | "她們是在起火不久後自三樓經二樓梯間逃離現場時受灼傷" (they were burned soon after the fire began, while escaping from the 3rd floor through the 2nd-floor staircase) |
 ### lead-l1283-2: 大公報 (Ta Kung Pao) 1977-06-22: 「城砦火警五人受傷」
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1977-06-22
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time on the fire of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPTKP19770622
-- **Other links:** https://archive.org/metadata/NPTKP19770622, https://archive.org/download/NPTKP19770622/NPTKP19770622.pdf
-- **Proof that it exists:** archive.org item NPTKP19770622, title '大公報 1977-06-22'; its OCR headline list has 「城砦火警五人受傷」
-- **What it gives (resolver's note, not checked):** The same fire: five people injured.
-- **Lead:** L1283 (cited by lead-l0212, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 22 June 1977, 第一張, local news page: 「城砦火警 五人受傷」 (本報訊). Internet Archive item NPTKP19770622, leaf n3, https://archive.org/details/NPTKP19770622
+- **Class:** primary (A daily newspaper report of a fire of the day before (21 Jun 1977), made at the time.)
+- **Date of the record:** 1977-06-22
+- **Files:**
+  - `lead-l1283-2-n3-8474e110.jpg` (in `local/`, not in git): Page image of the local news page (leaf n3) of 大公報 22 Jun 1977, with the City fire item; https://archive.org/download/NPTKP19770622/page/n3.jpg; 3512062 bytes; SHA-256 `27819c4a47701f3f290a1abd8acb12bf5fb52a2d96f3cad93f98e9ccdab3f340`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPTKP19770622)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第一張 (local news page), archive.org leaf n3, item 「城砦火警 五人受傷」 (本報訊), right half, middle; the list of the injured continues in the column right of the weather box | A fire broke out at 3 am on 21 Jun 1977 ('yesterday' in the issue of 22 Jun) on the 2nd floor of No. 17 Tai Chang Street (大井街), Kowloon Walled City (九龍城砦); it spread to the floors above and five residents were burned. | "九龍城砦大井街十七號二樓昨日凌晨三時發生火警，波及樓上，五住客被灼傷" (a fire broke out at 3 am yesterday on the 2nd floor of No. 17 大井街, Kowloon Walled City; it spread upstairs and five residents were burned) |
+| 第一張 (local news page), archive.org leaf n3, item 「城砦火警 五人受傷」 (本報訊), right half, middle; the list of the injured continues in the column right of the weather box | Nobody lived on the 2nd floor where the fire began; neighbours (街坊) suspected that a drug addict taking drugs there had started it. | "發生火警的二樓是無人居住的，街坊懷疑是道友吸毒失火" (the 2nd floor where the fire broke out was unoccupied; neighbours suspected a drug addict taking drugs caused the fire) |
+| 第一張 (local news page), archive.org leaf n3, item 「城砦火警 五人受傷」 (本報訊), right half, middle; the list of the injured continues in the column right of the weather box | Residents of the 3rd and 4th floors woke in their sleep and fled in a hurry; five were burned. | "三、四樓居民在夢中驚醒，慌忙逃走，五人被火灼傷" (the residents of the 3rd and 4th floors woke from their dreams and fled in panic; five were burned) |
+| 第一張 (local news page), archive.org leaf n3, item 「城砦火警 五人受傷」 (本報訊), right half, middle; the list of the injured continues in the column right of the weather box | The injured were a man of 30, a woman of 28 and a girl of 5, who were admitted to hospital, and boys of 7 and 9, who were treated and went home. The names agree with the 華僑日報 of the same day (lead-l1283), except the girl's given name: here its first character is unclear on the scan (it looks like 魁; the reader read 懋) and the second is 玲; the 華僑日報 has a different second character (read 翔). | "傷者：李元勝，男，三十歲" (the injured: 李元勝, male, 30) |
 ### lead-l1298: 大公報 (Ta Kung Pao) 1983-08-19: 「夏鼎基訪九龍城巡察街道街市等」
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1983-08-19
-- **Kind:** press
-- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPTKP19830819
-- **Other links:** https://archive.org/metadata/NPTKP19830819, https://archive.org/download/NPTKP19830819/NPTKP19830819.pdf
-- **Proof that it exists:** archive.org item NPTKP19830819, title '大公報 1983-08-19'; its OCR headline list has 「夏鼎基訪九龍城巡察街道街市等」
-- **What it gives (resolver's note, not checked):** The acting Governor's tour of Kowloon City on 18 Aug 1983 (the streets and the market), INFERRED from the GIS release; whether he looked at the City.
-- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 19 August 1983, 第五版: 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊). Internet Archive item NPTKP19830819, leaf n4, https://archive.org/details/NPTKP19830819
+- **Class:** primary (A daily newspaper report of an official visit of the day before (18 Aug 1983), made at the time. About the surroundings of the City, not the City.)
+- **Date of the record:** 1983-08-19
+- **Files:**
+  - `lead-l1298-n4-9ea1032c.jpg` (in `local/`, not in git): Page image of leaf n4 (pp. 4-5 spread) of 大公報 19 Aug 1983, with the visit item; https://archive.org/download/NPTKP19830819/page/n4.jpg; 3664781 bytes; SHA-256 `9cb59f3da89b2da2fbea6f01c1fb167cbee715b7bf6320556ab708633a575593`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPTKP19830819)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第五版 (p. 5), archive.org leaf n4 (a spread), item 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊), right half, middle | On the afternoon of 18 Aug 1983 ('yesterday' in the issue of 19 Aug) the Chief Secretary (布政司) 夏鼎基 toured Kowloon City with 苗禮善, Director of Home Affairs for Hong Kong and Kowloon (港九政務署長), and 李立新, the Kowloon City District Officer (九龍城政務專員). | "布政司夏鼎基昨日下午在港九政務署長苗禮善、九龍城政務專員李立新陪同下，巡視九龍城" (the Chief Secretary 夏鼎基, accompanied by the Director of Home Affairs 苗禮善 and the Kowloon City District Officer 李立新, toured Kowloon City yesterday afternoon) |
+| 第五版 (p. 5), archive.org leaf n4 (a spread), item 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊), right half, middle | The party looked down on the whole of 西頭村 from the roof of 嘉諾撒聖家書院, and the District Officer described the improvement of the village's drainage. | "夏鼎基一行在嘉諾撒聖家書院天台俯瞰西頭村的全貌" (夏鼎基's party looked down on the whole of 西頭村 from the roof of 嘉諾撒聖家書院) |
+| 第五版 (p. 5), archive.org leaf n4 (a spread), item 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊), right half, middle | INFERRED: Part of the houses of 西頭村 were to be cleared later in 1983 to build a park and to widen Carpenter Road (賈炳達道). INFERRED: 西頭村 is the squatter area beside the City and Carpenter Road its south edge (from the 華僑日報 report of the same day, lead-l1298-2, and the repo's maps); this report does not say so. | "西頭村部分房屋將於今年稍後時間清拆，以興建公園和擴闊賈炳達道" (part of the houses of 西頭村 will be cleared later this year to build a park and widen 賈炳達道) |
+| 第五版 (p. 5), archive.org leaf n4 (a spread), item 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊), right half, middle | The party then went round 木廠街, 北帝街 and other streets, 何家園 and the old Kowloon City market (九龍城舊街市). | "一行人前往木廠街、北帝街等街道及何家園、九龍城舊街市等地巡視" (the party then went to inspect streets such as 木廠街 and 北帝街, and 何家園 and the old Kowloon City market) |
+| 第五版 (p. 5), archive.org leaf n4 (a spread), item 「夏鼎基訪九龍城 巡察街道街市等」 (本報訊), right half, middle | This report does not say that the party went into or looked at the Walled City itself; the 華僑日報 of the same day (lead-l1298-2) says 夏鼎基 walked ten or twenty steps into a lane at its edge before he was stopped. | "巡視九龍城" (toured Kowloon City) |
 ### lead-l1298-2: 華僑日報 (Wah Kiu Yat Po) 1983-08-19: the fragments 「夏鼎基爵士」 「九龍城」 「城砦」
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1983-08-19
-- **Kind:** press
-- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPWK19830819
-- **Other links:** https://archive.org/metadata/NPWK19830819, https://archive.org/download/NPWK19830819/NPWK19830819.pdf
-- **Proof that it exists:** archive.org item NPWK19830819, title '華僑日報 1983-08-19'; its OCR headline list has the fragments 「夏鼎基爵士」 「九龍城」 「城砦」
-- **What it gives (resolver's note, not checked):** The same tour, with a mention of the City (城砦).
-- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Wah Kiu Yat Po (華僑日報), Hong Kong, 19 August 1983, 本港新聞: 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望 隨行人員及時阻止陋巷折回 深入瞭解當地社會實況」, with 「行程歷三小時 深入橫街陋巷 見到清拆木屋大有改善 機場難移噪音不易解決」 (特訊). Internet Archive item NPWK19830819, leaf n4, https://archive.org/details/NPWK19830819
+- **Class:** primary (A daily newspaper report of an official visit of the day before (18 Aug 1983), made at the time.)
+- **Date of the record:** 1983-08-19
+- **Files:**
+  - `lead-l1298-2-n4-c13988a1.jpg` (in `local/`, not in git): Page image of the 本港新聞 page (leaf n4) of 華僑日報 19 Aug 1983, with the visit report and a photo; https://archive.org/download/NPWK19830819/page/n4.jpg; 4464560 bytes; SHA-256 `216921b2c24cf512bf86aa887d2467afc55d394b82e38552dd658643f9a53785`; licence: No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper (https://archive.org/metadata/NPWK19830819)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), headline and lede | INFERRED: On 18 Aug 1983 ('yesterday' in the issue of 19 Aug) the acting Governor 夏鼎基爵士 toured Kowloon City as Chief Secretary (INFERRED: Sir Philip Haddon-Cave; the paper gives only the Chinese name); he almost wandered into the Walled City, but the officials with him stopped him and he stayed at its edge. | "幾乎誤入九龍砦城，後由於在場人員的阻止，只在邊沿徘徊" (he nearly wandered by mistake into the Kowloon walled city, but staff on the spot stopped him and he only lingered at the edge) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), headline | The headline says he did not enter the City and only looked at it from its edge. | "並未進入城砦 僅在邊沿瞭望" (did not enter the walled city; only looked from its edge) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), band 1 and the end of the article | The tour began at 3:30 pm and lasted about three hours, with 苗禮善 (Director of Home Affairs, about to retire), 李立新 (Kowloon City District Officer) and the Chief Secretary's assistant 華范美賢. | "夏鼎基爵士昨日下午三時半，在即將退休的港九政務署長苗禮善、九龍城政務專員李立新" (夏鼎基, at 3:30 pm yesterday, with the soon-retiring Director of Home Affairs 苗禮善 and the Kowloon City District Officer 李立新) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), column left of the headline | From the roof of a school on Junction Road (聯合道) he looked over 西頭村, the squatter area beside the City. It had a clearance the year before; a second clearance later in 1983 was for a park and the future widening of Carpenter Road (賈炳達道), and about 4,000 people were to be rehoused. | "而清拆行動將有四千人需要安置" (and the clearance would require some 4,000 people to be resettled) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), band beside the sub-headline 「行程歷三小時」, col. 1-6 | He then went to 獅子石道, which the paper calls the 'Ladies' Street' (女人街) of Kowloon City, to see the hawkers. He also went into a narrow back lane full of stored junk and the exhaust of restaurant kitchens. | "見到巷內隨處擺放的雜物，與及嗅到酒樓廚房所噴出的廢氣" (saw junk stored everywhere in the lane and smelled the exhaust blown out of restaurant kitchens) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), same band, col. 7-10 | Leaving that lane he walked, without meaning to, into a small lane at the end of 侯王道 in 西頭村; the paper says this lane was the link between Kowloon Walled City (九龍城寨) and the edge of 西頭村. | "該條小巷是九龍城寨與西頭村邊沿的連接處" (this small lane is the connecting point between Kowloon Walled City and the edge of 西頭村) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), same band, last col., to the next band | After he had gone ten or twenty steps into the lane, the District Officer 李立新 stopped him at once and took him to an empty site on Carpenter Road (賈炳達道) next to it, kept for a park. | "夏鼎基爵士走入該巷十多二十步後，政務專員李立新立即阻止" (after 夏鼎基 had walked some ten or twenty steps into the lane, District Officer 李立新 at once stopped him) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), second band | He then saw the markets of Fuk Lo Tsun Road (福佬村道) and 侯王道; the Kowloon City market on 侯王道 was to be rebuilt as a sports-and-market building of the Urban Council, due in 1986, with indoor halls, squash courts, a reading room, cooked-food stalls and a market. | "該座新大廈預期八六年完成" (the new building is expected to be completed in 1986) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), third band and the band left of the photo | At 北帝街, with the Secretary for District Administration (政務司) 鍾逸傑, he saw back lanes cleared by the Kowloon City District Board; the district had more than 200 back lanes with illegal structures, to be cleared over the next few years. | "該區有僭建物的後巷有二百多條" (the district has more than 200 back lanes with illegal structures) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), continuation block, lower centre | In 九龍城道 some hawkers saw the crowd arrive and thought it was a raid ('走鬼', the hawkers' cry when officers come), but there was no disorder. | "以爲是「走鬼」" (thought it was a 'run, ghosts' (hawker-control raid)) |
+| 本港新聞 page, archive.org leaf n4, top article 「夏鼎基爵士視察九龍城 並未進入城砦 僅在邊沿瞭望」 (特訊), band left of the photo | A fruit hawker, seeing his shirt wet with sweat and thinking he was thirsty, brought him two very large pears; he first wanted to refuse but then took them. | "一名生果小販，見夏爵士襯衣已被汗水所浸濕" (a fruit hawker, seeing that 夏鼎基's shirt was soaked with sweat) |
+
+- **Leads:**
+  - The Government Information Services press release on the tour of 18 Aug 1983 (the finder cites a GIS release for lead-l1298)
+  - The booklet with photos of the district that the Kowloon City District Officer 李立新 gave 夏鼎基 on 18 Aug 1983 (mentioned at the end of the article)
 ### lead-l1298-3: 香港工商日報 (Kung Sheung Daily News) 1983-08-19: the fragments 「九龍城」 「署督」 「夏鼎基」
 
-- **Creator:** Kung Sheung Daily News (香港工商日報)
-- **Date:** 1983-08-19
-- **Kind:** press
-- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPKS19830819
-- **Other links:** https://archive.org/metadata/NPKS19830819, https://archive.org/download/NPKS19830819/NPKS19830819.pdf
-- **Proof that it exists:** archive.org item NPKS19830819, title '香港工商日報 1983-08-19'; its OCR headline list has the fragments 「九龍城」 「署督」 「夏鼎基」
-- **What it gives (resolver's note, not checked):** The same tour of the acting Governor (署督).
-- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Daily News (香港工商日報), Hong Kong, Friday 19 August 1983, 第八頁, 本報訊: 「九龍城砦突然新鮮 署督夏鼎基亦往觀」, kicker 「風景人物依舊・未來情況如何」, with a photograph (本報記者攝). Scan: archive.org item NPKS19830819, leaf n7, https://archive.org/details/NPKS19830819/page/n7
+- **Class:** primary (A news report (本報訊) of a visit of the day before, by a reporter who walked with the party, with the words of officials. It is a record made at the time.)
+- **Date of the record:** 1983-08-19 (the visit: the afternoon of 18 Aug 1983, from about 3:30 p.m.)
+- **Files:**
+  - `lead-l1298-3-n7-d0eb854c.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n7 of archive.org item NPKS19830819, 香港工商日報 (Kung Sheung Daily News), 第八頁, with the article and its photograph; https://archive.org/download/NPKS19830819/page/n7.jpg; 4298990 bytes; SHA-256 `61ce05b711847c0f21a256e0a7717046af74965b0daf13154ca0321946d49530`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 香港工商日報 (Kung Sheung Daily News). (https://archive.org/details/NPKS19830819)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | On 18 Aug 1983 the acting Governor (署理港督), 夏鼎基, turned back just as he stepped into the edge of the City. | "署理港督夏鼎基爵士，在踏進城砦邊緣之際突掉頭折回" (Acting Governor Sir 夏鼎基 suddenly turned round and went back just as he stepped onto the edge of the Walled City.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | He turned from 賈炳達道 into the small sloping lane at the end of 侯王道, near 西頭邨. Most people took this lane to be part of the City. | "他自賈炳達道轉入西頭邨侯王道尾的小斜路時，已進入了一般人認為是九龍城城砦的地域" (When he turned from 賈炳達道 into the small sloping road at the end of 侯王道 by 西頭邨, he had entered ground that people generally regard as the Kowloon Walled City.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | About forty reporters and more than ten officials went with him. He walked about 30 metres into the lane. Then the District Officer (政務專員), 李立新, led him to turn round and walk out of the 'sensitive area'. | "夏氏在四十名記者及十餘位官員簇擁下，步行了約三十公尺，而政務專員李立新在此時却引領他折回來一個大轉身" (Surrounded by forty reporters and more than ten officials, 夏鼎基 walked about thirty metres, and District Officer 李立新 then, however, led him in a full turn back.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | He spent three full hours in the Kowloon City district (a 'half-day tour'). He said again and again that he had come only to look at the environment of 西頭邨 and of the Kowloon City district. | "夏鼎基爵士昨日在九龍城區作了足足三小時的「半日遊」" (Sir 夏鼎基 yesterday made a full three-hour 'half-day tour' of the Kowloon City district.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | When reporters asked about the 'situation' of the City, he did not answer. But he seemed very interested in the inside of the City. | "對於記者問及九龍城及城砦的「處境」問題，他沒有作答" (When reporters asked about the 'situation' of Kowloon City and the Walled City, he gave no answer.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | He gazed west from the roof of the building of the Kowloon City District Office (九龍城政務處), and looked at the City close up from the roof of 聖家女學校 on 聯合道. At the edge of the City along 賈炳達道 he seemed most interested in the run-down buildings on 'that side', and often put his head out at the roadside to look for the small lanes that lead in. | "他曾在九龍城政務處所屬大廈的天台遙望西方，又在聯合道聖家女學校的天台近看城砦" (He gazed far to the west from the roof of the building of the Kowloon City District Office, and looked at the Walled City close up from the roof of the 聖家 girls' school on 聯合道.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | Officials of 政務總署 said that his route had to pass near the City, but that he would not go into it, because there was 'nothing worth seeing'. | "夏氏的巡視區域難免會經過城砦附近，但不會進入該區，因為「沒有什麼好看的」" (夏鼎基's inspection area would inevitably pass near the Walled City, but he would not enter it, because there was 'nothing worth seeing'.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | The visit started at about 3:30 p.m. on 18 Aug 1983, when he turned from 賈炳達道 into the lane called 侯王道尾. | "夏爵士在昨午三時半左右仍自賈炳達道轉入一條名叫侯王道尾的小斜巷" (At about 3:30 yesterday afternoon Sir 夏 still turned from 賈炳達道 into a small sloping lane called 侯王道尾.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | People had always thought that the lanes there were part of the City. In the government's district plan, the few small sloping lanes near it were only the entrance passages of the City. | "在行政規劃上，這附近的幾條小斜巷只屬城砦的入口通道而已" (In administrative planning, the few small sloping lanes nearby are only entrance passages of the Walled City.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | The government said that the visit had been arranged two and a half months before (兩個半月前). But many people linked it with the visit of 許家屯 of the Xinhua News Agency (新華社) to the City ten days before. | "很多市民却聯想到「新華社」許家屯在十天前所作出的「一聲不響」前往九龍城砦遊歷的「創舉」" (Many people linked it with the 'bold first' of the Xinhua News Agency's 許家屯, who ten days before had gone, without warning, on a tour of the Kowloon Walled City.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right | The Government Information Services (政府新聞處) said that the visit was part of his weekly tour of districts as Chief Secretary (布政司). | "這是夏氏以布政司身份每週例行巡視港九地區的部份行程" (This was part of 夏鼎基's routine weekly tour of districts of Hong Kong and Kowloon in his capacity as Chief Secretary.) |
+| 香港工商日報 1983-08-19, 第八頁 (archive.org leaf n7), top right, photo caption (本報記者攝) | The photograph shows 夏鼎基 in a street of Kowloon City. Its caption says that he went round a big loop of the district and walked its streets and lanes. | "夏鼎基爵士在九龍城區兜了一個大圈，他走遍了該處的大街小巷" (Sir 夏鼎基 made a big loop around the Kowloon City district and walked all its streets and lanes.) |
 ### lead-l1223-1: 大公報 1962-03-21: 「為面臨拆遷事 城砦居民座談」 (headline as the archive.org OCR headline list gives it: 城破, INFERRED 城砦)
 
-- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
-- **Date:** 1962-03-21
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
-- **Link:** https://archive.org/details/NPTKP19620321
-- **Other links:** https://archive.org/download/NPTKP19620321/NPTKP19620321.pdf
-- **Proof that it exists:** archive.org item NPTKP19620321, title '大公报 1962-03-21'; its headline list (description) has '為面臨拆遷事城破居民座談'
-- **What it gives (resolver's note, not checked):** The first meeting of the City residents about the demolition notices of 19 March 1962 (two days after them): INFERRED the first protest that the residents' statement of 19 Jan 1963 names.
-- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 21 March 1962, 第一張第三版, short notice (credited, INFERRED, to 中聯訊): 「為面臨拆遷事 城砦居民座談」. Scan: archive.org item NPTKP19620321, leaf n2, https://archive.org/details/NPTKP19620321/page/n2
+- **Class:** primary (A short news notice of the day, about a meeting that the residents were to hold. It is a record made at the time.)
+- **Date of the record:** 1962-03-21
+- **Files:**
+  - `lead-l1223-1-n2-3d8a1dad.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n2 of archive.org item NPTKP19620321, 大公報 (Ta Kung Pao), 第一張第三版, with the short notice at the foot of the page; https://archive.org/download/NPTKP19620321/page/n2.jpg; 4044749 bytes; SHA-256 `4c46881afcad661005eb8a6d9774aee94ffbdc18f61051d5d6bceec50580e0b0`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 大公報 (Ta Kung Pao). (https://archive.org/details/NPTKP19620321)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1962-03-21, 第一張第三版 (archive.org leaf n2), bottom right | The notice is about the City residents who had received the demolition notices of the authorities. | "有關當局拆遷通知的九龍城砦居民" (The Kowloon Walled City residents [who received] the demolition notices of the authorities concerned.) |
+| 大公報 1962-03-21, 第一張第三版 (archive.org leaf n2), bottom right | INFERRED: The notice says that the City residents would hold a discussion meeting (座談會) at 9 p.m. on 21 Mar 1962. The print is broken: the 九 of 九時 has the same shape as the 九 of 九龍城砦 in the column before it (an earlier reading of 七時, 7 p.m., is wrong). INFERRED reading. | "九龍城砦居民，將於今晚九時舉行座談會" (The Kowloon Walled City residents will hold a discussion meeting at 9 o'clock tonight.) |
+| 大公報 1962-03-21, 第一張第三版 (archive.org leaf n2), bottom right | INFERRED: The meeting was to discuss the residents' views, and to ask the authorities together to take back the demolition order (拆遷成命). The print is broken: the character or two after 聯 and the two characters before 拆遷成命 cannot be read with certainty. INFERRED reading. | "商討他們的意見，聯…有關當局…拆遷成命" (To discuss their views and jointly [ask] the authorities concerned [to withdraw] the demolition order.) |
+| 大公報 1962-03-21, 第一張第三版 (archive.org leaf n2), bottom right | INFERRED: The notice is credited to a news agency. I read the credit as 中聯訊, INFERRED: the characters are broken. | "中聯訊" (Chung Luen news agency report (reading uncertain).) |
 ### lead-l1223-2: 大公報 1962-03-25: 「城砦居民反對拆遷 將於日內招待記者」 (with 「何文田京士柏坊眾盼合理安置」)
 
-- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
-- **Date:** 1962-03-25
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
-- **Link:** https://archive.org/details/NPTKP19620325
-- **Other links:** https://archive.org/download/NPTKP19620325/NPTKP19620325.pdf
-- **Proof that it exists:** archive.org item NPTKP19620325, title '大公报 1962-03-25'; a description search for the phrase '城砦居民反對拆遷' returns it
-- **What it gives (resolver's note, not checked):** The City residents' opposition to the demolitions and their plan to hold a press conference (March 1962).
-- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 25 March 1962, archive.org leaf n3, 本報訊: 「城砦居民反對拆遷 將於日內招待記者」, under one headline with 「何文田京士柏坊衆盼合理安置」. Scan: archive.org item NPTKP19620325, leaf n3, https://archive.org/details/NPTKP19620325/page/n3
+- **Class:** primary (A news report (本報訊) of a residents' meeting two days before. It is a record made at the time.)
+- **Date of the record:** 1962-03-25 (the residents' meeting: the evening of 23 Mar 1962)
+- **Files:**
+  - `lead-l1223-2-n3-aa01b968.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPTKP19620325, 大公報 (Ta Kung Pao), with the City report in the centre; https://archive.org/download/NPTKP19620325/page/n3.jpg; 3432992 bytes; SHA-256 `c13dd80391c774fd609ae976c9bcd69c018f2e7bb38400282bb74964d1c127c1`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 大公報 (Ta Kung Pao). (https://archive.org/details/NPTKP19620325)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | The kaifong (街坊) of the City opposed the notices of the Resettlement Department (徙置事務處) about the demolitions. | "九龍城砦街坊人士反對徙置事務處拆遷" (The kaifong people of the Kowloon Walled City oppose the Resettlement Department's demolition and removal.) |
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | Some days before 25 Mar 1962 the City residents had sent representatives to see the Secretary for Chinese Affairs (華民政務司). They had also hired an English barrister to fight the demolitions by law. | "除日前曾派代表往晤華民政務司外，並聘請英大律師依法力爭" (Besides sending representatives some days ago to see the Secretary for Chinese Affairs, they have also engaged an English barrister to contest it by law.) |
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | On the evening of 23 Mar 1962 the City residents' committee against the demolitions (城砦居民反對拆遷委員會) held a meeting of residents' representatives to decide what to do. | "該城砦居民反對拆遷委員會於前(廿三)日晚上召開居民代表大會" (The Walled City Residents' Anti-Demolition Committee held a residents' representatives' meeting on the evening of the day before yesterday (the 23rd).) |
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | The people at the meeting firmly declared that they would oppose the demolitions to the end. | "與會者堅決表示反對拆遷到底" (Those at the meeting firmly declared they would oppose the demolitions to the end.) |
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | The meeting said that the residents must raise enough money for the campaign, and must use legal procedure to ask the Hong Kong government to take back its order. | "必須籌備充份經費，實行依照法律手續請求港府收回成命" (They must raise sufficient funds and, following legal procedure, ask the Hong Kong government to withdraw its order.) |
+| 大公報 1962-03-25, archive.org leaf n3, centre, the first 本報訊 under the headline | The meeting decided to hold a press conference within a few days, and to write to the Secretary for Chinese Affairs and to the civic bodies to ask for support. | "並議決於日內招待各報記者，報告經過，及函華民政務司暨各社團請求支持" (It also resolved to receive the press within days to report what had happened, and to write to the Secretary for Chinese Affairs and to the civic bodies for support.) |
 ### lead-l1223-3: 大公報 1962-03-29: 「城砦居民反拆遷 呼籲各界予支持」
 
-- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
-- **Date:** 1962-03-29
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
-- **Link:** https://archive.org/details/NPTKP19620329
-- **Other links:** https://archive.org/download/NPTKP19620329/NPTKP19620329.pdf
-- **Proof that it exists:** archive.org item NPTKP19620329, title '大公报 1962-03-29'; its headline list has '城砦居民反拆遷呼籲各界予支持'
-- **What it gives (resolver's note, not checked):** The residents' appeal to the public for support against the demolitions (March 1962).
-- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 29 March 1962, archive.org leaf n3, 本報訊: 「城砦居民反拆遷 呼籲各界予支持」, with the subhead 「何文田街坊會代表訪當局」. Scan: archive.org item NPTKP19620329, leaf n3, https://archive.org/details/NPTKP19620329/page/n3
+- **Class:** primary (A news report (本報訊) that quotes an appeal of the residents' committee of 27 Mar 1962. It is a record made at the time.)
+- **Date of the record:** 1962-03-29 (the appeal: 27 Mar 1962)
+- **Files:**
+  - `lead-l1223-3-n3-e6f3cc7c.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPTKP19620329, 大公報 (Ta Kung Pao), with the City report at the lower right; https://archive.org/download/NPTKP19620329/page/n3.jpg; 3611604 bytes; SHA-256 `c0bdc24006f1f12c8c4f05b81b99885f555a33c7f1d5558a3447df75c0d1cc56`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 大公報 (Ta Kung Pao). (https://archive.org/details/NPTKP19620329)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1962-03-29, archive.org leaf n3, lower right, under the horizontal headline 城砦居民反拆遷 呼籲各界予支持 | On 27 Mar 1962 the City residents' joint committee against the demolitions (九龍城砦居民聯合反對拆遷委員會) sent an appeal to the civic bodies, labour unions, schools and the public of Hong Kong and asked for their real support. | "於二十七日發出向本港各社團、各工會、各學校、各界人士呼籲書，要求切實支持" (On the 27th it issued an appeal to all the civic bodies, labour unions, schools and people of all circles in Hong Kong, asking for real support.) |
+| 大公報 1962-03-29, archive.org leaf n3, lower right, under the horizontal headline 城砦居民反拆遷 呼籲各界予支持 | The appeal asked the authorities to respect the traditional rights of the City residents and to order the Resettlement Department (徙置事務處) to take back its order. | "促請有關當局尊重城砦居民傳統權利，責令徙置事務處收回成命" (It urged the authorities concerned to respect the traditional rights of the Walled City residents and to order the Resettlement Department to withdraw its order.) |
+| 大公報 1962-03-29, archive.org leaf n3, lower right, under the horizontal headline 城砦居民反拆遷 呼籲各界予支持 | The appeal said that the City held very many houses, and that most of them were small businesses and workshops, doctors' and dentists' clinics (醫務所), and cultural and educational bodies. | "城內民房甚多，大部分爲小工商業、醫務所及文化教育機構" (In the City there are very many houses, mostly small industrial and commercial businesses, medical clinics and cultural and educational institutions.) |
+| 大公報 1962-03-29, archive.org leaf n3, lower right, under the horizontal headline 城砦居民反拆遷 呼籲各界予支持 | The appeal said that nearly all the residents were law-abiding people who did not quarrel with anyone. | "居民絕大多數安分守己，與人無爭" (The great majority of the residents keep to their own affairs and quarrel with no one.) |
+| 大公報 1962-03-29, archive.org leaf n3, lower right, under the horizontal headline 城砦居民反拆遷 呼籲各界予支持 | The appeal said that the order to demolish and resettle would make the residents lose at once the place on which their lives depended. It called on the public to oppose the measure firmly. | "此次被令拆遷徙置，將使居民頓失生活寄托之所" (This order to demolish and resettle will make the residents suddenly lose the place their lives rest on.) |
+
+- **Leads:**
+  - The appeal letter (呼籲書) of 九龍城砦居民聯合反對拆遷委員會 of 27 Mar 1962, sent to the schools, civic bodies, labour unions and public of Hong Kong. 大公報 1962-03-29 quotes it only in part (略謂).
 ### lead-l1223-4: 大公報 1962-04-02: 「城砦居民反對拆遷 招待記者訴說困難」
 
-- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
-- **Date:** 1962-04-02
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
-- **Link:** https://archive.org/details/NPTKP19620402
-- **Other links:** https://archive.org/download/NPTKP19620402/NPTKP19620402.pdf
-- **Proof that it exists:** archive.org metadata: title '大公报 1962-04-02', subject 'Ta Kung Pao; 大公報', collection china-mail; a description search for the phrase '城砦居民反對拆遷' returns it; its headline list has '城砦居民反對拆遷招待記者訴說困難'
-- **What it gives (resolver's note, not checked):** The residents' press conference of about 1 April 1962, where they told reporters of their difficulties: the first public protest against the clearance plan of 1962, with the residents' own account of their homes and lives.
-- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 2 April 1962, 第四版, 本報訊: 「城砦居民反對拆遷 招待記者訴說困難」. Scan: archive.org item NPTKP19620402, leaf n3, https://archive.org/details/NPTKP19620402/page/n3
+- **Class:** primary (A short news report (本報訊) of a press conference of the day before. It is a record made at the time.)
+- **Date of the record:** 1962-04-02 (the press conference: 2 p.m. on 1 Apr 1962)
+- **Files:**
+  - `lead-l1223-4-n3-cf3a8beb.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPTKP19620402, 大公報 (Ta Kung Pao), 第四版, with the City report right of centre; https://archive.org/download/NPTKP19620402/page/n3.jpg; 3469802 bytes; SHA-256 `21f8ad7d4f13fffe59f12400f535718ad0f36f53db2c22d9a536c1cc3a7ad724`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 大公報 (Ta Kung Pao). (https://archive.org/details/NPTKP19620402)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1962-04-02, 第四版 (archive.org leaf n3), right of centre, below the headline 大埔道荒草叢中昨發現浴血男屍 | At 2 p.m. on 1 Apr 1962 the residents' joint committee against the demolitions, 九龍城砦居民聯合反對拆遷委員會, held a press conference in the 龍城學校 school. | 「九龍城砦居民聯合反對拆遷委員會」昨日下午二時假龍城學校舉行記者招待會 (The 'Kowloon Walled City Residents' Joint Committee against Demolition and Removal' held a press conference at 2 p.m. yesterday at the 龍城 School.) |
+| 大公報 1962-04-02, 第四版 (archive.org leaf n3), right of centre, below the headline 大埔道荒草叢中昨發現浴血男屍 | Some tens of representatives of the City residents came to the press conference. | "出席者有城砦居民代表數十人" (Those present included several tens of representatives of the Walled City residents.) |
+| 大公報 1962-04-02, 第四版 (archive.org leaf n3), right of centre, below the headline 大埔道荒草叢中昨發現浴血男屍 | The residents told the reporters that the City held many houses, and also many businesses and workshops, medical practices (醫務), and cultural and educational bodies. | "城砦內民房甚多，亦有不少工商業醫務及文化教育機關" (Inside the Walled City there are very many houses, and also not a few industrial, commercial and medical businesses and cultural and educational institutions.) |
+| 大公報 1962-04-02, 第四版 (archive.org leaf n3), right of centre, below the headline 大埔道荒草叢中昨發現浴血男屍 | The residents said that if they were ordered to move out and be resettled, they would lose at once the place on which their lives depended. They asked the Hong Kong government to take back its order. | "若一旦被令拆遷徙置，將使他們頓失生活寄托之所，盼港府收回成命" (If they were once ordered to move out and be resettled, they would suddenly lose the place their lives rest on; they hope the Hong Kong government will withdraw its order.) |
 ### lead-l1253-1: 華僑日報 1958-02-28, 本港新聞: 「潮州幫中有名人物 肥仔佳喪命九龍城 屍體被草蓆包裹放在公廁側 胸背等處有纍纍三角銼傷痕」, with 「龍津路一百號二樓 凌晨出現打鬥聲響 警探大搜兩木屋區 捕獲疑犯搜出血銼」
 
-- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong, 特訊
-- **Date:** 1958-02-28
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the killing (27 Feb 1958).)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field; private upload in the 'china-mail' collection; copyright of the newspaper.
-- **Link:** https://archive.org/details/NPWK19580228/page/n5
-- **Other links:** https://archive.org/download/NPWK19580228/page/n5.jpg, https://archive.org/download/NPWK19580228/NPWK19580228.pdf
-- **Proof that it exists:** archive.org item NPWK19580228, title '華僑日報 1958-02-28'; the page image of leaf n5 (本港新聞, 一九五八年二月廿八日) has the headline '潮州幫中有名人物 肥仔佳喪命九龍城' and the text '死者名柯錦程，又名肥仔佳，年約卅餘歲，潮州人'
-- **What it gives (resolver's note, not checked):** The killing in the City in the early morning of 27 Feb 1958: the victim 柯錦程 (肥仔佳), about 30-odd, Chiu Chow, a money-lender; the fight heard on the 2nd floor of No. 100 Lung Chun Road (龍津路), an opium den (煙格) with a food shop on the ground floor and a school on the 3rd floor; the body wrapped in a straw mat beside a public latrine; the police search of two hut areas and the arrest of a suspect with a bloody file. It also gives the residents' name for the City as a 'three-no-control' place (三不管).
-- **Lead:** L1253 (cited by lead-l0111, hk-chinese-press-1947-1984)
-- **Notes:** The name in this report is 柯錦程; the later reports (lead-l0111, lead-l0111-2) write 柯金城. Earlier history (1958), but it describes a City building (food shop, opium den, school in one house on 龍津路) and the latrines.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Wah Kiu Yat Po (華僑日報), Hong Kong, Friday 28 February 1958, 第二張第二頁 (港聞 二), 本港新聞, 特訊: 「潮州幫中有名人物 肥仔佳喪命九龍城 屍體被草蓆包裹放在公廁側 胸背等處有纍纍三角銼傷痕」, subheads 「龍津路一百號二樓 凌晨出現打鬥聲響 警探大搜兩木屋區 捕獲疑犯搜出血銼」. Scan: archive.org item NPWK19580228, leaf n5, https://archive.org/details/NPWK19580228/page/n5
+- **Class:** primary (A news report of the next day (特訊). Its narration of the killing, the search and the words of the shop worker and of a neighbour are a record made at the time. It stays in primary-sources.)
+- **Date of the record:** 1958-02-28 (the events: the early morning and afternoon of 27 Feb 1958)
+- **Files:**
+  - `lead-l1253-1-n5-7a857754.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n5 of archive.org item NPWK19580228, 華僑日報 (Wah Kiu Yat Po), 第二張第二頁 (港聞二), with the article in the upper middle; https://archive.org/download/NPWK19580228/page/n5.jpg; 4895570 bytes; SHA-256 `2137ca0472587e1785ace3da63a49e69d006c34373b8756a13fd2548bfbd1886`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 華僑日報 (Wah Kiu Yat Po). (https://archive.org/details/NPWK19580228)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | On the morning of 27 Feb 1958 a Chiu Chow (潮州) man was stabbed to death inside the City. His killers wrapped the body in a mat and left it beside a public latrine. | "藏垢納污的九龍城砦內，發生一宗潮籍男子被人刺斃後，用草蓆包裹，棄於公廁側" (Inside the filthy Kowloon Walled City, a Chiu Chow man was stabbed to death, wrapped in a straw mat and dumped beside a public latrine.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | After the police had the report, they sent a large team of detectives to the scene to investigate and to hunt for the killers. | "警方據報，派出大隊探員到場展開偵查，並進行搜捕兇徒工作" (On the report, the police sent a large team of detectives to the scene to investigate and to search for the killers.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | On the afternoon of 27 Feb 1958 the police took a number of men to the station for questioning. They kept two of them under close guard and handcuffed them on the way back to the station. | "警方曾拘獲若干人帶署訊問，其中兩人看管極嚴重，押解返署途中，加上手銬" (The police held a number of people and took them to the station for questioning; two of them were closely guarded and handcuffed on the way back to the station.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | Passers-by found the body after dawn, in a dark corner at the turn of a public latrine not far from Lung Chun Road (龍津道). A straw mat covered the body, the head and the feet showed outside it, and blood seeped through the gaps of the mat. | "有途人行經龍津道不遠一間公廁轉角暗隅，見有一張草蓆裹着一個人體，頭和腳都露出蓆外" (Passers-by going past a dark corner at the turn of a public latrine not far from Lung Chun Road saw a straw mat wrapped round a human body, with the head and feet outside the mat.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The passers-by told the beat constable on duty near 西頭道. The constable looked and telephoned the police station. | "西頭道附近當值段警，段警到場查看後，即以電話報告警署" (... the beat constable on duty near 西頭道; after the constable looked at the scene, he reported to the station by telephone.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | Soon the Superintendent of Kowloon City Police Station (九龍城警署), 方奕輝, a Chinese detective sergeant (華探長) 黎民佑 and other detectives came to the scene. | "九龍城警署警司方奕輝、華探長黎民佑、探目林" (Kowloon City Police Station Superintendent 方奕輝, Chinese Detective Sergeant 黎民佑, Detective Corporal 林 ...) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The detectives found a broken trail of blood on the street. They followed it to No. 100 Lung Chun Road (龍津路一百號). There were spots of blood on the stairs, and most blood was at the door of the second floor. | "乃循血跡跟尋，一直至龍津路一百號，梯間又有斑斑血點，尤以二樓門前血跡尤甚" (They followed the blood trail all the way to No. 100 Lung Chun Road; on the stairs there were more spots of blood, most of all in front of the second-floor door.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The second-floor door was half shut and the flat was empty. Inside, plank beds stood joined together, like a so-called opium den (烟格). The furniture was in disorder, as if a fight had taken place. | "樓內寂然無人，屋內佈置則板床相連，似為一般所謂「烟格」" (The flat was silent and empty; inside, plank beds were joined together, like what is generally called an 'opium den'.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The detectives searched under the beds and in each room. They found opium lamps, opium pipes and pillows, the gear for smoking opium, and then several melon knives (西瓜刀) and butcher's knives (牛肉刀). | "搜出若干烟燈、烟槍、枕頭等用以吸食鴉片烟的用具，繼又搜出若干柄西瓜刀和牛肉刀等" (They found a number of opium lamps, opium pipes, pillows and other gear for smoking opium, and then several melon knives and beef knives.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The people of the flat had all fled. The police took the opium gear and the knives back to the station as evidence. | "但因屋中人均已逃去，警方遂得將烟具和刀械撥返警署存查" (But because the people of the flat had all fled, the police took the opium gear and the knives back to the station for the record.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | At No. 100 Lung Chun Road (龍津路一百號) the ground floor was an eating shop (食物館), the second floor was the opium den and the third floor was a school. | "查龍津路一百號二樓，地下為食物館，三樓乃學校" (No. 100 Lung Chun Road, second floor: the ground floor is an eating shop, and the third floor is a school.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The eating shop on the ground floor of No. 100 Lung Chun Road opened every day at 4 a.m. | "該食物館於每日凌晨四時即已開市" (This eating shop opens for business at 4 a.m. every day.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | A worker of the eating shop said that at about 4 a.m. on 27 Feb 1958 he heard a rumbling (隆隆) on the floor boards of the second floor. The noise was like a fight among several men. The two characters after 隆隆 are blurred, and I do not quote them. | "昨天凌晨四時左右，聽聞二樓樓板隆隆……，其嘈雜的程度，仿如數人進行毆鬥" (At about 4 a.m. yesterday he heard a rumbling on the second-floor boards; the noise was like several people fighting.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The worker then heard a man shout for help for a short time. A few minutes later several men came down the stairs one by one. Some time later two men carried a bundle wrapped in a straw mat down the stairs. | "相隔數分鐘，見有數男子魚貫下樓，又過了不久，再見兩男子扛一草蓆包裹的東西下樓" (A few minutes later he saw several men come down the stairs one after another; not long after, he saw two men carry down a thing wrapped in a straw mat.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | A neighbour said that killings often happened in the City, which people called the 'three-no-control' (三不管) place. Big men walked openly in the streets in daylight with sharp blades. | "有三不管之稱的九龍城砦，斬殺血案，時有發生，甚至常有不少大漢，明目張胆，在天光白日下，手持鋒利刀劍" (In the Kowloon Walled City, called the 'three-no-control' place, bloody killings often happen; many big men even openly carry sharp blades in broad daylight.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The same neighbour said that the residents of the City had learnt to mind their own business and did not ask about such events. | "此處居民已養成「自掃門前雪」的習慣，對此類事件不加聞問的" (The residents here have formed the habit of 'sweeping the snow from their own doorstep' and do not ask about such events.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | INFERRED: The dead man was 柯錦程, called 肥仔佳 (Fat Boy Kai). He was about thirty-odd years old, a Chiu Chow man with no fixed address in the City. The third character of the name is blurred on this page: the reading 程 is INFERRED. The 大公報 of the same day (lead-l1253-2) prints the name as 柯錦城. | "死者名柯錦程，又名肥仔佳，年約卅餘歲，潮州人，在城砦內居無定址" (The dead man was named 柯錦程, also called 肥仔佳, about thirty-odd years old, Chiu Chow, with no fixed address inside the City.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | 柯錦程 had lived in the underworld for many years and also lent money at high interest. Among the Chiu Chow gang (潮邦) he was a man of some note. | "間中又放出高利貸，在潮邦裏也算是有數人物" (From time to time he also lent money at high interest; in the Chiu Chow gang he counted as a notable figure.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | The body had many wounds on the chest and back, made with a three-cornered file (三角銼). | "他的屍體胸背等處，有很多被三角銼所刺的傷口" (His body had many wounds on the chest, back and other places, stabbed with a triangular file.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | INFERRED: On the afternoon of 27 Feb 1958 police detectives searched the squatter hut areas 老虎岩 and 虎尾村, and held a number of people. The name 虎尾村 is blurred on this page; the 大公報 of the same day (lead-l1253-2) prints it clearly (老虎岩虎尾村山下街). | "警方探員曾往搜查老虎岩和虎尾村等木屋區" (Police detectives went to search the squatter areas of 老虎岩, 虎尾村 and others.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | In the hut of one of the men they held, the police found a three-cornered file with blood on it. | "警方在他所住的木屋內，搜出一柄染有血跡的三角銼" (The police found a triangular file stained with blood in the hut where he lived.) |
+| 華僑日報 1958-02-28, 第二張第二頁 (港聞二), archive.org leaf n5 | From their investigation the police believed it was a revenge killing (仇殺), done by more than one man. | "相信本案是仇殺案件，相信下手的兇徒不止一人" (They believed this was a revenge killing and that there was more than one killer.) |
 ### lead-l1253-2: 大公報 1958-02-28: 「龍城毒窟謀殺案 警方拘一疑兇 一煙格內人去樓空 遺有西瓜刀 死者是個煙鬼 靠放高利貸為生」 (OCR of the headline list)
 
-- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
-- **Date:** 1958-02-28
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the killing.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of 大公報.
-- **Link:** https://archive.org/details/NPTKP19580228
-- **Other links:** https://archive.org/download/NPTKP19580228/NPTKP19580228.pdf
-- **Proof that it exists:** archive.org item NPTKP19580228, title '大公報 1958-02-28'; its headline list (description) has '龍城毒窟謀殺案警方拘一疑兇一煙格內人去樓空遺有西瓜刀死者是個煙鬼靠放高利貸為生'
-- **What it gives (resolver's note, not checked):** A second report of the killing of 27 Feb 1958: the arrest of a suspect, the empty opium den with a melon knife left in it, and the victim as an opium smoker who lived on money-lending.
-- **Lead:** L1253 (cited by lead-l0111, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet: not on leaf n4 (第五版); look at the other local news page. The 工商日報 of the same day (NPKS19580228) also has the case in its keyword list (九龍城, 西頭村, 男子, 公廁, 警方) but not on leaf n5; not listed as a candidate.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Ta Kung Pao (大公報), Hong Kong, 28 February 1958, archive.org leaf n3, 本報訊: 「龍城毒窟謀殺案 警方拘一疑兇 一煙格內人去樓空遺有西瓜刀 死者是個煙鬼靠放高利貸為生」. Scan: archive.org item NPTKP19580228, leaf n3, https://archive.org/details/NPTKP19580228/page/n3
+- **Class:** primary (A news report (本報訊) of the next day, with the words of local residents. It is a record made at the time. A twin of lead-l1253-1 (華僑日報 of the same day), with some details that differ.)
+- **Date of the record:** 1958-02-28 (the events: 27 Feb 1958, and a quarrel about three days before)
+- **Files:**
+  - `lead-l1253-2-n3-6986c3c0.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPTKP19580228, 大公報 (Ta Kung Pao), with the article at the middle left; https://archive.org/download/NPTKP19580228/page/n3.jpg; 5567736 bytes; SHA-256 `fa4a29ab5285bb89b46e0cfdaa05f1726abf55e96380560f64f91714c5371c97`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 大公報 (Ta Kung Pao). (https://archive.org/details/NPTKP19580228)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | On the morning of 27 Feb 1958 a bloody body wrapped in a straw mat was found in front of the public latrine of 西頭村 in Kowloon City. (The 華僑日報 of the same day puts the latrine near Lung Chun Road (龍津道).) | "九龍城西頭村公廁前，昨晨發現一具用草蓆包裹的血淋淋的屍體" (In front of the public latrine of 西頭村, Kowloon City, a blood-soaked body wrapped in a straw mat was found yesterday morning.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | The body had more than forty knife wounds, and marks of blows to the head with a hard object. The summer shirt and Western trousers of the dead man were soaked with blood. (The 華僑日報 says the wounds were made with a three-cornered file.) | "死者身上有刀斬痕四十餘處，同時有硬物擊傷頭部的痕跡" (The dead man had more than forty slash wounds, and there were also marks of a hard object striking the head.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | After the report the police at first judged it to be a murder. On the afternoon of 27 Feb 1958 they arrested a suspect in a hut with no door number on 山下街 in 虎尾村, 老虎岩. | "同日下午在老虎岩虎尾村山下街一無門牌木屋內拘獲一名疑兇" (On the afternoon of the same day they arrested a suspect in an unnumbered wooden hut on 山下街, 虎尾村, 老虎岩.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | Neighbours knew the dead man as 柯錦城. He was about thirty years old and a Chiu Chow (潮州) man. (The 華僑日報 of the same day writes 柯錦程; the alias here is printed 柯城.) | "本案死者經街坊認出名叫柯錦城" (The dead man was recognised by the kaifong as 柯錦城.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | 柯錦城 often went to the opium den on the second floor of No. 100 Lung Chun Road (龍津路一百號二樓) in the City. He lived by money-lending at high interest (放貴利) and other dishonest means. | "一向在九龍城砦龍津路一百號二樓的鴉片煙格出入，平日靠放貴利及不正當方式謀生" (He had long frequented the opium den on the second floor of No. 100 Lung Chun Road in the Kowloon Walled City, and usually made a living by usury and other improper means.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | A deputy head of the Kowloon CID (九龍副偵緝處長), 哥羅夫, led detectives to the opium den on Lung Chun Road. | "隨由九龍副偵緝處長哥羅夫率領探長" (Then the Deputy Head of Kowloon CID, 哥羅夫, led detective sergeants ...) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | When the police went into the den it was silent and empty. Opium lamps and things of daily use lay all over the floor, and several melon knives (西瓜刀) lay on a table. | "僅鴉片煙燈及日用物品棄滿一地；此外有西瓜刀多柄放置桌上" (Only opium lamps and daily things lay scattered over the floor; besides, several melon knives lay on a table.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | Local residents said that the opium den was usually busy, with many people going in and out. The dead man was a regular customer and often smoked or slept there. | "上址煙格平日頗旺市，進出人物甚多，死者就是熟客之一，經常在上址抽煙或睡宿" (The opium den there was usually busy, with many people coming and going; the dead man was one of the regulars, often smoking or sleeping there.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | Residents said that 柯錦城 went out at night and came back early in the morning. Late at night he lent money at high interest in gambling dens. | "此人習慣夜出早歸，深夜在賭場放貴利為生" (This man was in the habit of going out at night and returning early; late at night he made his living lending money at high interest in gambling dens.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | About three days before the killing, 柯錦城 quarrelled with a worker (夥計) of the opium den, and the noise was heard in the street. He went down the stairs cursing and said someone had cheated him. After the quarrel he still came to the den. | "大約三天前，死者曾與一個煙格夥計發生爭執，雙方爭吵聲傳至街外" (About three days earlier the dead man had a dispute with a worker of the opium den; the sound of their quarrel carried to the street outside.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | On the morning of the killing someone heard footsteps and other noises on the second floor, but paid no attention, until the police came. | "昨晨發生慘案時，有人聽到二樓有腳步聲及其他雜聲，惟不以為意" (When the tragedy happened yesterday morning, someone heard footsteps and other noises on the second floor but did not pay attention.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | The owner and the workers of the opium den at No. 100 Lung Chun Road had all fled. They took the valuable opium pipes and the opium paste with them. | "龍津路一百號二樓煙格主人及夥伴，已全部逃匿無蹤，連值錢的煙槍、煙膏也被帶走" (The owner and workers of the second-floor opium den at No. 100 Lung Chun Road have all fled without trace, taking even the valuable opium pipes and opium paste.) |
+| 大公報 1958-02-28, archive.org leaf n3, middle left, below 冷氣南下今天續涼 | At 4 p.m. on 27 Feb 1958 the police traced a man to the hut on 山下街 in 虎尾村, 老虎岩, and arrested him. | "昨天下午四時，警方追蹤到老虎岩虎尾村山下街一無門牌木屋，拘獲一名疑犯" (At 4 p.m. yesterday the police traced him to an unnumbered wooden hut on 山下街, 虎尾村, 老虎岩, and arrested a suspect.) |
 ### lead-l1267-1: 工商晚報 1976-04-20, 第二頁: 「搜查九龍城砦一樓宇 破獲製毒品機關 毒梟在逃警方追緝中」 (本報訊)
 
-- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong, 本報訊
-- **Date:** 1976-04-20
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the raid.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
-- **Link:** https://archive.org/details/NPKSE19760420/page/n1
-- **Other links:** https://archive.org/download/NPKSE19760420/page/n1.jpg, https://archive.org/download/NPKSE19760420/NPKSE19760420.pdf
-- **Proof that it exists:** archive.org item NPKSE19760420, title '工商晚報 1976-04-20'; the page image of leaf n1 (第二頁, 中華民國六十五年四月二十日) has the headline '搜查九龍城砦一樓宇 破獲製毒品機關 毒梟在逃警方追緝中' and the text '該處是九龍城龍津道一號一樓宇，警方破門而入時，屋內空無一人'
-- **What it gives (resolver's note, not checked):** The police raid on a flat at No. 1 Lung Chun Road (龍津道) in the City (INFERRED 19 Apr 1976): the police broke the door of an empty flat and found suspected heroin pills, 16 lb of an unknown powder, heroin tubes, two opium pipes and drug-making tools; the police thought it a place for making and storing heroin pills; the owner escaped.
-- **Lead:** L1267 (cited by lead-l0172, hk-chinese-press-1947-1984)
-- **Notes:** The first raid of the 'second in three days' of lead-l0172; the 工商晚報 of 22 Apr calls the raid of 21 Apr the 'fourth in three days', thus there were other raids; look in the papers of 20-21 Apr for them.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Evening News (工商晚報), Hong Kong, Tuesday 20 April 1976, 第二頁, 本報訊: 「搜查九龍城砦一樓宇 破獲製毒品機關 毒梟在逃警方追緝中」. Scan: archive.org item NPKSE19760420, leaf n1, https://archive.org/details/NPKSE19760420/page/n1
+- **Class:** primary (A news report (本報訊) of the raid of the day before. It is a record made at the time.)
+- **Date of the record:** 1976-04-20 (the raid: from 4 p.m. on 19 Apr 1976, 昨午 / 昨日下午四時)
+- **Files:**
+  - `lead-l1267-1-n1-817cdc9b.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n1 of archive.org item NPKSE19760420, 工商晚報 (Kung Sheung Evening News), 第二頁, with the article at the top centre; https://archive.org/download/NPKSE19760420/page/n1.jpg; 5403228 bytes; SHA-256 `a0fea553fc0185f50c025838b62a044d19281bb647b157ee5b940370b225e855`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 工商晚報 (Kung Sheung Evening News). (https://archive.org/details/NPKSE19760420)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | On the afternoon of 19 Apr 1976 the detective squad of Kowloon City Police Station (九龍城警署) made a surprise search of a building in the City and broke up a place for making drugs. | "九龍城警署探隊，昨午在九龍城砦突擊搜查一樓宇，粉碎一個製造毒品機關" (The Kowloon City Police Station detective squad yesterday afternoon made a surprise search of a building in the Kowloon Walled City and smashed a drug-making operation.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | The man who ran the drug-making place escaped in time. The police were hunting for him, but up to the time of the report no one had been arrested. | "機關的主持人及時逃去，刻下警方已加緊追緝毒梟的下落，但迄今仍未有人被捕" (The head of the operation escaped in time; the police are now stepping up the hunt for the drug boss, but so far no one has been arrested.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | The raid started at 4 p.m. on 19 Apr 1976. The place was a building at No. 1 Lung Chun Road (龍津道) in the City. | "昨日下午四時開始，該處是九龍城龍津道一號一樓宇" (It started at 4 p.m. yesterday; the place was a building at No. 1 Lung Chun Road, Kowloon City.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | The police broke the door open. Nobody was inside. | "警方破門而入時，屋內空無一人" (When the police broke in through the door, the flat was empty.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | In a detailed search the police found 6 lb of suspected heroin pills, 18 lb of an unknown suspect powder, 9 heroin tubes, 2 opium pipes and a large lot of drug-making tools. (The plan's note says 16 lb of powder; the scan clearly gives 十八磅, 18 lb.) | "檢獲六磅可疑海洛英丸，十八磅不知名的可疑粉末，九支海洛英管，兩支鴉片煙槍，以及一大批製毒工具" (They seized 6 lb of suspected heroin pills, 18 lb of an unknown suspected powder, 9 heroin tubes, 2 opium pipes and a large batch of drug-making tools.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | The police thought that the place was a den (架步) for making and storing heroin pills. | "警方懷疑該處是一個製造及貯藏海洛英丸的架步" (The police suspect the place was a den for making and storing heroin pills.) |
+| 工商晚報 1976-04-20, 第二頁 (archive.org leaf n1), top centre | At the time of the report the police were still counting the value of the drugs, and the inquiry went on. | "被檢獲毒品的價值警方尚在統計中" (The value of the seized drugs is still being calculated by the police.) |
 ### lead-l1267-2: 香港工商日報 1976-04-20: the City item with the keywords 毒品價, 戒毒者, 城砦, 製毒機關 (OCR keyword list; headline not known)
 
-- **Creator:** Kung Sheung Daily News (工商日報), Hong Kong
-- **Date:** 1976-04-20
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the morning after the raid.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
-- **Link:** https://archive.org/details/NPKS19760420
-- **Other links:** https://archive.org/download/NPKS19760420/NPKS19760420.pdf
-- **Proof that it exists:** archive.org item NPKS19760420, title '香港工商日報 1976-04-20'; its keyword list (description) has '城砦' and '製毒機關'
-- **What it gives (resolver's note, not checked):** A second report of the raid on the drug-making place in the City (INFERRED the same raid at No. 1 Lung Chun Road), with, INFERRED from the keywords, drug prices and addicts.
-- **Lead:** L1267 (cited by lead-l0172, hk-chinese-press-1947-1984)
-- **Notes:** Leaf not found yet. 大公報 of the same day (NPTKP19760420) has '城[寨]有製毒機關 搜出一批毒品及製毒儀器' in its headline list (leaf not found); a third twin.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Daily News (香港工商日報), Hong Kong, Tuesday 20 April 1976, 第八頁, 本報訊: 「城砦破獲製毒機關 檢獲六磅海洛英」. Scan: archive.org item NPKS19760420, leaf n7, https://archive.org/details/NPKS19760420/page/n7
+- **Class:** primary (A news report (本報訊) of the raid of the day before. It is a record made at the time, and a twin of lead-l1267-1.)
+- **Date of the record:** 1976-04-20 (the raid: from 4 p.m. on 19 Apr 1976)
+- **Files:**
+  - `lead-l1267-2-n7-ff297952.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n7 of archive.org item NPKS19760420, 香港工商日報 (Kung Sheung Daily News), 第八頁, with the article at the middle left and the feature on drug prices at the top; https://archive.org/download/NPKS19760420/page/n7.jpg; 4290848 bytes; SHA-256 `406b67403ecec43cbb165199ef7e3497488b59bbc643d21ff72152c000cca870`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 香港工商日報 (Kung Sheung Daily News). (https://archive.org/details/NPKS19760420)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 香港工商日報 1976-04-20, 第八頁 (archive.org leaf n7), middle left | On 19 Apr 1976 the detective squad of Kowloon City Police Station broke up a drug-making place on Lung Chun Road (龍津道) in the City and seized a large lot of suspect drugs. Nobody was arrested. (The report writes 製造機關, 'a making place'; the headline writes 製毒機關.) | "九龍城警署探隊，昨日在九龍城砦龍津道破獲一個製造機關。檢獲大批可疑毒品，但無人被捕" (The detective squad of Kowloon City Police Station yesterday broke up a manufacturing set-up on Lung Chun Road in the Kowloon Walled City. A large lot of suspect drugs was seized, but no one was arrested.) |
+| 香港工商日報 1976-04-20, 第八頁 (archive.org leaf n7), middle left | The raid began at 4 p.m. on 19 Apr 1976, at a building at No. 1 Lung Chun Road. When the police broke the door open the flat was empty. | "昨日下午四時開始，該處是九龍城龍津道一號一樓宇，警方破門而入時，屋內空無一人" (It began at 4 p.m. yesterday; the place was a building at No. 1 Lung Chun Road, Kowloon City; when the police broke in, the flat was empty.) |
+| 香港工商日報 1976-04-20, 第八頁 (archive.org leaf n7), middle left | The police found 6 lb of suspected heroin pills, 18 lb of an unknown suspect powder, 9 heroin tubes, 2 opium pipes and a large lot of drug-making tools. The weights are the same as in the 工商晚報 of the same day. | "檢獲六磅可疑海洛英丸，十八磅不知名的可疑粉末，九支海洛英管，兩支鴉片煙槍" (They seized 6 lb of suspected heroin pills, 18 lb of an unknown suspected powder, 9 heroin tubes and 2 opium pipes.) |
+| 香港工商日報 1976-04-20, 第八頁 (archive.org leaf n7), middle left | The police thought that the place was a den (架步) for making and storing heroin pills. They were still counting the value of the drugs. | "警方懷疑該處是一個製造及貯藏海洛英丸的架步" (The police suspect the place was a den for making and storing heroin pills.) |
+
+- **Leads:**
+  - 大公報 1976-04-20 (archive.org NPTKP19760420): 「城[寨]有製毒機關 搜出一批毒品及製毒儀器」, a third report of the same raid; it is in the headline list of the item, and I did not look for its leaf.
+  - 香港工商日報 1976-04-20, 第八頁 (archive.org NPKS19760420, leaf n7): 本報特稿 「毒品價飛漲道友叫苦 戒毒者大增排隊輪候 兩年來緝獲毒品值一億六千萬」, on drug prices and addicts in Hong Kong in 1974-1976 (not about the City in the part I saw).
 ### lead-l1268-1: 工商晚報 1974-07-04: 「四十八小時內 搜獲毒品廿六萬元 七十一人被拘」 (本報訊)
 
-- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong, 本報訊
-- **Date:** 1974-07-04
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the raid of 3 Jul 1974.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
-- **Link:** https://archive.org/details/NPKSE19740704/page/n5
-- **Other links:** https://archive.org/download/NPKSE19740704/page/n5.jpg, https://archive.org/download/NPKSE19740704/NPKSE19740704.pdf
-- **Proof that it exists:** archive.org item NPKSE19740704, title '工商晚報 1974-07-04'; the page image of leaf n5 has the headline '四十八小時內 搜獲毒品廿六萬元 七十一人被拘' and the text '其中以在九龍城砦內搜出的四十五磅約值二十六萬元的毒品，最爲大宗'
-- **What it gives (resolver's note, not checked):** The raid of 11 a.m. on 3 Jul 1974 by the Preventive Service (緝私處) on the 2nd floor of No. 6 Lung Chun Road (龍津道六號二樓) in the City, after a tip at 6:45 a.m.: 13 men in their forties (one in his twenties) arrested in a room as suspected smokers and one more caught fleeing from the back room; 45 lb of opium (13 lb raw, 18 lb prepared, 10 lb dross), four opium pipes and ten bowls, worth about HK$260,000 retail. It gives the address as No. 6, where the 華僑日報 report gives only 龍津道.
-- **Lead:** L1268 (cited by lead-l0177, hk-chinese-press-1947-1984)
-- **Notes:** A twin of lead-l0177 (華僑日報 4 Jul 1974), with more detail (house number, times, ages, kinds of opium). Read from the page image; the article runs on below the headline block.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Evening News (工商晚報), Hong Kong, Thursday 4 July 1974, 第六頁, 本報訊: 「四十八小時內 搜獲毒品廿六萬元 七十一人被拘」. Scan: archive.org item NPKSE19740704, leaf n5, https://archive.org/details/NPKSE19740704/page/n5
+- **Class:** primary (A news report (本報訊) of a raid of the day before. It is a record made at the time. A twin of lead-l0177 (華僑日報 4 Jul 1974).)
+- **Date of the record:** 1974-07-04 (the City raid: 11 a.m. on 3 Jul 1974)
+- **Files:**
+  - `lead-l1268-1-n5-76cefeec.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n5 of archive.org item NPKSE19740704, 工商晚報 (Kung Sheung Evening News), 第六頁, with the article at the top centre; https://archive.org/download/NPKSE19740704/page/n5.jpg; 5337826 bytes; SHA-256 `b542e61b1e9fa759b8c7a35a4c07f70a423c257ad3a1617cb29305583e4f25ad`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 工商晚報 (Kung Sheung Evening News). (https://archive.org/details/NPKSE19740704)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | In 48 hours of anti-drug searches in Hong Kong, Kowloon and the New Territories, men of the Preventive Service (緝私處) arrested 71 people and charged them under the Dangerous Drugs Ordinance. | "緝私處人員昨日在四十八小時內，在港九新界各地展開的反毒搜查行動中，先後拘捕七十一人" (Preventive Service officers, in anti-drug searches across Hong Kong, Kowloon and the New Territories within 48 hours, arrested 71 people in all.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | In those searches they seized nearly 50 lb of raw and prepared opium and some smoking gear. The largest seizure was the 45 lb found in the City, worth about HK$260,000. | "其中以在九龍城砦內搜出的四十五磅約值二十六萬元的毒品，最為大宗" (Of these, the drugs found in the Kowloon Walled City, 45 lb worth about $260,000, were the largest lot.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | At 6:45 a.m. on 3 Jul 1974 the Preventive Service had a tip that a building in the City held a large amount of drugs. | "緝私處人員於昨晨六時四十五分接獲綫報，稱在九龍城砦一所樓宇內藏有大量毒品" (At 6:45 a.m. yesterday the Preventive Service received a tip that a large quantity of drugs was hidden in a building in the Kowloon Walled City.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | An Assistant Superintendent (助理監督), 周國坦, led two squads of uniformed police and 18 Preventive Service men to the City. | "由助理監督周國坦率領兩隊軍裝警員及十八名緝私組人員" (Assistant Superintendent 周國坦 led two squads of uniformed police and 18 Preventive Service men.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | At about 11 a.m. on 3 Jul 1974 they searched the second floor of No. 6 Lung Chun Road (龍津道六號二樓) in the City. | "於上午十一時許前往九龍城砦龍津道六號二樓搜查" (At about 11 a.m. they went to search the second floor of No. 6 Lung Chun Road in the Kowloon Walled City.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | In one room they arrested 13 men on suspicion of smoking drugs. All were about forty-odd years old, except one in his twenties. | "當場拘捕十三名在上址一房間內涉嫌吸毒的男子，年齡均在四十餘歲左右，其中有一名為廿餘者" (On the spot they arrested 13 men suspected of taking drugs in a room there; all were in their forties except one in his twenties.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | In the back room (尾房) they arrested one more man who tried to escape. | "又從上址尾房內拘捕一名欲逃離現場的男子" (They also arrested, in the back room of the flat, a man who tried to flee the scene.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | With a key found on that man, the officers opened a room on the third floor of the same building. In it they found 45 lb of opium. | "並從他身上搜出的鎖匙，開啓上址三樓的一個房間，搜出四十五磅雅片" (With the key found on him they opened a room on the third floor of the building and found 45 lb of opium.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | The 45 lb was 13 lb of raw opium, 18 lb of prepared opium and 10 lb of opium dross (煙渣), with 4 opium pipes and 10 pipe bowls. (These parts add up to 41 lb, not 45 lb: the report gives both numbers.) | "包括有十三磅生鴉片、十八磅熟鴉片、十磅鴉片煙渣、四枝煙槍及十個煙斗" (Including 13 lb of raw opium, 18 lb of prepared opium, 10 lb of opium dross, 4 opium pipes and 10 pipe bowls.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | The retail value of the opium from the City was about HK$260,000. | "搜出鴉片的零售價值約為二十六萬元" (The retail value of the opium found was about $260,000.) |
+| 工商晚報 1974-07-04, 第六頁 (archive.org leaf n5), top centre | In the same 48 hours the Preventive Service also searched 黃大仙, 大坑西, 油麻地 and 牛頭角 in Kowloon, 西區 and 筲箕灣 on Hong Kong Island, and 沙田 and 荃灣 in the New Territories. They found 4 1/2 lb of opium, 224 portions (盅) of opium, 20 opium pipes and smoking gear. | "結果搜出四磅半鴉片，二百二十四盅鴉片，廿枝煙槍及一批吸毒用具等" (As a result they found 4 1/2 lb of opium, 224 cups of opium, 20 opium pipes and a lot of drug-taking gear.) |
 ### lead-l1269-2: 工商晚報 1967-05-05, 第四頁: 「九龍城砦拆違法屋宇引起 數十學童包圍警署 高聲讀毛語錄叫囂 防暴隊彈壓事後拘一左派學校校長」; the headline list also has 「包圍九龍城警署涉嫌四人今提堂」
 
-- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong
-- **Date:** 1967-05-05
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the demolition and of the morning of the hearing.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
-- **Link:** https://archive.org/details/NPKSE19670505/page/n3
-- **Other links:** https://archive.org/download/NPKSE19670505/NPKSE19670505.pdf
-- **Proof that it exists:** archive.org item NPKSE19670505, title '工商晚報 1967-05-05'; the page image of leaf n3 has the headline '九龍城砦拆違法屋宇引起 數十學童包圍警署 高聲讀毛語錄叫囂'; the headline list has '包圍九龍城警署涉嫌四人今提堂'
-- **What it gives (resolver's note, not checked):** A twin report of the demolition of illegal structures in the City on 4 May 1967, the children reading Mao's Quotations at the police station, the riot police, and the arrest of the headmaster of a left-wing school; and the court appearance of the four men on the morning of 5 May.
-- **Lead:** L1269 (cited by lead-l0188, hk-chinese-press-1947-1984)
-- **Notes:** The leaf of '包圍九龍城警署涉嫌四人今提堂' not found (not on leaves n2-n3); look at the other pages.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Kung Sheung Evening News (工商晚報), Hong Kong, Friday 5 May 1967, 第四頁, 本報訊: 「九龍城砦拆違法屋宇引起 數十學童包圍警署 高聲讀毛語錄叫囂 防暴隊彈壓事後拘一左派學校校長」. Scan: archive.org item NPKSE19670505, leaf n3, https://archive.org/details/NPKSE19670505/page/n3
+- **Class:** primary (A news report (本報訊) of the events of the day before, with a statement of the government information office quoted in it. It is a record made at the time. The paper was hostile to the left-wing side (it writes 毛匪 and 毛酋), and its wording shows that.)
+- **Date of the record:** 1967-05-05 (the events: 4 May 1967, from about 8:30 a.m. to 8 p.m.)
+- **Files:**
+  - `lead-l1269-2-n3-4a15b420.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPKSE19670505, 工商晚報 (Kung Sheung Evening News), 第四頁, with the article at the top left; https://archive.org/download/NPKSE19670505/page/n3.jpg; 4492340 bytes; SHA-256 `259e2de4199a30dc636e68fce68d9d897dad4cfd195d26855e22d8fd6bda357e`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 工商晚報 (Kung Sheung Evening News). (https://archive.org/details/NPKSE19670505)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | On the afternoon of 4 May 1967 tens of schoolchildren with Mao's Quotations in their hands and Mao badges on their chests gathered at the door of Kowloon City Police Station (九龍城警署). They sang songs and read the Quotations aloud. | "數十名手持毛匪語錄，胸佩毛酋襟章的學童，昨午麕集九龍城警署門前，大唱毛匪歌，高讀毛匪語錄" (Dozens of schoolchildren holding the Quotations of 'bandit Mao' and wearing badges of 'chieftain Mao' gathered yesterday noon at the door of Kowloon City Police Station, singing Mao songs and reading the Quotations aloud.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The police shut the front and back doors of the station and put more constables on guard. The riot squad (防暴隊) came out in full gear. | "立即採取緊急措施，將警署前後門關閉，除加派警員戒備外，並下令防暴隊整裝出動" (They at once took emergency measures, closing the front and back doors of the station; besides putting extra constables on guard, they ordered the riot squad out in full gear.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The police also brought 200 constables from the police training camp at 粉嶺 in the New Territories into Kowloon City Police Station. | "新界粉嶺警察訓練營，亦抽調二百名警員進駐九龍城警署" (The police training camp at Fanling in the New Territories also sent 200 constables to be stationed at Kowloon City Police Station.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The children protested against the demolition of a group of illegal structures in the City by the police and the Resettlement Department (徙置事務處) on the morning of 4 May 1967. | "是抗議警方及徙置事務處人員昨晨在九龍城砦拆卸一批違例建築物，而往九龍城警署門外示威的" (They went to demonstrate outside Kowloon City Police Station to protest that the police and Resettlement Department staff had demolished a batch of illegal structures in the City yesterday morning.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | INFERRED: While they worked, the resettlement staff were hit again and again with thrown objects, glass bottles and wooden chairs. One character before 頭 did not print: INFERRED 磚頭 (bricks), from the official statement in the same report. | "徙置人員在執行職務時，曾一再受到 頭、玻璃樽與木椅的襲擊" (While carrying out their duties, the resettlement staff were attacked again and again with [bricks], glass bottles and wooden chairs.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | After the clash the police arrested six men and women and charged them with assaulting an inspector (幫辦) and with disorderly behaviour. | "事後警方拘獲六名男女。分別指控他們毆打幫辦與行為不檢" (Afterwards the police arrested six men and women and charged them variously with assaulting an inspector and disorderly conduct.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The illegal structures were on 龍城道 near 東頭村. There were eleven. Six had been pulled down earlier by their owners, and the authorities had told the owners of the other five to pull them down by 4 May 1967 at the latest. | "違例建築物是在龍城道近東頭村處，共有十一間，其中六間已在較早前自行拆去，餘下五間已被當局通知最遲要在昨日前拆除" (The illegal structures were on 龍城道 near 東頭村, eleven in all; six had been removed earlier by their owners, and the other five had been served notice to be demolished by yesterday at the latest.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The five structures still stood on 4 May 1967. At about 8:30 a.m. the resettlement staff and the police began to demolish them on the spot. | "因此昨晨八時卅分許徙置事務處人員會同警方人員在現場進行拆卸工作" (So at about 8:30 yesterday morning Resettlement Department staff, with the police, began demolition work on the spot.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | When they reached the house built without permission by a dentist, 李偉 (the third character of his name is blurred), a woman rushed out of the house and resisted. She then fought with a policewoman. | "但當拆至一名牙醫李偉 所僭建的屋宇時，屋內即衝出一名婦人提出反抗" (But when they came to the house illegally built by a dentist, 李偉-, a woman rushed out of the house and resisted.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | At that moment the chairman of 九龍城砦福利會, 黃中平, appeared with a loudhailer, and shouts of 'against the demolitions' rose from the crowd. | "九龍城砦福利會主席黃中平在現場出現，他手持擴音筒，現場隨即傳出一片「反對拆屋」的聲" (At this time 黃中平, chairman of 九龍城砦福利會, appeared on the scene with a loudhailer, and at once cries of 'oppose the demolitions' rose.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | In the disorder some people struggled with the constables. The police sent more men and stopped it. | "混亂中更有人與警員發生糾纏，情況非常惡劣，警方據報，立即增援，終將混亂事件平息" (In the chaos some people grappled with the constables; the situation was very bad; the police sent reinforcements at once and finally ended the disorder.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The police arrested 黃中平, who said he was the headmaster of the 新華 school (the paper marks the name as a transliteration, 譯音), and a woman of 32, 馬蘭. On the afternoon of 4 May 1967 they were charged at the North Kowloon Magistracy (北九龍法庭) with assaulting the police. | "一名報稱新華（譯音）學校校長的黃中平及一名三十二歲的女子馬蘭被警方拘捕並以毆警罪名在昨午在北九龍法庭被控" (黃中平, who gave himself as headmaster of the Xinhua (transliteration) school, and a 32-year-old woman 馬蘭 were arrested and charged yesterday afternoon at the North Kowloon court with assaulting police.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | Soon after, at noon on 4 May 1967, four grown men and tens of schoolchildren with Mao's Quotations and Mao badges came to the door of Kowloon City Police Station. They protested against the demolitions, shouted without stop and read the Quotations aloud. | "至中午十二時九龍城警署門外出現了四名成年男子及數十名手持毛匪語錄胸襟上有毛酋像的學童聲言抗議拆屋" (At noon four adult men and dozens of schoolchildren holding the Quotations and with Mao's picture on their chests appeared outside Kowloon City Police Station, saying they protested against the demolitions.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | At about 5 p.m. on 4 May 1967 the Kai Fong Association (九龍城砦街坊福利事業促進委員會) put a notice on its door in the City. It called an emergency meeting at 8 p.m. and asked the residents to come. | "城砦內的「九龍城砦街坊福利事業促進委員會」門前貼出一張通告，謂晚上八時舉行緊急會議，希望坊衆參加" (The 九龍城砦街坊福利事業促進委員會 inside the City posted a notice at its door saying an emergency meeting would be held at 8 p.m. and hoping residents would attend.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | Only twelve people came to the meeting, its own officers included. With the reporters there were fewer than twenty. The chairman said a few words against the demolitions and the arrests and closed the meeting quickly. | "包括該會職員亦僅得十二人，連同到場記者亦不足廿人" (Including the committee's own staff there were only twelve people; with the reporters present, fewer than twenty.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | Later the government information office (新聞處) gave a police statement: at 9:30 a.m. on 4 May 1967 the resettlement staff were demolishing illegal structures on 龍城路 when some residents resisted with bricks, glass bottles and wooden sticks. (The paper's own narration gives about 8:30 a.m. for the start.) | "徙置事務處人員昨晨九時卅分拆卸龍城路的違例建築物時，遭一些居民以磚頭、玻璃瓶及木棍抗拒" (When Resettlement Department staff were demolishing illegal structures on 龍城路 at 9:30 yesterday morning, they were resisted by some residents with bricks, glass bottles and wooden sticks.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The official statement says that the police arrested a man and a woman, and that a squad of constables was called to the scene. | "一男子及一婦人因而被警方拘捕，一隊警員亦奉召到場" (A man and a woman were thus arrested by the police, and a squad of constables was called to the scene.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The official statement says that at about noon four men sat down at the main door of Kowloon City Police Station. Fifteen boys and seven girls then joined them and blocked the entrance. | "有四名男子坐在九龍城警署的正門，隨後又有十五名男童及七名女童參加，阻塞着警署的入口" (Four men sat at the main door of Kowloon City Police Station, and then fifteen boys and seven girls joined them, blocking the station entrance.) |
+| 工商晚報 1967-05-05, 第四頁 (archive.org leaf n3), top left | The police warned them three times, but they did not listen. The police arrested the four men. The boys and girls then asked to stay in the station with the four men. | "警方向他們提出三次警告，但他們並不理會。結果，警方將該四名男子拘捕" (The police gave them three warnings, but they paid no attention. In the end the police arrested the four men.) |
+
+- **Leads:**
+  - 工商晚報 1967-05-05: 「包圍九龍城警署涉嫌四人今提堂」 (the court appearance of the four men on the morning of 5 May 1967). It is in the headline list of archive.org item NPKSE19670505 but is not on leaf n3 (第四頁); I did not find its leaf.
 ### lead-l1270-1: 華僑日報 1967-05-19, 本港新聞: 「城砦拆屋案昨提審 馬蘭被控毆警 阻碍拆屋工作」, with the subheads 「被告盤問證人」, 「帮辦拔搶防備」 and 「拘捕被告經過」
 
-- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
-- **Date:** 1967-05-19
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper court report of the time (hearing of 18 May 1967).)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper. The scan carries a Hong Kong Public Libraries watermark.
-- **Link:** https://archive.org/details/NPWK19670519/page/n3
-- **Other links:** https://archive.org/download/NPWK19670519/page/n3.jpg, https://archive.org/download/NPWK19670519/NPWK19670519.pdf
-- **Proof that it exists:** archive.org item NPWK19670519, title '華僑日報 1967-05-19'; the page image of leaf n3 (本港新聞) has the headline '城砦拆屋案昨提審 馬蘭被控毆警 阻碍拆屋工作'
-- **What it gives (resolver's note, not checked):** The hearing of 18 May 1967 at the magistracy of the woman 馬蘭 of No. 23 龍城路, charged with assaulting a police inspector and obstructing the demolition of 4 May 1967: the evidence of the police witnesses (an inspector drew his pistol), the defendant's cross-examination and the account of her arrest.
-- **Lead:** L1270 (cited by lead-l0188, hk-chinese-press-1947-1984)
-- **Notes:** The case went on on 22 May 1967 (華僑日報 20 May 1967, NPWK19670520, headline list). The page has holes in the scan, lower down; the City article is at the top left.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Wah Kiu Yat Po (華僑日報), Hong Kong, Friday 19 May 1967, 第一張第四頁, 本港新聞, 新亞社: 「城砦拆屋案昨提審 馬蘭被控毆警 阻碍拆屋工作」, subheads 「被告盤問證人」, 「帮辦拔搶防備」, 「拘捕被告經過」. Scan: archive.org item NPWK19670519, leaf n3, https://archive.org/details/NPWK19670519/page/n3
+- **Class:** primary (A court report of the day before (新亞社). The evidence of the witnesses and the defendant's words in court are first-hand testimony, recorded at the time.)
+- **Date of the record:** 1967-05-19 (the hearing: the afternoon of 18 May 1967; the events: 4 May 1967)
+- **Files:**
+  - `lead-l1270-1-n3-b4e029a1.jpg` (in `local/`, not in git): Page image (JPEG, about 4-6 MB) of leaf n3 of archive.org item NPWK19670519, 華僑日報 (Wah Kiu Yat Po), 第一張第四頁 (本港新聞), with the article at the top left; the scan has holes lower down; https://archive.org/download/NPWK19670519/page/n3.jpg; 6304621 bytes; SHA-256 `009770bc75a796e37df77e779a62ec87ec718514116877c74711379f4a6d9e1d`; licence: No rights statement on the archive.org item (its metadata has no rights or licenseurl field; collections china-mail and newspapers, private uploader). The newspaper is copyright of its publisher, 華僑日報 (Wah Kiu Yat Po). (https://archive.org/details/NPWK19670519)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | On the afternoon of 18 May 1967 the woman 馬蘭 was tried in the fourth court of the North Kowloon Magistracy (北九龍裁判署) for assaulting a woman police inspector during the demolitions in the City. The police evidence was not finished, and the hearing went on at 10 a.m. on 19 May 1967 in the second court. | "涉嫌在九龍城砦拆屋事件中毆打女帮辦之女子馬蘭，昨日下午在北九龍裁判署第四法庭審訊" (The woman 馬蘭, suspected of assaulting a woman inspector in the Kowloon Walled City demolition incident, was tried yesterday afternoon in Court 4 of the North Kowloon Magistracy.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The police sent a riot squad to guard the court, but only about thirty people came to listen, and the hearing was quiet. | "警方派出一隊防暴隊，在法庭內戒備，但到庭旁聽者祗約三十名" (The police sent a riot squad to stand guard in the court, but only about thirty people came to the public gallery.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The defendant 馬蘭 was 53 years old, a housewife, and lived on the ground floor of a house on 龍城道. The paper hides part of the house number: it prints 廿×號 (No. 2x). (The plan's note gives No. 23 龍城路; the scan does not give that.) | "被告馬蘭，五十三歲，家庭主婦，住龍城道廿×號地下" (The defendant 馬蘭, 53, a housewife, lives on the ground floor of No. 2x 龍城道.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The charges were: (1) on 4 May 1967 she assaulted a woman inspector (女帮辦), 洪文卿, on duty; (2) on the same day she obstructed 朱宜羲, an officer of the Resettlement Department (徙置事務處), in his duty. The second charge was added on 18 May 1967 (昨加控). | "毆打執行職務之女帮辦洪文卿。昨加控：（二）同日，阻碍徙置事務處職員朱宜羲執行職務" (Assaulting woman inspector 洪文卿 in the execution of her duty. Added yesterday: (2) on the same day obstructing Resettlement Department officer 朱宜羲 in the execution of his duty.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | 馬蘭 denied the charges. The defence had five witnesses, one man and four women. A detective inspector, 李物華, prosecuted for the police. | "被告否認控罪，辯方證人五名，包括一男四女，警方由偵探帮辦李物華主控" (The defendant denied the charges; there were five defence witnesses, one man and four women; for the police, Detective Inspector 李物華 prosecuted.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | A photographer, Mr 劉 (劉生), told the court how he developed and printed twelve photographs. A police constable said that on 4 May 1967 he went to 龍城道 to take photographs. | "攝影師劉生供述冲晒十二張照片經過" (Photographer Mr 劉 (劉生) described how he developed and printed twelve photographs.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | In cross-examination 馬蘭 asked the constable whether he knew that when men came to pull down the house, two or three guns were pointed at her. She said she was then stirring Hoklo salty tea (鶴佬咸茶) with a stick, heard people outside shout 'open fire', and went out with the stick to tell them not to shoot. The constable said he had not heard her say this. | "伊當時正用棍攪製「鶴佬咸茶」，聞個外有人大叫開鎗，乃持棍走出門外" (At the time she was stirring 'Hoklo salty tea' with a stick; hearing someone outside shout 'open fire', she went out of the door holding the stick.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | INFERRED: The superintendent of Wong Tai Sin (黃大仙警司), named as 卓廊, said that at 9:30 a.m. on 4 May 1967 he led a squad of constables to 龍城道 for the work. The second character of his name is blurred: the reading 廊 is INFERRED. | "五月四日上午九時半，帶領一隊警員赴龍城道執行工作" (On 4 May at 9:30 a.m. he led a squad of constables to 龍城道 to carry out the work.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The superintendent said that a crowd of men and women shouted to stop the demolition, and some held glass bottles or wooden sticks. The police told them to put the weapons down, but they refused. | "當日有一羣男女高聲呼叫阻止拆屋，其中有人手執玻璃瓶或木棒" (That day a crowd of men and women shouted loudly to stop the demolition; some of them held glass bottles or wooden sticks.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The superintendent told Inspector 李 to draw his pistol in case of trouble. A man and the defendant were arrested, the Resettlement Department finished its work, and he then told the inspector to put the pistol away. | "彼乃着李帮辦拔出佩槍以防萬一，結果，一男子及被告被捕，徙置事務處遂順利完成工作" (He told Inspector Lee to draw his pistol just in case; in the end a man and the defendant were arrested and the Resettlement Department completed the work without trouble.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | INFERRED: In cross-examination 馬蘭 said that her dog barked at the crowd and broke out of its cage, and her husband tried to hold the dog so that it did not bite anyone. | "當時伊之狗因人多向伊吠，掙脫出籠，伊之丈夫欲將狗制服，防止咬人" (Her dog, because of the many people, barked and broke out of its cage, and her husband tried to restrain it to stop it biting anyone.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The woman inspector 洪文卿 said that at 10:18 a.m. on 4 May 1967 she went to the scene, and a superintendent ordered the arrest of the defendant. | "五月四日上午十時十八分，伊赴現場執行工作，由警司下令將被告拘捕" (On 4 May at 10:18 a.m. she went to the scene on duty, and the superintendent ordered the defendant's arrest.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The inspector said that the crowd was shouting, and 馬蘭 held a wooden stick in her right hand and shouted that she would hit anyone who came near. | "被告右手持木棍，大叫如有人行近，即行毆打" (The defendant held a wooden stick in her right hand and shouted that if anyone came near she would hit them.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The inspector said that 馬蘭 did not put the stick down. When the inspector took hold of the stick, 馬蘭 nearly bit her. 馬蘭 went on struggling and shouting and lay down on the ground. | "伊上前執其木棍，險遭被告口咬。被告繼續糾纏及叫喊並臥於地上" (She stepped forward and took hold of the stick and was nearly bitten by the defendant; the defendant kept struggling and shouting and lay on the ground.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | Two policewomen helped, and they put 馬蘭 into a police van. In the van the inspector cautioned her, and 馬蘭 said: 'I don't admit hitting a police officer.' They took her to the police station. | "被告稱：「我唔認打警員」" (The defendant said: 'I don't admit hitting a police officer.') |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | In cross-examination 馬蘭 said that she had done nothing wrong, so she sat on the ground and refused to leave, and that the inspector and a policewoman dragged her away, one of them by the hair. The inspector denied that she pulled the defendant's hair. | "自己無做錯事，故坐於地上，拒絕離去" (She had done nothing wrong, so she sat on the ground and refused to leave.) |
+| 華僑日報 1967-05-19, 第一張第四頁 (本港新聞, archive.org leaf n3), top left | The Resettlement Department officer 朱宜羲 said that on 4 May 1967 he led his staff to pull down illegal structures. He said that the defendant's kitchen had been warned earlier that it must be pulled down. | "被告之廚房前已警告須要拆去" (The defendant's kitchen had been warned earlier that it must be demolished.) |
+
+- **Leads:**
+  - 華僑日報 1967-05-20 (archive.org NPWK19670520): the next day of the hearing of 馬蘭, continued on the morning of 19 May 1967 in the second court of the North Kowloon Magistracy (this report says 今日上午十時在第二法庭續訊).

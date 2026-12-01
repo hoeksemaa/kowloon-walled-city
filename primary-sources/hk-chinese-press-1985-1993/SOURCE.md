@@ -2668,7 +2668,7 @@ testimony given later: tag its facts "retrospective (year)".
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 30 of 30 items read by the reading of the source search of 2026-11.
+- **Status:** read: 42 of 42 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l0280-1: 城寨清拆賠償起爭議 商戶不提供營業單據 地政署官員指為問題癥結
@@ -3415,204 +3415,250 @@ testimony given later: tag its facts "retrospective (year)".
 
 ### lead-l1572: 城寨樓宇補償安置 盼九月有具體建議 (with 以市區清拆賠償為準希望合乎情理; 三年內有五千出租公屋單位供申請; 牙醫醫生出路將成立小組討論)
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1987-07-26
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report made the day after the meeting.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence on the archive.org item (collections 'china-mail', 'newspapers'); copyright of the publisher
-- **Link:** https://archive.org/details/NPWK19870726/page/n4
-- **Other links:** https://archive.org/download/NPWK19870726/page/n4.jpg
-- **Proof that it exists:** Item title '華僑日報 1987-07-26'; leaf n4 is the 本港新聞 page (第二張第一頁); upper middle, vertical headline 「城寨樓宇補償安置」 「盼九月有具體建議」, with the lines 「三年內有五千出租公屋單位供申請」 and 「牙醫醫生出路將成立小組討論」.
-- **What it gives (resolver's note, not checked):** The special committee meeting of 25 July 1987: compensation for City flats to follow urban clearance rates and to be 'reasonable', concrete proposals expected in September, 5,000 public rental flats over three years for City residents, and a working group on the future of the City's dentists and doctors. A second paper's account, to check the held 大公報 report.
-- **Lead:** L1572 (cited by lead-l0259-1, hk-chinese-press-1985-1993)
-- **Notes:** Headline lines read on a 1,706 x 2,458 px scan; check the characters on the full image. Do the full check of an archive.org press scan (the repo's rule for old Chinese press scans).
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 「城寨樓宇補償安置 盼九月有具體建議」 (sub-heads 「三年內有五千出租公屋單位供申請」, 「牙醫醫生出路將成立小組討論」). 華僑日報 (Wah Kiu Yat Po), 26 July 1987, 第二張第一頁 (本港新聞), (特訊). Internet Archive item NPWK19870726, leaf n4, https://archive.org/details/NPWK19870726/page/n4.
+- **Class:** primary (A news report of the day after the meeting of 25 July 1987.)
+- **Date of the record:** 1987-07-26 (reports the meeting of 25 July 1987)
+- **Files:**
+  - `lead-l1572-n4-5fe184d5.jpg` (in `local/`, not in git): page image of 華僑日報 26 July 1987, 第二張第一頁 (本港新聞), with the article; https://archive.org/download/NPWK19870726/page/n4.jpg; 6127764 bytes; SHA-256 `c97cf51ed9ef058620523d5c2d96c984be67bd8ff4c9a88c8c678a18defcca69`; licence: No rights statement or licence on the archive.org item (rights and licenseurl empty; collection china-mail); copyright of the publisher (https://archive.org/details/NPWK19870726)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1987-07-26, 第二張第一頁, 本港新聞 (archive.org leaf n4), lead article top left, col. 2-3 | The special committee on the clearance of the City (九龍城寨清拆事宜特別委員會) met on the morning of 25 July 1987 on the compensation and rehousing for the City's buildings. | "九龍城寨清拆事宜特別委員會昨晨就樓宇的補償及安置問題舉行會議" (The Kowloon Walled City Clearance Special Committee yesterday morning held a meeting on the compensation and rehousing for the buildings) |
+| leaf n4, lead paragraph (特訊), col. 1 | The compensation and rehousing for the City's buildings will aim to be 'reasonable'; a group will be formed to discuss the future of the dentists and doctors in the City. | "九龍城寨樓宇的補償及安置將以合乎情理為補償目標" (The compensation and rehousing for the buildings of Kowloon Walled City will take 'reasonable' as the compensation aim) |
+| leaf n4, tier 1 | After the meeting, committee member 梁煒彤 gave four aims for compensation: reasonable; the same compensation on the same basis; encouragement for owner-occupiers to buy Home Ownership Scheme (居屋) flats; and ease of carrying out. | "一是合乎情理，二是在同一基礎下有同一補償，三是鼓勵自住業主購買居屋，四是在實施時較易生效" (first, reasonable; second, the same compensation on the same basis; third, encourage owner-occupiers to buy HOS flats; fourth, easy to put into effect) |
+| leaf n4, tier 2 | The committee hoped to have concrete proposals for the compensation schemes in September 1987, following the rules of urban clearance compensation but with flexibility. | "委員會希望各種補償方案能於九月有具體建議，並能以市區清拆賠償的準則為依歸，但可以彈性處理" (the committee hopes the compensation schemes will have concrete proposals in September, following the urban clearance compensation rules, but can handle them flexibly) |
+| leaf n4, tier 2 | The Housing Authority (房委會) and the Housing Society (房屋協會) expected 5,000 public rental flats within three years for eligible persons to apply for. | "預計在三年內有五千間公屋出租單位，給合資格人士申請" (expect 5,000 public rental flats within three years for eligible persons to apply) |
+| leaf n4, tier 2 | The committee encouraged owner-occupiers to buy Home Ownership Scheme flats; the interest-free down-payment (首期) loan was also open to eligible City people. | "有關首期免息貸款亦適合城寨合資格人士申請" (the related interest-free down-payment loan is also open to eligible City persons) |
+| leaf n4, tier 2 | By 25 July 1987, 4,800 property owners had registered, and the committee believed about half of the owners had not yet registered. | "已登記的業權人共有四千八百名，但相信還有半數未登記" (registered owners total 4,800, but it is believed half have not registered) |
+| leaf n4, tiers 3-4 | INFERRED: 梁煒彤 asked unregistered owners to register soon. Those registered before 14 January (1987) could rent public housing as owner-occupiers, and tenants could be rehoused without an income test. INFERRED: the year 1987 comes from the context; the article of July 1987 gives only 一月十四日. | "凡於一月十四日前登記，自住業權人可以租住公屋，住客亦可接受安置而無需調查入息" (all who registered before 14 January: owner-occupiers can rent public housing, and tenants can accept rehousing without an income check) |
+| leaf n4, tier 4 | The special committee had set up an appeal group, to review assessments so that City residents could appeal. | "特別委員會已成立上訴小組，於日後作為評估覆核工作，以便城寨居民提出上訴" (the special committee has set up an appeal group, to review assessments, so that City residents can appeal) |
+| leaf n4, tier 4 | Chan Hip Ping (陳協平) of the City's kaifong association (九龍城寨街坊會) said the association had formed a group to discuss the future of the City's dentists and doctors; its members were Urban Councillor (市政局議員) 浦炳榮, Chan Hip Ping and officers of government departments. | "九龍城寨街坊會陳協平表示：該會已成立一個小組，討論牙醫醫生日後出路問題" (陳協平 of the Kowloon Walled City kaifong association said: the association has set up a group to discuss the future of dentists and doctors) |
+| leaf n4, tier 4 | The next meeting of the special committee was set for mid-August 1987. | "九龍城寨清拆事宜特別委員會下次會議，將於八月中舉行" (the next meeting of the special committee will be held in mid-August) |
+
+- **Leads:**
+  - The next meeting of the special committee on the clearance (九龍城寨清拆事宜特別委員會), mid-August 1987 (announced in this article): reports of it in the press of late August 1987
 ### lead-l1212: 九龍城寨最後一期 補償金額已經訂出 (with the tables 「九龍城寨清拆事宜專責事務辦事處宣佈，適用於九龍城寨第三期（最後一期）清拆計劃的補償額如下」, 「九龍城寨清拆計劃的現況（截至一九九〇年五月三十日）」 and 「九龍城寨居民安置情況（戶數／人數）」)
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1990-06-02
-- **Kind:** press
-- **Class:** primary (A news report made the day after the government announcement of 1 June 1990; it prints the government's figures as tables.)
-- **Value:** high
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement on the archive.org item (collection china-mail, as for the other NPWK items in the repo).
-- **Link:** https://archive.org/details/NPWK19900602/page/n3
-- **Other links:** https://archive.org/details/NPWK19900602
-- **Proof that it exists:** Page image of leaf n3: 華僑日報, 本港新聞 page (第四頁), 2 June 1990; boxed article 「九龍城寨最後一期 補償金額已經訂出」 with a table of the phase 3 and phase 2B rates per square metre (first 23.44 m2, 23.45-60 m2, over 60 m2) and the rise in per cent.
-- **What it gives (resolver's note, not checked):** The phase 3 compensation rates of 1 June 1990 against those of phase 2B; the state of the clearance on 30 May 1990 (share of residents of each phase who accepted the offers; units handed over); and the rehousing of the residents of phases 1, 2A and 2B by kind (public housing, Home Ownership Scheme, other), in households and people.
-- **Lead:** L1212 (cited by lead-l0343, hk-chinese-press-1985-1993)
-- **Notes:** Twin of the held 大公報 report (lead-l0343). The tables are small print; read them from the full-resolution JP2 image. The OCR of the item is poor.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 「九龍城寨最後一期 補償金額已經訂出 增幅較上期增十五至卅五」, with the tables 「九龍城寨清拆事宜專責事務辦事處宣布，適用於九龍城寨第三期（最後一期）清拆計劃的補償額如下」, 「九龍城寨清拆計劃的現況（截至一九九〇年五月三十日）」 and 「九龍城寨居民安置情況（戶數／人數）」. 華僑日報 (Wah Kiu Yat Po), 2 June 1990, page (4), 本港新聞, (特訊). Internet Archive item NPWK19900602, leaf n3, https://archive.org/details/NPWK19900602/page/n3.
+- **Class:** primary (A news report of the time, with the tables of the clearance office's announcement.)
+- **Date of the record:** 1990-06-02 (figures to 30 May 1990)
+- **Files:**
+  - `lead-l1212-n3-d0c1b3de.jpg` (in `local/`, not in git): page image of 華僑日報 2 June 1990, page (4), with the article and the three tables; https://archive.org/download/NPWK19900602/page/n3.jpg; 5026203 bytes; SHA-256 `a31076097067d7832aed8a14d51e0d12ecca3130b46147e8fc9e13e3c5d3b448`; licence: No rights statement or licence on the archive.org item (rights and licenseurl empty; collection china-mail); copyright of the publisher (https://archive.org/details/NPWK19900602)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1990-06-02, page (4), 本港新聞 (archive.org leaf n3), article 「九龍城寨最後一期 補償金額已經訂出」 (特訊) | The compensation rates for the last phase (phase 3) of the clearance were fixed: by unit area, HK$6,180 to HK$14,000 a square metre (the article's round figure; the table gives HK$14,280), 15% to 35% more than the previous phase. | "與上期清拆補償金比較其增幅的百分之十五至三十五不等" (compared with the previous phase's compensation, the increase ranges from 15% to 35%) |
+| leaf n3, table 1 of the Clearance Office announcement | Phase 3 rates per square metre (phase 2B rates in brackets): first 23.44 m2 HK$14,280 (10,570), +35.1%; 23.45-60 m2 HK$9,620 (7,660), +25.6%; over 60 m2 HK$6,180 (5,370), +15%. | "首23.44平方米 $14,280 $10,570 35.1" (first 23.44 m2: $14,280 (phase 3), $10,570 (phase 2B), 35.1% increase) |
+| leaf n3, article body | The clearance group said the rates were raised because the sale prices of Home Ownership Scheme flats had risen. | "參考居者有期屋的售價已經提高，故此便考慮提高清拆的補償金額" (with reference to the raised sale price of Home Ownership flats, it considered raising the clearance compensation (居者有期 as printed, for 居者有其)) |
+| leaf n3, article body | The phase 3 clearance area held 1,338 households and 2,003 units; the Special Duties Office (專責事務辦事處) would send the compensation offer letters from early June 1990. | "第三期清拆範圍內共有一千三百三十八個家庭，以及二千零三個單位" (within the phase 3 clearance area there are 1,338 households and 2,003 units) |
+| leaf n3, table 2 (截至一九九〇年五月三十日), part 1 | By 30 May 1990, the share of City residents who had accepted the compensation or rehousing offers was 94% in phase 1, 95% in phase 2A and 94% in phase 2B (average 94%). | "接納補償／安置建議的九龍城寨居民所佔百分比" (percentage of Kowloon Walled City residents who accepted the compensation/rehousing offers) |
+| leaf n3, table 2, part 2 | Building units handed over to the Clearance Office by 30 May 1990: phase 1 1,869 (79% of all its units), phase 2A 1,405 (72%), phase 2B 348 (16%), phase 3 131 (7%); total 3,753 (44%). | "總數 3753* 44" (total 3,753, 44%) |
+| leaf n3, table 2, note | The 3,753 units handed over included 260 non-domestic or composite units, that is shops, factories and clinics. | "包括260間非進宅用途和商住兩用樓宇單位（即店舖、工廠、診所）" (including 260 non-residential and commercial-residential units (i.e. shops, factories, clinics) (非進宅 as printed, a misprint for 非住宅)) |
+| leaf n3, table 3 (九龍城寨居民安置情況（戶數／人數）) | Rehousing of the residents of phases 1, 2A and 2B (households/persons): public rental housing 2,207/5,726; temporary housing area 183/604; Home Ownership Scheme flats 2,736/10,267; own arrangements 889/2,120; total 6,015/18,717. The HOS persons total is printed '1026' (cut off); 10,267 is the sum of the phase rows. | "總數 2207/5726 183/604 2736/1026 889/2120 6015/18717" (totals: public rental 2207/5726, temporary housing 183/604, HOS 2736/10267, own arrangement 889/2120, total 6015/18717) |
+| leaf n3, table 3 | By phase (households/persons): phase 1: public rental 1,101/2,670, temporary 85/263, HOS 1,006/3,689, own arrangement 400/966, total 2,592/7,588; phase 2A: 829/2,207, 53/181, 873/3,292, 281/713, total 2,036/6,393; phase 2B: 277/849, 45/160, 857/3,286, 208/441, total 1,387/4,736. The rows and columns add up to the printed totals. | "第一期 1101/2670 85/263 1006/3689 400/966 2592/7588" (phase 1: 1101/2670, 85/263, 1006/3689, 400/966, 2592/7588) |
+
+- **Leads:**
+  - The announcement of the Special Duties Office (專責事務辦事處) of about 1 June 1990 on the phase 3 compensation rates and the state of the clearance (government press release; source of this article's tables)
 ### lead-l1213: 城寨第三期自住業主 可增獲補償購買居屋 每方米補償率較原來增加一成多 當局將為此需額外支出一千五百萬元
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1990-12-18
-- **Kind:** press
-- **Class:** primary (A news report made at the time of a government decision on the phase 3 compensation of the clearance.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement on the archive.org item (rights and licenseurl empty; collection china-mail).
-- **Link:** https://archive.org/details/NPTKP19901218/page/n10
-- **Other links:** https://archive.org/details/NPTKP19901218
-- **Proof that it exists:** Page image of leaf n10, header 大公報 一九九〇年十二月十八日 星期二, 港聞, 第十一版; headline 「城寨第三期自住業主 可增獲補償購買居屋」 with the sub-heads 「每方米補償率較原來增加一成多」 and 「當局將為此需額外支出一千五百萬元」.
-- **What it gives (resolver's note, not checked):** The raised compensation (per square metre, more than 10% higher) for owner-occupiers of phase 3 of the clearance, linked to the price of Home Ownership Scheme (居屋) flats, and the extra cost to the government of HK$15 million, December 1990.
-- **Lead:** L1213 (cited by lead-l0343, hk-chinese-press-1985-1993)
-- **Notes:** Twin of the held 華僑日報 report of the same day (NPWK19901218, leaf n4). OCR of the item is noise; read from the page image.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 「城寨第三期自住業主 可增獲補償購買居屋 每方米補償率較原來增加一成多 當局將為此需額外支出一千五百萬元」. 大公報 (Ta Kung Pao), 18 December 1990, 第十一版 (港聞), (本報訊). Internet Archive item NPTKP19901218, leaf n10, https://archive.org/details/NPTKP19901218/page/n10.
+- **Class:** primary (A news report of the day after the announcement.)
+- **Date of the record:** 1990-12-18 (reports the announcement of 17 December 1990)
+- **Files:**
+  - `lead-l1213-n10-624cbd75.jpg` (in `local/`, not in git): page image of 大公報 18 December 1990, 第十一版 (港聞), with the article; https://archive.org/download/NPTKP19901218/page/n10.jpg; 3714826 bytes; SHA-256 `134a1672eb9d9f52398415e1d2c1bf09a967786e7cf4b179e64b438002241656`; licence: No rights statement or licence on the archive.org item (rights and licenseurl empty; collection china-mail); copyright of the publisher (https://archive.org/details/NPTKP19901218)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1990-12-18, 第十一版 港聞 (archive.org leaf n10), article (本報訊), col. 1-2 | On 17 December 1990 the special committee on the clearance of the City (九龍城寨清拆事宜特別委員會) announced extra compensation for phase 3 owner-occupiers who were eligible to buy Home Ownership Scheme (居屋) flats. | "有資格購買居屋單位的第三期自住業主，除可獲得原本建議給予他們的業權補償外，還可獲發一筆補助補償" (phase 3 owner-occupiers eligible to buy HOS flats, besides the ownership compensation first proposed, can get an extra subsidy compensation) |
+| leaf n10, tier 1 | The extra compensation was to help them buy flats of the Home Ownership Scheme phase 12C (第十二期丙居屋). | "以協助他們購買第十二期丙居屋計劃推出的居屋單位" (to help them buy HOS flats offered under the Phase 12C HOS scheme) |
+| leaf n10, tier 2 | New rates for those who buy phase 12C flats: first 23.44 m2 HK$16,674 per m2 (+16.8%); 23.45-60 m2 HK$11,389 per m2 (+18.4%). | "首二十三點四四平方米，每平方米一萬六千六百七十四元（增幅百分之十六點八）" (first 23.44 m2: HK$16,674 per m2 (an increase of 16.8%)) |
+| leaf n10, tiers 2-3 | The rate for units over 60 m2 (the third band) was left for a later decision, after a study of the market prices of City buildings. | "至於第三級補償率（適用於面積六十平方米以上的城寨樓宇單位），有待研究過城寨樓宇的市價走勢再作決定" (the third-band rate (for City units over 60 m2) awaits a study of the trend of City building market prices) |
+| leaf n10, tier 3 | The government estimated that at most 120 owner-occupiers affected by phase 3 would gain, and the new rates would cost an extra HK$15 million. | "當局估計最多有一百二十名受第三期清拆計劃影響的自住業主，會因這項修訂而受惠" (the authorities estimate at most 120 owner-occupiers affected by phase 3 will benefit from this revision) |
 ### lead-l1574-1: 「多位讀者捐款幫助林小霞等」 (OCR headline list; 林小霞 for 林少霞)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-10-15
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881015
-- **Other links:** https://archive.org/metadata/NPTKP19881015, https://archive.org/download/NPTKP19881015/NPTKP19881015.pdf
-- **Proof that it exists:** archive.org item NPTKP19881015, title '大公報 1988-10-15'; headline list (metadata description) has: 「多位讀者捐款幫助林小霞等」 (OCR headline list; 林小霞 for 林少霞)
-- **What it gives (resolver's note, not checked):** An early list of readers' gifts for the orphan girl of the City (the case of the report of 13 Oct 1988), with the amounts. The same issue's list also has 「城寨四千業主及住戶陸續接補償安置通知」.
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Saturday 15 October 1988: 本報訊 「多位讀者捐款 幫助林小霞等」, 第五版 港聞 (archive.org leaf n4, top left); also 本報訊 「城寨四千業主及住戶 陸續接補償安置通知」, 第六版 (leaf n5, lower middle), and 本報訊 「林小霞生活受關注 社會人士紛紛解囊 更有外國人表示願意收養」, 第七版 港聞 (leaf n6, top left). Scan: archive.org item NPTKP19881015, https://archive.org/details/NPTKP19881015
+- **Class:** primary (Three short news reports (本報訊) of the day, written at the time. The follow-up report gives the words of the girl's aunt and of a Social Welfare Department (社會福利署) spokesman.)
+- **Date of the record:** 1988-10-15 (the events: 12 to 14 Oct 1988)
+- **Files:**
+  - `lead-l1574-1-n4-7158eeec.jpg` (in `local/`, not in git): Full-size scan of leaf n4 (第五版, 港聞) of 大公報, 15 Oct 1988, with the donation note at the top left; https://archive.org/download/NPTKP19881015/page/n4.jpg; 3532105 bytes; SHA-256 `f1b6cfe9b7974702026227130ca9a83b674053c5214d11c4dbc21fc07c91c011`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881015)
+  - `lead-l1574-1-n5-00ee89df.jpg` (in `local/`, not in git): Full-size scan of leaf n5 (第六版) of 大公報, 15 Oct 1988, with the report on the clearance notices (lower middle); https://archive.org/download/NPTKP19881015/page/n5.jpg; 4330719 bytes; SHA-256 `51025c9e007a48300edb52c0d1f8f1be0cda73cfcb668c3c43431de0ddfffaa8`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881015)
+  - `lead-l1574-1-n6-492f9793.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞) of 大公報, 15 Oct 1988, with the follow-up on the girl (top left); https://archive.org/download/NPTKP19881015/page/n6.jpg; 4259263 bytes; SHA-256 `0e1d277cf44d5402dc06a4bbe68ad39ccca75418577ff85361d0d52e6cc074db`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881015)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-10-15, 第五版 港聞 (archive.org leaf n4), top left, note 「多位讀者捐款幫助林小霞等」 | On 14 Oct 1988 Ta Kung Pao (大公報) received gifts from several readers, 2,200 dollars in all. The gifts were for two cases: the family of a van driver who died when a van and a bus collided on 長沙灣道, and the little orphan girl of the City. | "本報昨日收到多位讀者送來捐款，合共二千二百元，分別幫助長沙灣道客貨車與巴士相撞而死亡的客貨車司機" (Yesterday this paper received gifts of money from several readers, 2,200 dollars in all, to help separately [the family of] the van driver who died when a van and a bus collided on 長沙灣道) |
+| 大公報 1988-10-15, 第五版 港聞 (archive.org leaf n4), top left | The note names the girl as the little orphan girl who stayed with her mother's body for three days and nights in Kowloon Walled City (九龍城寨). This note prints her name as 林小霞. The 大公報 report of the same day (leaf n6) and the gift notes of 27 Oct, 2 Nov and 4 Nov 1988 also print 林小霞; the reports of 16 Oct and 29 Oct 1988 print 林少霞. | "在九龍城寨伴母屍三晝夜的小孤女林小霞" (the little orphan girl 林小霞, who stayed with her mother's body for three days and nights in Kowloon Walled City) |
+| 大公報 1988-10-15, 第五版 港聞 (archive.org leaf n4), top left, last columns | INFERRED: Two readers each gave 500 dollars to the girl, 1,000 dollars in all (the second of them signed with an English name). Two other readers gave 1,000 and 200 dollars, which went to the driver's family. (INFERRED split: the sentence names the receiver only after the second gift and after the fourth gift, 「予林小霞」 at its end; the sums add to the total of 2,200 dollars.; the 大公報 note of 27 Oct 1988 confirms that the paper had received 1,000 dollars for the girl before 26 Oct 1988.) | "沈太捐二百元予張金麟的遺屬，阿松捐五百元" (Mrs 沈 gave 200 dollars to the family of 張金麟; 阿松 gave 500 dollars) |
+| 大公報 1988-10-15, 第六版 (archive.org leaf n5), lower middle, 「城寨四千業主及住戶陸續接補償安置通知」 | The special office for the City clearance (九龍城寨清拆事宜專責事務辦事處) began to tell the eligible occupants and owners in the clearance area of 第二期甲 (phase 2A) about their rehousing and compensation. | "九龍城寨清拆事宜專責事務辦事處現正着手通知第二期甲清拆範圍內的合資格住戶及業主，有關他們安置及補償的事宜" (The Kowloon Walled City clearance special duties office is now starting to notify the eligible occupants and owners within the phase 2A clearance area about their rehousing and compensation.) |
+| 大公報 1988-10-15, 第六版 (archive.org leaf n5), lower middle | About 2,200 households were affected by the phase 2A clearance, in about 2,000 units in all. | "受第二期甲清拆影響的人士約有二千二百戶左右，合共約二千個單位。" (The people affected by the phase 2A clearance number about 2,200 households, in about 2,000 units in all.) |
+| 大公報 1988-10-15, 第六版 (archive.org leaf n5), lower middle | From Wednesday 12 Oct 1988 the office sent notice letters to these occupants and owners, one batch after another: about 4,000 letters in all, over six weeks. | "專責事務辦事處已於本周三（十月十二日）開始，陸續向這些住戶及業主發出通知函，發出的通知函共約四千封，需時六個星期。" (Since this Wednesday (12 October) the special duties office has been sending notice letters to these occupants and owners; about 4,000 letters in all, taking six weeks.) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left, 「林小霞生活受關注」 | The girl was three years old. On 14 Oct 1988 she was still in a children's home. | "伴母屍三日的三歲小孤女林小霞，目前仍居留兒童院" (林小霞, the three-year-old little orphan girl who stayed three days with her mother's body, is still staying in a children's home.) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | Her only relative, her mother's sister (姨媽), went to the mortuary on the morning of 14 Oct 1988 to identify the body. She said that she could not afford to raise the girl, and she hoped that the Social Welfare Department (社署) would find the girl a good family. | "昨晨已前往殮房認屍，但表示無力負擔領養小霞，只希望透過社署替這小可憐安排一個理想家庭" (went to the mortuary yesterday morning to identify the body, but said she could not afford to adopt 小霞, and only hoped that through the Social Welfare Department this poor little one could be placed in an ideal family) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | The girl lived in 竹園兒童院. The home did not let reporters visit her. The paper heard that she was in good health; she still missed her mother, but she had begun to adapt and sometimes played with the other children of the home. | "小霞現居的竹園兒童院，院方拒絕讓記者進入探望，但據悉小霞健康良好" (The 竹園 children's home, where 小霞 now lives, refused to let reporters in to visit, but it is understood that 小霞 is in good health) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | The aunt said that at the time of the tragedy she had gone back to the home village, because her sister (the girl's mother) was newly widowed, often ill and lived only on public assistance money (公援金). She hoped that mother and daughter could settle in the village again. | "她鑑於胞妹（小霞母）新寡多病，僅靠公援金維持生活，遂返鄉奔走，希望母女倆能再返鄉間安頓" (because her younger sister (小霞's mother) was newly widowed and often ill and lived only on public assistance money, she went back to the village to make arrangements, hoping mother and daughter could go back and settle in the village) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | The aunt came back to Hong Kong on the night of 13 Oct 1988 to talk with her sister about this, and then heard the news of the death. | "詎料前晚返港，欲與胞妹談論此事，卻聞噩耗，徒嘆一句「來遲了」" (unexpectedly, when she came back to Hong Kong the night before last to talk this over with her sister, she heard the terrible news, and could only sigh, 'too late') |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | INFERRED: The girl's father died of liver cancer about half a year before (so about April 1988; INFERRED from 半年前 in a report of 15 Oct 1988). The reports do not agree: the repo's 大公報 report of 13 Oct 1988 says about a month before, and the 大公報 report of 16 Oct 1988 says that both parents died within three months. | "但林父半年前肝癌去世後" (but after Mr 林 (the father) died of liver cancer half a year ago) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | The girl had an uncle in Hong Kong (her father's brother, 叔父). After the father died, the uncle and the girl's mother quarrelled over a property in the City (城寨物業問題), and after that they seldom saw each other. | "小霞叔父因城寨物業問題與林母鬧得不甚愉快，此後鮮有往還" (小霞's uncle fell out with Mrs 林 (the mother) over a question of property in the Walled City, and after that they seldom had contact) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | A Social Welfare Department spokesman said that the girl's life was now without problems, and that the Department would decide after a long talk with the aunt. People who wanted to help could write cheques to 「社會福利署署長立案法團」. | "社署發言人表示，小霞現時生活已無問題" (A Social Welfare Department spokesman said that 小霞's living now has no problems) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left | After the case became known, the news media had many telephone calls from people who wanted to give money. Some foreigners said that they wanted to adopt the girl. The Social Welfare Department would think about all the conditions before it decided her new life. | "連日來各傳播界都收到不少熱心人士的詢問電話，表示願意捐款幫加，甚至有外國人士表示願意收養小霞" (for days all the media have received many inquiring calls from warm-hearted people who said they wished to give money to help [the page prints 幫加, a misprint; INFERRED: for 幫助], and some foreigners even said they wished to adopt 小霞) |
+| 大公報 1988-10-15, 第七版 港聞 (archive.org leaf n6), top left, last paragraph | INFERRED: At the end of the report on the girl, the paper says that the in-house meeting of the Legislative Council (立法局內務會議) showed concern about 'this tragedy'. On 14 Oct 1988 all members supported 許賢發 in a request to the Governor to let him ask the government, at the sitting of Wednesday 19 Oct 1988, whether the services for mentally handicapped persons (弱智人士服務) needed improvement. (The answer, reported in 大公報 of 27 Oct 1988, leaf n6, names another case: a mother who on 13 Oct 1988 hanged her mentally handicapped son and herself. Thus the LegCo item was probably about that case, not about the girl of the City: INFERRED.) | "全體議員昨日表示支持許賢發，向港督要求批准於下周三會議上向港府質詢有關當局現時提供的弱智人士服務是否有需要作出改善" (all members yesterday said they supported 許賢發 in asking the Governor to approve that at next Wednesday's sitting he question the government on whether the services now given to mentally handicapped persons need improvement) |
+
+- **Leads:**
+  - 立法局 (Legislative Council) question by 許賢發 on the services for mentally handicapped persons, raised after the tragedies of mid-Oct 1988; 大公報 of 27 Oct 1988 (leaf n6) reports the answer of 布立之 at the sitting of 26 Oct 1988. The LegCo Hansard of that sitting can hold the question and the answer; it is about the case of 13 Oct 1988, not the City (INFERRED from the 27 Oct report).
 ### lead-l1574-2: 「仰慕好遺體昨晨火化 小孤女送殯 視者心酸 其姨母無力撫養 林少霞仍送兒童院」 (OCR headline list, which reads 林少響)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-10-16
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881016
-- **Other links:** https://archive.org/metadata/NPTKP19881016, https://archive.org/download/NPTKP19881016/NPTKP19881016.pdf
-- **Proof that it exists:** archive.org item NPTKP19881016, title '大公報 1988-10-16'; headline list (metadata description) has: 「仰慕好遺體昨晨火化 小孤女送殯 視者心酸 其姨母無力撫養 林少霞仍送兒童院」 (OCR headline list, which reads 林少響)
-- **What it gives (resolver's note, not checked):** The cremation of the girl's mother on 15 Oct 1988, and that her aunt could not raise her, so she went to a children's home. INFERRED: the article can give the running total of gifts.
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known. Private persons: use the names only as the repo already does.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Sunday 16 October 1988, 第七版 港聞, 本報訊: 「〔the mother's name〕遺體昨晨火化 小孤女送殯見者心酸」, subheadline 「其姨母無力撫養林少霞仍送兒童院」, with a photograph (caption 「小孤雛林少霞披麻帶孝卻不知愁滋味」). Scan: archive.org item NPTKP19881016, leaf n6, top left, https://archive.org/details/NPTKP19881016/page/n6
+- **Class:** primary (A news report (本報訊) of the funeral of the day before, by a reporter who was there, with a photograph. A record made at the time.)
+- **Date of the record:** 1988-10-16 (the funeral and cremation: the morning of 15 Oct 1988)
+- **Files:**
+  - `lead-l1574-2-n6-8b1a1807.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞) of 大公報, 16 Oct 1988, with the funeral report and photograph at the top left. It names private persons.; https://archive.org/download/NPTKP19881016/page/n6.jpg; 4546884 bytes; SHA-256 `c6c7f8889387e8cf6dc1fb29a7421128d6850475c01895fb213761447a646eb1`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881016)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), top left, first paragraph | The mother of the orphan girl of the City was cremated on the morning of 15 Oct 1988 after a simple rite. The report calls her the woman who killed herself and left a weak daughter, in the tragedy of the three days and nights with the body in the City. | "城寨伴母屍三晝夜悲劇中，遺下弱女自殺的婦人" (in the tragedy in the Walled City of [the girl who] stayed three days and nights with her mother's body, the woman who killed herself and left a weak daughter) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), top left, second paragraph | The report says that the girl's father and mother both died within a short three months. (The repo's report of 13 Oct 1988 says that the father died about a month before; the 大公報 report of 15 Oct 1988 says half a year before. The three reports do not agree.) | "短短三個月內，父母相繼棄世，且伴母屍達三晝夜始被發覺的小孤女林少霞" (林少霞, the little orphan girl whose father and mother died one after the other within a short three months, and who was found only after she had stayed three days and nights with her mother's body) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), top left, second paragraph | After the case the girl lived all the time in 竹園兒童院, a children's home of the Social Welfare Department (社會福利署). | "事後一直居於社會福利署竹園兒童院" (after the event she has lived all the time in the Social Welfare Department's 竹園 children's home) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), top left, second paragraph | At a little after 7 a.m. on 15 Oct 1988 the girl's aunt (姨媽) came to the home and signed her out, to take her to her mother's funeral at the mortuary of Hung Hom (紅磡). | "昨晨七時許，少霞姨媽到兒童院將其申領外出，前往紅磡殮房出席其母親葬禮" (a little after seven yesterday morning, 少霞's aunt came to the children's home and applied to take her out, to go to the Hung Hom mortuary for her mother's funeral) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band, beside the photograph | The girl, three years old, wore mourning clothes (披麻帶孝). She did not seem to understand: she held a toy white rabbit, her cousin (表哥) carried her, and she did not look sad. | "手中挽着一隻玩具白兔，由表哥抱着，臉上未見悲傷" (holding a toy white rabbit in her hand, carried by her cousin, with no sadness on her face) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band | The funeral was very simple and used a Taoist rite (道教儀式). Only the aunt's family came. | "的喪禮十分簡單，採用道教儀式，出席者僅有其姨媽一家人" (['s] funeral was very simple and used a Taoist rite; the only people present were her aunt's family) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band | Each person bowed and made offerings before the body. Then a Taoist priest (道士) led the girl once round her mother's body, and the rite ended. | "各人在靈前拜祭後，少霞在道士帶領下，繞母親遺體一周，儀式便告完畢" (after each person had made offerings before the coffin, 少霞, led by a Taoist priest, walked once round her mother's body, and the rite was over) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band | Then they all went by hearse to the crematorium of Kwai Chung (葵涌), and the mother was cremated at once. They stayed there about five minutes. | "跟着各人即乘坐靈車前往葵涌火葬場，少霞母親隨即被火化。其間約逗留五分鐘左右" (then everyone went by hearse to the Kwai Chung crematorium, and 少霞's mother was cremated at once; they stayed about five minutes) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band | The girl stayed lively all through. She cried only once, when she fell and grazed her knee. | "少霞表現仍是蹦跳活潑，不識愁滋味，僅是曾因摔倒擦傷膝頭而哭過" (少霞 was still jumping about and lively, not knowing sorrow; she cried only once, when she fell and grazed her knee) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), lower band | After the funeral the girl went straight back to the children's home. The aunt said that she was short of money and could not raise the girl, so the girl's future was not yet known. | "葬禮完後，少霞即被送返兒童院，而其姨媽因經濟欠佳，表示未能撫育小孤女" (after the funeral 少霞 was sent back to the children's home at once, and her aunt, being badly off, said she could not raise the little orphan) |
+| 大公報 1988-10-16, 第七版 港聞 (archive.org leaf n6), top left, caption of the photograph | The photograph shows the girl in mourning clothes. Its caption says that she did not know sorrow. | "小孤雛林少霞披麻帶孝卻不知愁滋味" (The little orphan 林少霞 wears mourning but does not know the taste of sorrow) |
 ### lead-l1574-3: 「多位熱心人士送來捐款分別幫助五個不幸家庭」 (OCR headline list)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-10-27
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881027
-- **Other links:** https://archive.org/metadata/NPTKP19881027, https://archive.org/download/NPTKP19881027/NPTKP19881027.pdf
-- **Proof that it exists:** archive.org item NPTKP19881027, title '大公報 1988-10-27'; headline list (metadata description) has: 「多位熱心人士送來捐款分別幫助五個不幸家庭」 (OCR headline list)
-- **What it gives (resolver's note, not checked):** INFERRED: a list of gifts for five unlucky families; it can include the girl of the City (not confirmed; the headline does not name her).
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Not confirmed that it is about the girl; check the page.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Thursday 27 October 1988, 第七版 港聞・生活圈, 本報訊: 「多位熱心人士送來捐款 分別幫助五個不幸家庭」 (top left); beside it 本報訊 「港府與志願機構合力為弱智人士提供服務」. Scan: archive.org item NPTKP19881027, leaf n6, https://archive.org/details/NPTKP19881027/page/n6
+- **Class:** primary (A short news note (本報訊) of the paper's own collection of gifts, made at the time.)
+- **Date of the record:** 1988-10-27 (the gifts reached the paper on 26 Oct 1988)
+- **Files:**
+  - `lead-l1574-3-n6-a0398b95.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞・生活圈) of 大公報, 27 Oct 1988, with the gifts note at the top left; https://archive.org/download/NPTKP19881027/page/n6.jpg; 4826002 bytes; SHA-256 `960acf9e6a287c8f9c9bf6dccfb0f0792ff7ce530e427c94c8b91820661438d4`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881027)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, first paragraph | On 26 Oct 1988 大公報 received gifts from readers of 9,600 Hong Kong dollars and 20 US dollars, for five unlucky families. | "本報昨日收到熱心讀者交來九千六百元及二十美元的捐款，分別幫助五個不幸的家庭。" (Yesterday this paper received gifts from warm-hearted readers of 9,600 dollars and 20 US dollars, to help five unlucky families separately.) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, second paragraph | For the orphan girl of the City, readers in Hong Kong gave 4,400 dollars (four gifts of 1,000 dollars and two gifts of 200 dollars), and a reader in the United States sent 20 US dollars. | "其中讀者加文捐一千元，無名氏一千元。無名氏一千元，大公報讀者二百元，大公報一讀者二百元" (Of this, the reader 加文 gave 1,000 dollars, an anonymous reader 1,000 dollars, another anonymous reader 1,000 dollars, a Ta Kung Pao reader 200 dollars, and one Ta Kung Pao reader 200 dollars) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, second paragraph | The 20 US dollars from the reader in the United States came to 155.94 Hong Kong dollars (a rate of about 7.80 Hong Kong dollars to the US dollar; my sum). | "寄來二十美元（折港幣一百五十五元九角四分）" (sent 20 US dollars (155 dollars 9 dimes 4 cents in Hong Kong money)) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, second paragraph | In all, these gifts for the girl came to 4,555.94 dollars. The note calls her the little orphan girl 林小霞 who stayed with her mother's body three days and nights in Kowloon Walled City (九龍城寨). | "合共四千五百五十五元九角四分，幫助九龍城寨伴母屍三晝夜的小孤女林小霞" (in all 4,555.94 dollars, to help 林小霞, the little orphan girl of Kowloon Walled City who stayed three days and nights with her mother's body) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, second paragraph | With the 1,000 dollars received before, the paper had collected 5,555.94 dollars for the girl by 26 Oct 1988. | "連同日前所收到的一千元，本報共收到五千五百五十五元九角四分，幫助小孤女林小霞" (together with the 1,000 dollars received some days ago, this paper has received in all 5,555.94 dollars to help the little orphan 林小霞) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top left, last paragraphs | The other gifts of the note went to four families outside the City: 1,500 dollars each for the families of two men who died (one at a container depot on 青衣島 in a storm, one in a killing at a metal works in 大埔), 1,000 dollars for a sick person, and 1,200 dollars for the family of a van driver (3,900 dollars in all for that family). | "連同日前所收到的二千七百元，本報共收到三千九百元的捐款，幫助張金麟的遺屬" (together with the 2,700 dollars received some days ago, this paper has received gifts of 3,900 dollars in all, to help the family of 張金麟) |
+| 大公報 1988-10-27, 第七版 港聞・生活圈 (archive.org leaf n6), top, report 「港府與志願機構合力為弱智人士提供服務」, lower columns | The LegCo question of Oct 1988 on services for mentally handicapped persons was about another case, not the girl of the City. In the answer of 26 Oct 1988 the Secretary for Education and Manpower (教育統籌司), 布立之, spoke of a mother who on 13 Oct 1988 hanged her mentally handicapped son of 16 and then hanged herself. (The 大公報 report of 15 Oct 1988 put the LegCo item at the end of its report on the girl.) | "當提及一名母親在十月十三日因無力照顧其十六歲的弱智兒子，將其吊死，繼而自縊的家庭慘劇時" (When the family tragedy was mentioned in which a mother, on 13 October, unable to care for her 16-year-old mentally handicapped son, hanged him and then hanged herself) |
 ### lead-l1574-4: 「小孤女林少霞目前情況良好 天真活潑已適應兒童院生活」 (OCR headline list)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-10-29
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881029
-- **Other links:** https://archive.org/metadata/NPTKP19881029, https://archive.org/download/NPTKP19881029/NPTKP19881029.pdf
-- **Proof that it exists:** archive.org item NPTKP19881029, title '大公報 1988-10-29'; headline list (metadata description) has: 「小孤女林少霞目前情況良好 天真活潑已適應兒童院生活」 (OCR headline list)
-- **What it gives (resolver's note, not checked):** A follow-up: the girl is well and has settled into the children's home (end of Oct 1988). INFERRED: it can give the gifts received to that date.
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Saturday 29 October 1988, 第七版 港聞・生活圈, 本報訊: 「小孤女林少霞目前情況良好」, subheadline 「天真活潑已適應兒童院生活」, with two photographs (本報攝). Scan: archive.org item NPTKP19881029, leaf n6, upper left, https://archive.org/details/NPTKP19881029/page/n6
+- **Class:** primary (A news report (本報訊) of a press visit to the children's home on the day before, with the words of the head of the home and the reporter's own sight. A record made at the time.)
+- **Date of the record:** 1988-10-29 (the press visit: 28 Oct 1988)
+- **Files:**
+  - `lead-l1574-4-n6-c2a9201a.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞・生活圈) of 大公報, 29 Oct 1988, with the report and two photographs of the girl at the upper left; https://archive.org/download/NPTKP19881029/page/n6.jpg; 4691209 bytes; SHA-256 `afbb1fa56b20e8c9bbf342c3abbe66d3fc86d5ca94e2a6138c3fdea1f55a982e`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881029)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, first paragraph | On 28 Oct 1988 the girl of the City, three years old, who had stayed three days beside her mother's body, was living for the time in 竹園兒童院. The home said that she had adapted to life there and played happily with the other children. | "最近陪在母親屍體身旁度過了三天的三歲孤女林少霞，目前正在竹園兒童院暫住" (林少霞, the three-year-old orphan who recently spent three days beside her mother's body, is now staying for the time in the 竹園 children's home) |
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, second paragraph | The head of 竹園兒童院, 馬黃綺蓮, said that on her first day in the home the girl already knew that her mother was dead; she said that a policeman ('police uncle') had told her. | "林少霞在進院的首天，已知其母親已死，說是由警察叔叔告訴她的" (on her first day in the home 林少霞 already knew that her mother was dead; she said a police uncle had told her) |
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, second paragraph | Now and then the girl spoke of her mother's death. She said that now nobody cooked rice for her or bought her egg rolls (蛋卷). | 「媽媽死了，無人給我煮飯和買蛋卷。」 ('Mummy is dead; nobody cooks rice for me or buys me egg rolls.') |
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, third paragraph | The head of the home said that the girl was close to the women staff of the home (院內姑娘) and liked them to fuss over her. | "林少霞對院內姑娘較為親嗲，喜歡姑娘對她加以呵護" (林少霞 is rather clinging with the women staff of the home and likes them to look after her tenderly) |
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, last paragraph | On 28 Oct 1988 the Social Welfare Department (社會福利署) took the press to visit 竹園兒童院. The reporter saw the girl sing and play games with the other children, lively and carefree. | "昨日社會福利署安排新聞界參觀竹園兒童院時，記者見林少霞與其他小朋友一起唱遊，天真活潑" (yesterday, when the Social Welfare Department arranged a press visit to the 竹園 children's home, the reporter saw 林少霞 sing and play with other children, innocent and lively) |
+| 大公報 1988-10-29, 第七版 港聞・生活圈 (archive.org leaf n6), upper left, captions of the two photographs | The two photographs show the girl at the home: in the first she is in the middle of the visiting press, in the second she sings with another child. The captions say so. | "社會福利署昨安排新聞界參觀竹園兒童院，小孤女林少霞成為新聞焦點" (Yesterday the Social Welfare Department arranged a press visit to the 竹園 children's home; the little orphan 林少霞 became the focus of the news) |
 ### lead-l1574-5: 「讀者洪啟瑪捐助小孤女」 (OCR headline list)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-11-02
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881102
-- **Other links:** https://archive.org/metadata/NPTKP19881102, https://archive.org/download/NPTKP19881102/NPTKP19881102.pdf
-- **Proof that it exists:** archive.org item NPTKP19881102, title '大公報 1988-11-02'; headline list (metadata description) has: 「讀者洪啟瑪捐助小孤女」 (OCR headline list)
-- **What it gives (resolver's note, not checked):** A reader's gift for the girl, with its amount.
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Wednesday 2 November 1988, 第七版 港聞・生活圈, 本報訊: 「讀者洪啓瑩 捐助小孤女」. Scan: archive.org item NPTKP19881102, leaf n6, right of centre below the weather table, https://archive.org/details/NPTKP19881102/page/n6
+- **Class:** primary (A short news note (本報訊) of the paper's own collection of gifts, made at the time.)
+- **Date of the record:** 1988-11-02 (the gift reached the paper on 1 Nov 1988)
+- **Files:**
+  - `lead-l1574-5-n6-881b5fd9.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞・生活圈) of 大公報, 2 Nov 1988, with the short gift note below the weather table; https://archive.org/download/NPTKP19881102/page/n6.jpg; 4786359 bytes; SHA-256 `f22848f189f7c453d04cb5e0d38390d258bea697fbcddf8883e63944fee4a194`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881102)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-11-02, 第七版 港聞・生活圈 (archive.org leaf n6), right of centre, below the weather table | On 1 Nov 1988 a reader gave 大公報 200 dollars for the little orphan girl of the City, who had stayed three days and nights with her mother's body. | "送來捐款二百元，幫助九龍城寨伴母屍三晝夜的小孤女林小霞" (sent a gift of 200 dollars to help 林小霞, the little orphan girl of Kowloon Walled City who stayed with her mother's body three days and nights) |
+| 大公報 1988-11-02, 第七版 港聞・生活圈 (archive.org leaf n6), right of centre, below the weather table | With the 5,555.94 dollars received before, the paper had collected 5,755.94 dollars for the girl by 1 Nov 1988. | "連同日前收到的五千五百五十五元九角四分，本報共收到五千七百五十五元九角四分" (together with the 5,555.94 dollars received some days ago, this paper has received 5,755.94 dollars in all) |
 ### lead-l1574-6: 「兩讀者捐千五元助小孤女及老人」 (OCR headline list)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1988-11-04
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
-- **Link:** https://archive.org/details/NPTKP19881104
-- **Other links:** https://archive.org/metadata/NPTKP19881104, https://archive.org/download/NPTKP19881104/NPTKP19881104.pdf
-- **Proof that it exists:** archive.org item NPTKP19881104, title '大公報 1988-11-04'; headline list (metadata description) has: 「兩讀者捐千五元助小孤女及老人」 (OCR headline list)
-- **What it gives (resolver's note, not checked):** Two readers' gifts of 1,500 dollars for the girl and an old person.
-- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Friday 4 November 1988, 第七版 港聞・生活圈, 本報訊: 「兩讀者捐千五元 助小孤女及老人」. Scan: archive.org item NPTKP19881104, leaf n6, right of centre, upper half, https://archive.org/details/NPTKP19881104/page/n6
+- **Class:** primary (A short news note (本報訊) of the paper's own collection of gifts, made at the time.)
+- **Date of the record:** 1988-11-04 (the gifts reached the paper about 3 Nov 1988)
+- **Files:**
+  - `lead-l1574-6-n6-4dbec8ce.jpg` (in `local/`, not in git): Full-size scan of leaf n6 (第七版, 港聞・生活圈) of 大公報, 4 Nov 1988, with the short gift note right of centre; https://archive.org/download/NPTKP19881104/page/n6.jpg; 4620061 bytes; SHA-256 `362f0efe1eef8d9b834f392d0d03151525495f8e28b27d6180283acb348f9164`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19881104)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1988-11-04, 第七版 港聞・生活圈 (archive.org leaf n6), right of centre, upper half | An unnamed reader gave 大公報 500 dollars for the little orphan girl of the City, who had stayed three days and nights with her mother's body. Another unnamed reader gave 1,000 dollars for an old person of 馬鞍山 (not about the City). | "讀者無名氏交來捐款五百元，幫助九龍城寨伴母屍三晝夜的小孤女林小霞，另無名氏捐一千元幫助馬鞍山老人" (an anonymous reader handed in a gift of 500 dollars to help 林小霞, the little orphan girl of Kowloon Walled City who stayed three days and nights with her mother's body; another anonymous reader gave 1,000 dollars to help an old person of 馬鞍山) |
+| 大公報 1988-11-04, 第七版 港聞・生活圈 (archive.org leaf n6), right of centre, upper half | With the 5,755.94 dollars received before, the paper had collected 6,255.94 dollars for the girl by early Nov 1988. | "連同日前收到的五千七百五十五元九角四分，本報共收到六千二百五十五元九角四分，幫助小孤女林小霞" (together with the 5,755.94 dollars received some days ago, this paper has received 6,255.94 dollars in all to help the little orphan 林小霞) |
 ### lead-l1616: 大公報 1987-01-23: 「城砦居民安置補償準則需六至九個月始可定出 遷拆事宜簡訊現已印製備索」 (OCR headline list)
 
-- **Creator:** Ta Kung Pao (大公報)
-- **Date:** 1987-01-23
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time (9 days after the clearance announcement) on the notice itself.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of the newspaper
-- **Link:** https://archive.org/details/NPTKP19870123
-- **Other links:** https://archive.org/metadata/NPTKP19870123, https://archive.org/download/NPTKP19870123/NPTKP19870123.pdf
-- **Proof that it exists:** archive.org item NPTKP19870123, title '大公報 1987-01-23'; its headline list (metadata description) has 「城砦居民安置補償準則需六至九個月始可定出遷拆事宜簡訊現已印製備索」
-- **What it gives (resolver's note, not checked):** That the Housing Department's newsletter on the clearance (遷拆事宜簡訊) for City residents had been printed and was available on request by 23 Jan 1987, and that the rules for rehousing and compensation would take six to nine months to fix. INFERRED: the article can summarise the content of the notice.
-- **Lead:** L1616 (cited by lead-l0791, hk-chinese-press-1985-1993)
-- **Notes:** Leaf not known. The OCR headline list says 簡訊 (newsletter), the WKYP of 20 Jan 1987 says 通告單張 (notice leaflets): INFERRED the same document.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 大公報 (Ta Kung Pao), Hong Kong, Friday 23 January 1987, 第五版 港聞, 本報訊: 「城砦居民安置補償準則 需六至九個月始可定出 遷拆事宜簡訊現已印製備索」. Scan: archive.org item NPTKP19870123, leaf n4, upper middle, https://archive.org/details/NPTKP19870123/page/n4
+- **Class:** primary (A news report (本報訊) of the time, from a statement of a Housing Authority spokesman.)
+- **Date of the record:** 1987-01-23
+- **Files:**
+  - `lead-l1616-n4-7700b1e5.jpg` (in `local/`, not in git): Full-size scan of leaf n4 (第五版, 港聞) of 大公報, 23 Jan 1987, with the report on the clearance newsletter in the upper middle; https://archive.org/download/NPTKP19870123/page/n4.jpg; 3801159 bytes; SHA-256 `4cf72746a10a9bd409a2357b5e3fe9f47f6fce88b63d5f1613a1ca54b67bbe92`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPTKP19870123)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, first paragraph | By 23 Jan 1987 the special committee for the City clearance under the Housing Authority (房屋委員會), 九龍城砦遷拆特別委員會, had printed a newsletter (簡訊). It told the affected residents what the committee's work covered. | "房屋委員會轄下九龍城砦遷拆特別委員會，現已印製簡訊，知會受影響居民委員會的工作範圍" (The Kowloon Walled City clearance special committee under the Housing Authority has now printed a newsletter to tell the affected residents the scope of the committee's work.) |
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, headline | The headline says that the newsletter on the clearance was printed and that people could ask for a copy, and that the rules for the rehousing and compensation of the City's residents would take six to nine months to fix. | "城砦居民安置補償準則需六至九個月始可定出 遷拆事宜簡訊現已印製備索" (The rules for the rehousing and compensation of the Walled City residents will take six to nine months to fix; the newsletter on the clearance is now printed and available on request.) |
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, second paragraph | A Housing Authority spokesman said that the Housing Department (房屋署) began a first registration of all households of the City on 14 Jan 1987. | "房屋署已於一九八七年一月十四日開始初步登記城砦全部住戶" (The Housing Department began on 14 January 1987 the first registration of all the households of the Walled City.) |
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, second paragraph | Later the Housing Department would use the first registration to make a detailed registration of each household, to check if the residents were eligible for rehousing. | "並於稍後按照初步登記資料，替各住戶進行詳盡的登記，以審核居民安置資格" (and later, from the first registration data, will make a detailed registration for each household, to check the residents' eligibility for rehousing) |
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, second paragraph | Staff would visit again the households that the Housing Department had not yet reached. If they still could not reach a household, the Housing Department would leave a postal address and a telephone number, for contact later. | "若仍然無法接觸到住戶，房屋署將留下通訊地址及電話，以便將來聯絡" (if the household still cannot be reached, the Housing Department will leave a postal address and telephone number for future contact) |
+| 大公報 1987-01-23, 第五版 港聞 (archive.org leaf n4), upper middle, last paragraph (under the headline) | For the compensation of shops and factories (商戶及工廠), the spokesman said that the Housing Department would register them first; the compensation and its details would come later. (The printed column breaks off here.) | "至於商戶及工廠補償問題，發言人說房屋署將先作登記，而將來補償問題及細" (As for compensation for shops and factories, the spokesman said the Housing Department will first register them, and the future compensation question and the de[tails]...) |
+
+- **Leads:**
+  - 九龍城砦遷拆特別委員會 (the Housing Authority's special committee for the City clearance): its newsletter (簡訊) on the clearance, printed by 23 Jan 1987 and available on request (named in 大公報 1987-01-23, leaf n4). The text of the newsletter is not in the report.
 ### lead-l1616-2: 華僑日報 1987-01-23 (OCR headline list has the fragments 「城砦」 「居民」)
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1987-01-23
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper issue of the time.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of the newspaper
-- **Link:** https://archive.org/details/NPWK19870123
-- **Other links:** https://archive.org/metadata/NPWK19870123
-- **Proof that it exists:** archive.org item NPWK19870123, title '華僑日報 1987-01-23'; its headline list has the fragments 城砦 and 居民 (near 康樂廣場美利道)
-- **What it gives (resolver's note, not checked):** INFERRED: a City report of 23 Jan 1987, possibly on the same newsletter or the registration; the OCR is too broken to say which.
-- **Lead:** L1616 (cited by lead-l0791, hk-chinese-press-1985-1993)
-- **Notes:** Not confirmed that it is about the notice; check the pages.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 華僑日報 (Wah Kiu Yat Po), Hong Kong, Friday 23 January 1987, 本港新聞 第三張第一頁, 港訊: 「清拆城砦受影響居民衆多 補償準則半年後才能定」, subheadlines 「特別委員會工作範圍印簡訊知會居民」 and 「真正城砦居民方可獲安置」. Scan: archive.org item NPWK19870123, leaf n8, top, https://archive.org/details/NPWK19870123/page/n8
+- **Class:** primary (A news report (港訊) of the time, from a statement of a Housing Authority spokesman.)
+- **Date of the record:** 1987-01-23
+- **Files:**
+  - `lead-l1616-2-n8-dc2c9186.jpg` (in `local/`, not in git): Full-size scan of leaf n8 (本港新聞 第三張第一頁) of 華僑日報, 23 Jan 1987, with the report on the clearance newsletter at the top; https://archive.org/download/NPWK19870123/page/n8.jpg; 5362948 bytes; SHA-256 `a914ea393981053dbde456b48f412504644155209f3ff28bf975d54cde2126a5`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPWK19870123)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, first paragraph | The special committee for the City clearance under the Housing Authority (房屋委員會轄下九龍城砦遷拆特別委員會) had printed a newsletter (簡訊), to tell the affected residents the scope of the committee's work. | "房屋委員會轄下九龍城砦遷拆特別委員會，現已印製簡訊，知會受影響居民委員會的工作範圍" (The Kowloon Walled City clearance special committee under the Housing Authority has now printed a newsletter to tell the affected residents the committee's scope of work.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, second paragraph | INFERRED: The spokesman said that the City and New Territories Administration (政務總署) coordinated the clearance. The Housing Department (房屋署), the Buildings and Lands Department (屋宇地政署) and the Registrar General's Department (註冊總署) each had a part: rehousing, compensation and the decision on property rights. The special committee passed the rules and made the decisions. (The English names of the departments are mine, from the usual names of 1987: INFERRED.) | "遷拆九龍城砦事宜由政務總署負責統籌。至於安置、補償及決定物業權益等，則由房屋署、屋宇地政署及註冊總署分別負責" (The clearance of Kowloon Walled City is coordinated by the City and New Territories Administration. Rehousing, compensation and the decision on property rights are the separate duties of the Housing Department, the Buildings and Lands Department and the Registrar General's Department.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, third paragraph | The spokesman stressed that only true residents of the City would get rehousing. | "發言人強調，只有真正的九龍城砦居民方可獲得安置" (The spokesman stressed that only genuine Kowloon Walled City residents can get rehousing.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, fourth paragraph | The Housing Department began the first registration of all households of the City on 14 Jan 1987. Later it would make a detailed registration of each household, to check if it was eligible for rehousing. | "房屋署已於一九八七年一月十四日開始初步登記城砦全部住戶" (The Housing Department began on 14 January 1987 the first registration of all the households of the Walled City.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, fifth paragraph | Staff would visit again the households that they had not yet reached. If they still could not reach a household, the Housing Department would leave a postal address and a telephone number, for contact later. | "若仍然無法接觸到住戶，戶屋署將留下通訊地址及電話，以便將來聯絡" (if the household still cannot be reached, the Housing Department [the page prints 戶屋署, a misprint for 房屋署] will leave a postal address and a telephone number for future contact) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, sixth paragraph | The Housing Department had an office on the ground floor of Block 17 of 樂富邨 (Lok Fu Estate). Residents could visit it at any time to talk about their questions. | "房屋署於樂富邨十七座地下設有辦事處，居民可隨時到訪，共商問題" (The Housing Department has an office on the ground floor of Block 17, Lok Fu Estate; residents can visit at any time to discuss their questions.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, seventh paragraph | For the compensation of shops and factories, the Housing Department would register them first. The special committee would discuss and decide the compensation and its details later. | "至於商戶及工廠補償問題，發言人說屋房署將先作登記，而將來補償問題及細則，將由特別委員會研討及決定" (As for compensation of shops and factories, the spokesman said the Housing Department will register them first, and the compensation question and its details will be discussed and decided by the special committee.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, eighth paragraph | The registration and checking of property rights would be done as fast as possible. Residents were asked to keep all their documents, because these would help the registration and checking of their property rights. | "有關居民應保留各類證件，對將來物業權益之登記及審核將有所幫助" (the residents concerned should keep all kinds of documents; this will help the future registration and checking of property rights) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, tenth paragraph | The City had many residents. To collect the data and fix the rules for rehousing, compensation and property rights would take time: about six to nine months, by a rough estimate. | "九龍城砦居民衆多，搜集資料以決定安置、補償及物業權益準則需時。現粗略估計，約需六至九月" (Kowloon Walled City has many residents; collecting data to decide the rules on rehousing, compensation and property rights takes time. A rough estimate now is about six to nine months.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, eleventh paragraph | The special committee asked residents to wait patiently and to work and live as usual. The government would keep all its facilities and services in the City as before, until the whole City was cleared in early 1990 (the plan of Jan 1987). | "政府於九龍城砦內一切設施及服務將照舊維持，至一九九〇年初城砦全部清拆為止" (All government facilities and services in Kowloon Walled City will be kept as before, until the whole Walled City is cleared in early 1990.) |
+| 華僑日報 1987-01-23, 本港新聞 第三張第一頁 (archive.org leaf n8), top, last paragraph | The newsletter on the City clearance could be had at the Kowloon City District Office (九龍城政務處), at the office of the 九龍城砦街坊福利事業促進委員會, and at the special office at 樂富邨. It would also go to each member of the Housing Authority. | "遷拆九龍城砦事宜簡訊，現存放在九龍城政務處，九龍城砦街坊福利事業促進委員會辦事處，及樂富邨特別辦事處，以便索取" (The newsletter on the Kowloon Walled City clearance is now kept at the Kowloon City District Office, the office of the 九龍城砦街坊福利事業促進委員會 and the special office at Lok Fu Estate, to be had on request.) |
+
+- **Leads:**
+  - 遷拆九龍城砦事宜簡訊 (the newsletter on the City clearance), Housing Authority 九龍城砦遷拆特別委員會, Jan 1987: copies were at the Kowloon City District Office, the office of the 九龍城砦街坊福利事業促進委員會 and the 樂富邨 special office (named in 華僑日報 1987-01-23, leaf n8). The text is not in the report.
 ### lead-l1466: 華僑日報 (Wah Kiu Yat Po) 1986-11-08, 本港新聞 第三張第一頁 (leaf n8): 「無牌牙醫盼給予有限度執業權力」, subheadline 「晤兩局議員要求政府審核資格」
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1986-11-08
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the time, on the LegCo in-house meeting and the press conference of the day before (7 Nov 1986).)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
-- **Link:** https://archive.org/details/NPWK19861108/page/n8
-- **Other links:** https://archive.org/download/NPWK19861108/page/n8.jpg, https://archive.org/details/NPWK19861108
-- **Proof that it exists:** archive.org item NPWK19861108, title '華僑日報 1986-11-08'; leaf n8 headline 「無牌牙醫盼給予有限度執業權力」; first sentence 「(特訊)立法局議員張人龍昨日在內務會議後稱：立法局決定成立專責小組研究「一九八六年未註冊人士行醫或執業為牙醫罰則（雜項修訂）條例草案」」
-- **What it gives (resolver's note, not checked):** The part that the TKP article lacks: LegCo set up a special group to study the 1986 bill on the penalties for unregistered persons who practise as dentists (the bill's Chinese title). The chairman of the 香港社會牙科服務促進會, 曾文彬, criticised the bill; the association asked for limited practice rights after a review of qualifications (for example eight years of clinical experience), met 葉文慶 of the two Councils, and with two other groups planned a rally in Victoria Park on 12 Nov and petitions on 18 Nov 1986. It does not name the City.
-- **Lead:** L1466 (cited by lead-l0257, hk-chinese-press-1985-1993)
-- **Notes:** Twin of lead-l0257 (TKP same day). It also checks two names that lead-l0257 reads as INFERRED from a hard scan: 曾文彬 and 葉文慶 are printed clearly here. The article continues at the lower right of the same leaf. The same record also gives (lead L1466, 華僑日報 (Wah Kiu Yat Po) 1986-11-08, 本港新聞 第二張第一頁 (leaf n4): 「屯門巴士意外慘劇 議員詢問怎樣防範 許賢發問對中央公積金立場」, 「投訴有門諮詢文件 立法局將休會辯論」 and 「越南難民怎樣處理 立法局將設立小組研究」): The rest of the in-house meeting of 7 Nov 1986: the members' questions for the LegCo sitting of 12 Nov 1986 (the Tuen Mun bus crash, the central provident fund, environmental and health hazards, and a question by 謝志偉 on the residents beside the flyover of 九龍城道), the 投訴有門 group with convener 周梁淑怡, and a new group on the Vietnamese refugees. Leaf n5 has a short report on the bus crash question (戴展華). Little on the City.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** 華僑日報 (Wah Kiu Yat Po), Hong Kong, Saturday 8 November 1986, 本港新聞 第三張第一頁, 特訊, signed (蘭): 「無牌牙醫盼給予有限度執業權力」, kicker 「晤兩局議員要求政府審核資格」. Scan: archive.org item NPWK19861108, leaf n8, right edge, https://archive.org/details/NPWK19861108/page/n8
+- **Class:** primary (A news report (特訊) of a press conference and a petition of the day before, with the words of the dentists' association. A record made at the time.)
+- **Date of the record:** 1986-11-08 (the meeting, press conference and petition: 7 Nov 1986)
+- **Files:**
+  - `lead-l1466-n8-cd222d7a.jpg` (in `local/`, not in git): Full-size scan of leaf n8 (本港新聞 第三張第一頁) of 華僑日報, 8 Nov 1986, with the report on the unlicensed dentists at the right edge; https://archive.org/download/NPWK19861108/page/n8.jpg; 5570558 bytes; SHA-256 `182f441cfd29b348c084dca27670007b653ac86e8cbfb8dda14554b453728c9e`; licence: No rights statement or licence in the archive.org item metadata (rights and licenseurl empty; collection china-mail, newspapers); the newspaper keeps its copyright (https://archive.org/details/NPWK19861108)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, first paragraph | On 7 Nov 1986 the Legislative Council member 張人龍 said after the in-house meeting that LegCo would set up a special group to study the 1986 bill on the penalties for unregistered persons who practise medicine or dentistry. | "立法局決定成立專責小組研究「一九八六年未註冊人士行醫或執業為牙醫罰則（雜項修訂）條例草案」" (LegCo decided to set up a special group to study the 'Unregistered Persons Practising Medicine or Dentistry (Penalties) (Miscellaneous Amendments) Bill 1986' [the Chinese title; the English title is my rendering]) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, second paragraph | The chairman of the 香港社會牙科服務促進會, 曾文彬, said at a press conference on 7 Nov 1986 that the bill was unfair: if it passed, it would kill the rights of unregistered doctors and dentists. He said that the government should recognise their past service to society and help them to get formal qualifications to practise. (This scan prints the name 曾文彬 clearly; the 大公報 report of the same day, lead-l0257, reads it from a hard scan.) | "香港社會牙科服務促進會主席曾文彬昨日在記者會卻批評該草案不公平" (the chairman of the Hong Kong 社會牙科服務促進會, 曾文彬, yesterday at a press conference, however, criticised the bill as unfair) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, third paragraph | Under the law of 1986 the penalty was a fine of 1,000 dollars or six months in prison. If the new bill passed, the fine would rise to 100,000 dollars or five years in prison. (The 大公報 report of the same day gives 2,000 dollars as the old fine.) | "目前草案所訂的罰款為一千元，或入獄六個月，但新草案通過，罰款則提高至十萬元，或入獄五年" (the fine now set is 1,000 dollars or six months in prison, but if the new bill passes the fine will rise to 100,000 dollars or five years in prison) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, third paragraph | In the recent months, more than fifty cases had been fined under this law. | "近數月，超過五十宗個案觸犯上述草案而要罰款" (in recent months more than fifty cases broke the said law and were fined) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, end of the upper band and start of the lower band | 曾文彬 said that if the government stopped the more than 2,000 unregistered dentists, the work of the registered dentists would be three times as large. Quality would fall and fees would rise, which would harm patients and add to their costs. | "政府如取締現時的二千多名非註冊牙醫，只會增加註冊牙醫的工作量三倍" (if the government bans the more than 2,000 unregistered dentists of today, it will only make the registered dentists' work three times as large) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, lower band, second paragraph | The association proposed that the government register the 'unregistered dentists in practice' who could show eight years or more of clinical experience, and set up a review. Those who passed would get limited rights to practise, such as making dentures (鑲牙) and filling teeth (補牙); those who failed would get time to train and take the test again. | "能出示證明已有八年或以上臨床經驗的「在職非註冊牙醫」，政府應給予登記" (the government should register the 'unregistered dentists in practice' who can show proof of eight or more years of clinical experience) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, lower band, third paragraph | INFERRED: On the morning of 7 Nov 1986 the association's representatives also went to the office of the members of the two Councils (兩局議員辦事處) to petition. The member on duty, 葉文慶, received them; they asked the government to face the problem of the unlicensed dentists. (INFERRED reading: the surname is small in the scan and can also look like 業; I read 葉, the name of a LegCo member of 1986.) | "該會代表昨晨亦前往兩局議員辦事處請願，獲當值議員葉文慶接見" (the association's representatives also went yesterday morning to the office of the members of the two Councils to petition, and were received by the member on duty, 葉文慶) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, lower band, fourth paragraph | INFERRED: 葉文慶 suggested that they first collect more data on the unlicensed dentists, and he promised to pass their views to the government and to the other members of the two Councils. (INFERRED reading of the surname 葉: see the fact before.) | "葉議員建議他們先搜集更多有關無牌牙醫的資料，答允向政府及其他兩局議員反映他們的意見" (Member 葉 suggested that they first collect more data on unlicensed dentists, and promised to pass their views to the government and the other members of the two Councils) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, lower band, last paragraph | The 香港社會牙科服務促進會, the 香港中國醫科畢業生協會, the 香港非英聯邦醫科畢業生協會 and the 香港中國醫務工作者學會 passed at a meeting a plan to hold a rally in Victoria Park (維園) on 12 Nov 1986, to discuss the new bill with people of all circles, and to petition the New China News Agency (新華社) and Government House (港督府) on 18 Nov 1986. | "在同業大會上通過本月十二日在維園舉行集會，邀請社會各界人士討論新草案，以及十八日分別前往新華社及港督府請願" (at a meeting of the trade they passed [a plan] to hold a rally in Victoria Park on the 12th of this month, inviting people of all circles to discuss the new bill, and on the 18th to petition the New China News Agency and Government House) |
+| 華僑日報 1986-11-08, 本港新聞 第三張第一頁 (archive.org leaf n8), right edge, headline | INFERRED: INFERRED: the report does not name the City. The City's unlicensed dentists were among the more than 2,000 unregistered dentists that it describes (the repo's other sources place many of them in the City); the bill would raise the risk of their trade. | "無牌牙醫盼給予有限度執業權力" (Unlicensed dentists hope to be given limited powers to practise) |
+
+- **Leads:**
+  - Unregistered Persons Practising Medicine or Dentistry (Penalties) (Miscellaneous Amendments) Bill 1986 (「一九八六年未註冊人士行醫或執業為牙醫罰則（雜項修訂）條例草案」; English title INFERRED): the bill text in the Government Gazette (Legal Supplement No. 3) of late 1986, and the LegCo special group's report (named in 華僑日報 1986-11-08, leaf n8).
+  - Rally of the unregistered dentists' and doctors' groups in Victoria Park, 12 Nov 1986, and petitions to 新華社 and Government House, 18 Nov 1986 (named in 華僑日報 1986-11-08, leaf n8): the press of 13 and 19 Nov 1986 can report them.

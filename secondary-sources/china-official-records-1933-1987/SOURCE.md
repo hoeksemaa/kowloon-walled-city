@@ -165,3 +165,16 @@ See the leads under each item in the primary folder.
 |---|---|---|
 | leaf n5, col. 1-2 | The report says that the New Territories District Office (九龍新界理民府) had ordered the residents inside the City to move, and that this case once caused a great stir. | "九龍新界理民府、限令九龍城內居民遷移一案、曾發生一度" (the case in which the Kowloon New Territories District Office ordered the residents inside Kowloon City to move once arose) |
 | leaf n5, col. 3-6 | The report says that at the time the Chinese Ministry of Foreign Affairs ordered the office of the Liang-Guang Special Commissioner for Foreign Affairs (兩廣外交特派員公署) to negotiate with the Hong Kong authorities, but several rounds did not settle the case. | "經飭令兩廣外交特派員公署就近負責、向港當局交涉、惟雖數度折衝、仍未能解決" ([it] ordered the Liang-Guang Special Commissioner's office to take charge nearby and negotiate with the Hong Kong authorities; but after several rounds it was still not settled) |
+
+### lead-l1245-2: 越華報 1948-01-16, 第二版: 「對九龍城事件 示威巡行今舉行 後援會發表告各界同胞書」, with 「七項要求必須達到」, 「英警又威脅九龍城內居民 限一週內遷出 否則全數押解出境」, 「由九龍城歸來 省參會慰問團報告調查經過」 and 「港府強拆九龍城民居 寶安縣各界示威巡行」
+
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** Yuet Wah Po (越華報), Guangzhou, 16 January 1948, p. 2 (第二版): 「對九龍城事件 示威巡行今舉行 後援會發表告各界同胞書」 (中央社訊), with 「七項要求必須達到」; 「由九龍城歸來 省參會慰問團報告調查經過」 (專訊); 「英警又威脅九龍城內居民 限一週內遷出 否則全數押解出境」 (本報香港十五日特電); 「居民代表謁郭德華 集議應付辦法」 (港訊); 「受傷居民尚無變化」; 「港府强拆九龍城民居 寶安縣各界示威巡行」 (寶安專訊). Internet Archive item yuehuabao-1948.01.16, leaf n1, https://archive.org/details/yuehuabao-1948.01.16/page/n1
+- **Class:** primary (A daily newspaper of the time: news reports and the report of a delegation that visited the City on 11-13 Jan 1948 (first-hand). The history section (甲) of the delegation report is what residents told the delegation about the past, thus kind secondary. Fits the primary tree; the press of Guangzhou of 1948 is kept in china-official-records-1933-1987.)
+- **Date of the record:** 1948-01-16
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/china-official-records-1933-1987/SOURCE.md`](../../primary-sources/china-official-records-1933-1987/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. 2 (第二版), archive.org leaf n1, article 「由九龍城歸來 省參會慰問團 報告調查經過」 (專訊), left side of the page, band 6 (under 「九龍城事蹟有考據」) | Section (甲) of the report gives the history of the City as told by residents such as 曾灶生: the City was built by Assistant Regional Commander 賴 (賴協台) of the Qing. | "據居民曾灶生等指述九龍城爲滿淸賴協台所建" (according to residents such as 曾灶生, Kowloon City was built by Assistant Regional Commander 賴 of the Manchu Qing) |
+| p. 2 (第二版), archive.org leaf n1, article 「由九龍城歸來 省參會慰問團 報告調查經過」 (專訊), left side of the page, bands 6-7 | The residents listed the City's original public buildings: a likin (customs) office (釐金廠), the yamen of the 守府, the 提府, the 協台, the city patrol (巡城衙門) and the 九龍司, an official hall (read as 官廳), Lung Tsun Free School (龍津義學), a Kwan Tai temple (關帝廟) and Sik Tsz Ting (惜字亭). | "原有釐金廠一，守府衙門一，提府衙門一，協台衙門一，巡城衙門一，九龍司衙門一" (originally there was one likin office, one 守府 yamen, one 提府 yamen, one 協台 yamen, one city-patrol yamen, one 九龍司 yamen) |
