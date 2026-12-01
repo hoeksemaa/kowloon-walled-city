@@ -47,3 +47,27 @@ Society's tours of the City in 1989, organised by James Hayes. Found by the lead
 | p. x (canvas 11), list of visits | INFERRED: On 6 May the Society made a visit to the City, led by Dr. James Hayes and Ted Brown, titled 'Visit to Kowloon Walled City, Again!'. INFERRED: the list gives no year, but the report covers March 1989 to March 1990, thus 6 May 1989; the report of 17 March 1989 (lead-l0773) said that a third visit had to be run, thus this is probably that third visit. | "6 May Dr. James Hayes and Ted Brown Visit to Kowloon Walled City, Again!" |
 | p. x (canvas 11) | The report gives no number of visitors for the visit of 6 May 1989. | "Visit to Kowloon Walled City, Again!" |
 | p. xv (canvas 16); the seven years: p. xiv (canvas 15) | The report is signed by James Hayes on 24 March 1990 (p. xv). On p. xiv he says that he has served seven years as President and hands over to David Gilkes: 'I have served for seven years, and felt it was time to move on'. | "24 March 1990. JAMES HAYES" |
+
+## More items: the leads of the reading of 2026-11 (catalogued, not read)
+
+- **Status:** read: 1 of 1 items read by the reading of the source search of 2026-11.
+  A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
+
+### lead-l1600: President's Report 1987-88 (Royal Asiatic Society Hong Kong Branch), in Journal of the Hong Kong Branch of the Royal Asiatic Society, Vol. 27, 1987 (published 1990), pp. vii-xii
+
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-01.
+- **Citation:** James Hayes (President), 'President's Report 1987-88', dated 11 March 1988, Journal of the Hong Kong Branch of the Royal Asiatic Society, Vol. 27 (1987), pp. vii-xii; HKU Libraries, Hong Kong Journals Online, https://digitalrepository.lib.hku.hk/catalog/rx919b522 (canvases 17-22)
+- **Class:** primary (The society's own report of its programme, written at the end of the year that it reports (11 March 1988).)
+- **Date of the record:** 1988-03-11 (signed date of the report)
+- **Files:**
+  - `lead-l1600-default-0716fc9e.jpg` (in `local/`, not in git): Page image (795 x 1215 px), JHKBRAS Vol. 27, p. vii: President's Report 1987-88, with the lecture of 12 May.; https://digitalrepository.lib.hku.hk/service/api/iiif/images/rx919b73t/full/full/0/default.jpg; 191688 bytes; SHA-256 `4c75f6840fb30b4462851c89afb9bd463496036eb21700b43308dbbbae255b00`; licence: No licence on the item; footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.' (https://digitalrepository.lib.hku.hk/catalog/rx919b522)
+  - `lead-l1600-default-4d6f8e18.jpg` (in `local/`, not in git): Page image (800 x 1225 px), JHKBRAS Vol. 27, p. viii: the lecture of 29 September (repeat) and the local tours.; https://digitalrepository.lib.hku.hk/service/api/iiif/images/dz016c56n/full/full/0/default.jpg; 169473 bytes; SHA-256 `8df813ce4dc3f7b0229ee25bd0deed7fbcaa3396436cd15fba64f3ac43b00958`; licence: No licence on the item; footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.' (https://digitalrepository.lib.hku.hk/catalog/rx919b522)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| p. vii (canvas 17) | In 1987-88 the Royal Asiatic Society Hong Kong Branch held 12 lectures and 5 local visits, plus three tours to China. | "During the year there were 12 lectures and 5 local visits, plus three tours to China." |
+| p. vii (canvas 17) | INFERRED: On 12 May (1987) Dr. Elizabeth Sinn gave the lecture 'Kowloon Walled City: A Journey into the Past'. The year is INFERRED: the list runs in date order from 31 March to 27 February in the report year 1987-88. | "May 12 Dr. Elizabeth Sinn 'Kowloon Walled City: A Journey into the Past'" |
+| p. viii (canvas 18) | INFERRED: On 29 September (1987) Dr. Sinn gave the lecture 'Kowloon Walled City' again. It is the only talk of the year marked as a repeat. The year is INFERRED from the order of the list. | "September 29 Dr. Elizabeth Sinn 'Kowloon Walled City' (repeat)" |
+| p. viii (canvas 18) | The five local tours of the year went to Wanchai and the Ruttonjee Sanitorium (so spelt), Stonecutters Island, the Hong Kong Bank Picture Collection, Tai Po and Island House, and the Sam Tung Uk Museum and Tin Hau Temple in Tsuen Wan. None went to the Walled City. | "Local tours were made to the following places of interest: Wanchai and the Ruttonjee Sanitorium" |
+| p. ix (canvas 19) | Dr. Elizabeth Sinn was Chairman of the society's Programme and Activities Committee, which arranged the lectures. | "Dr. Elizabeth Sinn as Chairman of the Programme and Activities Committee" |
+| p. xii (canvas 22) | The report is signed by James Hayes, President, and dated 11 March 1988. | "11 March 1988 James Hayes President" |

@@ -251,3 +251,22 @@ testimony given later: tag its facts "retrospective (year)".
 |---|---|---|
 | 4t64qb824, image (IIIF k356hw76f, 3421x1800 px), compared with 70795f08z | INFERRED: The image is the same photograph as HKU record 70795f08z (dated 1898): the same pier, the same sailing boat and boats on the mud, the same man on the pier and the same figure on the mud. This copy is cut at the top and the bottom and is less sharp. INFERRED: a later copy print of the same negative or print. |  |
 | 4t64qb824, image, centre | In this copy the line that runs up the ridge of the central hill to a structure on the top is clearer than in 70795f08z. Behind the shore, a two-storey building with an arcaded verandah, a small hipped-roof shelter, a gate building and a row of tiled houses to the right stand at the end of the pier. |  |
+
+### lead-l1438: 九龍城啟德機場 Kai Tak Airport, Kowloon City
+
+- **Creator:** The University of Hong Kong Libraries, Hong Kong Image Database, Aerial Photos (photographer not named in the record)
+- **Date:** 1980/1989
+- **Kind:** photo
+- **Class:** primary (An aerial photograph of the 1980s; the title and the caption are later catalogue text.)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** No licence on the record; page footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/tb09j7484
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/images/8w32r706j/full/full/0/default.jpg, https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/tb09j7484
+- **Proof that it exists:** Page title 'Kai Tak Airport, Kowloon City 九龍城啟德機場'; page data: shelf mark S2009.0833, date '1980 - 1989'; caption 'Hong Kong's International Airport at Kai Tak, one of the world's busiest airports, was replaced by the new airport at Chek Lap Kok in July 1998.' Image 930 x 741 px: the terminal and apron from the south, Lion Rock behind.
+- **What it gives (resolver's note, not checked):** INFERRED, not confirmed: a far, oblique view of Kowloon City in the 1980s from over Kai Tak, in which the City can be the dense block at the upper left. At most the City's mass against Lion Rock; no detail of daily life.
+- **Lead:** L1438 (cited by lead-l0699, hku-image-database-kwc)
+- **Notes:** Only 930 px wide: check first that the City is in the frame (crop the upper left, IIIF region pct:0,10,50,40). The structure is frozen; for checking only. The other frames of S2009.0812-0833 do not show the City.
+- **Reading of 2026-11-30:** it is not about the City. Opened the catalogue page (date, subjects, shelf mark, licence), the IIIF manifest (one canvas, 930 x 741 px) and the full image, and enlarged the upper left and upper middle into crops. The photo shows the Kai Tak passenger terminal and apron, with Kowloon and the hills behind. At 930 px wide I cannot find the Walled City in the frame: the upper left shows slab blocks and mid-rise buildings beyond the road west of the terminal, but no block that I can identify as the City. The finder's guess stays unconfirmed. Drop it, or keep it only as a view of Kai Tak. Checker 2026-12-01: the photo shows more than a dozen airliners at the stands and on the apron, not about ten; the caption quote of fact 2 is on the catalogue page, not in the image.
+
