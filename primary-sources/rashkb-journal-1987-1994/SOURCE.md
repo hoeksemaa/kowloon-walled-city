@@ -47,3 +47,26 @@ Society's tours of the City in 1989, organised by James Hayes. Found by the lead
 | p. x (canvas 11), list of visits | INFERRED: On 6 May the Society made a visit to the City, led by Dr. James Hayes and Ted Brown, titled 'Visit to Kowloon Walled City, Again!'. INFERRED: the list gives no year, but the report covers March 1989 to March 1990, thus 6 May 1989; the report of 17 March 1989 (lead-l0773) said that a third visit had to be run, thus this is probably that third visit. | "6 May Dr. James Hayes and Ted Brown Visit to Kowloon Walled City, Again!" |
 | p. x (canvas 11) | The report gives no number of visitors for the visit of 6 May 1989. | "Visit to Kowloon Walled City, Again!" |
 | p. xv (canvas 16); the seven years: p. xiv (canvas 15) | The report is signed by James Hayes on 24 March 1990 (p. xv). On p. xiv he says that he has served seven years as President and hands over to David Gilkes: 'I have served for seven years, and felt it was time to move on'. | "24 March 1990. JAMES HAYES" |
+
+## More items: the leads of the reading of 2026-11 (catalogued, not read)
+
+- **Status:** catalogued on 2026-11-21 by the source search of 2026-11 (the leads of its reading). An item is
+  read only when its own Status line says so. "What it gives" is the short note of the agent that resolved the
+  lead. It is not a checked fact.
+
+### lead-l1600: President's Report 1987-88 (Royal Asiatic Society Hong Kong Branch), in Journal of the Hong Kong Branch of the Royal Asiatic Society, Vol. 27, 1987 (published 1990), pp. vii-xii
+
+- **Creator:** President of the Hong Kong Branch of the Royal Asiatic Society
+- **Date:** 1988 (report on 1987-88; volume printed 1990)
+- **Kind:** document
+- **Class:** primary (The society's own yearly report of its programme, written at the end of the year it reports.)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** HKU Libraries Digital Repository (Hong Kong Journals Online): no licence on the item; footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/rx919b522
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/images/rx919b73t/full/full/0/default.jpg, https://digitalrepository.lib.hku.hk/service/api/iiif/images/dz016c56n/full/full/0/default.jpg
+- **Proof that it exists:** Canvas 17, p. vii: 'PRESIDENT'S REPORT 1987-88 ... There were 12 lectures and 5 local visits ... May 12 Dr. Elizabeth Sinn "Kowloon Walled City: A Journey into the Past"'; canvas 18, p. viii: 'September 29 Dr. Elizabeth Sinn "Kowloon Walled City" (repeat)'.
+- **What it gives (resolver's note, not checked):** The dates and titles of Sinn's two public lectures on the City (12 May and 29 September 1987, the second a repeat), a sign of public interest in the City in the year of the clearance announcement. It gives nothing on daily life.
+- **Lead:** L1600 (cited by lead-l0516, scholarship-history-law-society-1973-2026)
+- **Notes:** Pp. ix-xii not checked for a City visit of 1987-88 (the reports of vols. 28 and 29, held, record City visits of 1989).

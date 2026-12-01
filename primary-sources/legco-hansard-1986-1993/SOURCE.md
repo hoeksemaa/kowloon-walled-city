@@ -168,3 +168,59 @@ text layer, so the search covered them. Chinese Hansard is not yet searched.
 - **Leads:**
   - Hong Kong Government, 1991-92 Estimates (Budget), Volume I, index of heads of expenditure pp. 453-461 (English edition), named in Annex B p. 951: gives the Capital Works Reserve Fund head for the Kowloon Walled City Clearance Project and its sums (not held).
   - The printed English Budget speech of 6 March 1991 with its Annex B, 'Trends in public expenditure 1986-87 to 1994-95' (title translated): the English text of the classification (not held).
+
+## More items: the leads of the reading of 2026-11 (catalogued, not read)
+
+- **Status:** catalogued on 2026-11-21 by the source search of 2026-11 (the leads of its reading). An item is
+  read only when its own Status line says so. "What it gives" is the short note of the agent that resolved the
+  lead. It is not a checked fact.
+
+### lead-l1465: Hong Kong Legislative Council, Official Record of Proceedings, 12 November 1986 (Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986, first and second reading moved; question on bus accidents)
+
+- **Creator:** Legislative Council of Hong Kong (香港立法局)
+- **Date:** 1986-11-12
+- **Kind:** document
+- **Class:** primary (The verbatim record of a LegCo sitting of the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** cert-error
+- **Licence:** © The Legislative Council; copies only for personal or internal use, with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html); not an open licence
+- **Link:** https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861112.pdf
+- **Other links:** https://www.legco.gov.hk/yr86-87/english/lc_sitg/yr8687.htm, https://www.legco.gov.hk/yr86-87/english/lc_sitg/hansard/h861126.pdf
+- **Proof that it exists:** PDF of 65 pages; PDF p. 23: 'I move that the Penalties for Practice of Medicine and Dentistry by Unregistered Persons (Miscellaneous Amendments) Bill 1986 be read the Second time. This Bill is intended to facilitate the prosecution of offences relating to the illegal pra[ctice]'; page header 'HONG KONG LEGISLATIVE COUNCIL- 12 November 1986'.
+- **What it gives (resolver's note, not checked):** The government's own account, in Nov 1986, of why the penalties for unregistered doctors and dentists were raised: the gaps in the three ordinances, prosecution on indictment, the new heavier offences and the revised penalties. This is the law that the City's unregistered dentists and doctors faced in December 1986. It does not name the City.
+- **Lead:** L1465 (cited by lead-l0257, hk-chinese-press-1985-1993)
+- **Notes:** legco.gov.hk serves an incomplete certificate chain: simple fetch tools fail, a browser (or curl as used for the other Hansards of the folder) works. Read PDF pp. 23-24 (the bill) and p. 17 (bus question, not about the City). Keep the PDF in local/ only (licence), as for the other Hansards.
+
+### lead-l1301: Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 8 July 1981: Medical Clinics (Amendment) Bill 1981, second reading (pp. 1046-1047)
+
+- **Creator:** Legislative Council of Hong Kong (香港立法局); speech of the Director of Medical and Health Services
+- **Date:** 1981-07-08
+- **Kind:** document
+- **Class:** primary (The official record of the LegCo sitting, made at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** cert-error
+- **Licence:** Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); the LegCo notice allows copies only 'for personal or internal use' with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html). Not an open licence.
+- **Link:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810708.pdf
+- **Other links:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/yr8081.htm
+- **Proof that it exists:** 'HONG KONG LEGISLATIVE COUNCIL―8 July 1981 ... OFFICIAL REPORT OF PROCEEDINGS Wednesday, 8 July 1981'; heading 'MEDICAL CLINICS (AMENDMENT) BILL 1981'
+- **What it gives (resolver's note, not checked):** Why the law changed in 1981: the maximum penalty for running or treating in an unregistered clinic rose from a fine of $1,000 and three months to $50,000 and five years; unregistered clinics run by people who could not pass the Licentiate Examinations (held each year since 1977) were the most common offence; 70 persons were convicted under the Ordinance in 1980. It does not name the City.
+- **Lead:** L1301 (cited by lead-l0639, hk-chinese-press-1947-1984)
+- **Notes:** WebFetch gives 'unable to verify the first certificate' for legco.gov.hk; a normal browser (Playwright) opens it at once (HTTP 200, 227 KB PDF for 22 July; Last-Modified Aug 2005). The repo's folder starts in 1986: put it there with a note, or make a new folder legco-hansard-1981 (INFERRED choice). Read it with pdftotext.
+
+### lead-l1301-2: Hong Kong Legislative Council, Official Report of Proceedings, Wednesday, 22 July 1981: Medical Clinics (Amendment) Bill 1981, second reading resumed, committee and third reading (pp. 1099, 1103, 1105)
+
+- **Creator:** Legislative Council of Hong Kong (香港立法局)
+- **Date:** 1981-07-22
+- **Kind:** document
+- **Class:** primary (The official record of the LegCo sitting, made at the time.)
+- **Value:** low
+- **Language:** en
+- **Access:** cert-error
+- **Licence:** Copyright of the Legislative Council (section 184, Copyright Ordinance Cap. 528); the LegCo notice allows copies only 'for personal or internal use' with acknowledgement (https://www.legco.gov.hk/en/general/disclaimer.html). Not an open licence.
+- **Link:** https://www.legco.gov.hk/yr80-81/english/lc_sitg/hansard/h810722.pdf
+- **Proof that it exists:** 'HONG KONG LEGISLATIVE COUNCIL―22 July 1981 ... OFFICIAL REPORT OF PROCEEDINGS Wednesday, 22 July 1981 ... PRESENT HIS EXCELLENCY THE ACTING GOVERNOR (PRESIDENT)'; p. 1099 'MEDICAL CLINICS (AMENDMENT) BILL 1981 Resumption of debate on second reading (8 July 1981) ... Bill read the second time.'
+- **What it gives (resolver's note, not checked):** The bill passed on 22 July 1981 without debate: second reading, clauses 1 to 3 agreed in committee, reported without amendment and read the third time. It confirms the date of the 新診所法例 of the 1981 press.
+- **Lead:** L1301 (cited by lead-l0639, hk-chinese-press-1947-1984)
+- **Notes:** Same access note as lead-l1301. The Ordinance text (Medical Clinics (Amendment) Ordinance 1981) is in the Government Gazette Legal Supplement of July 1981 (print); the revised Cap. 343 of 1987 that the repo holds (lead-l0313) already has the new s. 14.

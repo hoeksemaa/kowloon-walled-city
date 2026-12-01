@@ -482,3 +482,136 @@ testimony given later: tag its facts "retrospective (year)".
 
 - **Leads:**
   - Hong Kong 1986 By-census Main Report (Census and Statistics Department, announced for late 1987 in the foreword, p.v): not held.
+
+### lead-l1464-1: Hong Kong 1986 By-census: Main Report Volume 1
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** 1988
+- **Kind:** data
+- **Class:** primary (The official report of the by-census of 11 March 1986, made by the government at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** js-only
+- **Licence:** © Hong Kong Government (Census and Statistics Department); HKU page footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'; no open licence
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/1544ck53s
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/1544ck53s, https://digitalrepository.lib.hku.hk/service/api/iiif/images/qf85p796v/full/full/0/default.jpg
+- **Proof that it exists:** Title page (image qf85p796v): 'HONG KONG 1986 BY-CENSUS Main Report Volume 1', 'Census and Statistics Department Hong Kong'; record page data: title 'Hong Kong 1986 by-census.', volume 1, date 1988, accession hkulebooks_07128, visibility open.
+- **What it gives (resolver's note, not checked):** INFERRED from the foreword of the summary tables ('Detailed analysis and interpretation of the By-census results will be presented in the Main Report'): the analysis of the 1986 by-census for the whole territory, such as household size, housing type, rents, household income, occupation, education and migration. It gives the Hong Kong-wide frame for the City's people in 1986, not figures for the City itself.
+- **Lead:** L1464 (cited by lead-l0862, hk-census-1981-1991)
+- **Notes:** The page images load through the IIIF image API (the record page needs JavaScript; the manifest is open JSON). Read the chapters on housing and household income first.
+
+### lead-l1464-2: Hong Kong 1986 By-census: Main Report Volume 2
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** 1988
+- **Kind:** data
+- **Class:** primary (The official tables of the by-census of 11 March 1986, made by the government at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** js-only
+- **Licence:** © Hong Kong Government (Census and Statistics Department); HKU page footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'; no open licence
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/js957d195
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/js957d195, https://digitalrepository.lib.hku.hk/service/api/iiif/images/ws85bc28p/full/full/0/default.jpg
+- **Proof that it exists:** Title page (image ws85bc28p): 'HONG KONG 1986 BY-CENSUS Main Report Volume 2', 'Census and Statistics Department Hong Kong', Books Registration Ordinance stamp 'Number: HK 882575'; record page data: volume 2, date 1988, accession hkulebooks_07129, visibility open.
+- **What it gives (resolver's note, not checked):** INFERRED: the detailed territory-wide tables of the 1986 by-census (241 page images), which can give cross-tables of rent, household income, housing type and occupation for 1986.
+- **Lead:** L1464 (cited by lead-l0862, hk-census-1981-1991)
+- **Notes:** Contents not checked. Use it with the held Kowloon City district tables (top-blocked-b-1) to place the City's district in the territory.
+
+### lead-l1490-1: Employment, Wages and Material Prices in the Construction Industry, December 1986
+
+- **Creator:** Employment and Earnings Statistics Section, Census and Statistics Department, Hong Kong
+- **Date:** 1986-12
+- **Kind:** data
+- **Class:** primary (Official statistics of the time on December 1986.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** © Hong Kong Government (Census and Statistics Department); free download under the C&SD terms of use; no open licence
+- **Link:** https://www.censtatd.gov.hk/en/data/stat_report/product/B1050004/att/B10500041986QQ04E0100.pdf
+- **Proof that it exists:** PDF, 853.8 KB, OCR scan; title page text 'Employment, Wages and material Prices in the [Con]struction Industry December 19[86]', 'Employment and Earnings Statistics Section, Census and Statistics Department, Hong Kong'; contents: 'Table 1 Number of manual workers engaged at building and construction sites analysed by Census district as in December, 1986'.
+- **What it gives (resolver's note, not checked):** For December 1986: manual workers at building sites by census district and by type of project, and (INFERRED from the title) average daily wages of the construction trades and building material prices. It gives the pay of the builders, labourers and scaffolders among the City's people in the model month.
+- **Lead:** L1490 (cited by lead-l0523-1, hk-census-1981-1991)
+- **Notes:** Wages by trade not yet seen on the page; the Monthly Digest of Aug 1987 (held, lead-l0523-1) gives only the government-project wages. Check whether the census-district table has a Kowloon City row.
+
+### lead-l1490-2: Quarterly Report of Employment, Vacancies and Payroll Statistics, December 1986
+
+- **Creator:** Employment and Earnings Statistics Section, Census and Statistics Department, Hong Kong
+- **Date:** 1986-12
+- **Kind:** data
+- **Class:** primary (Official statistics of the time on December 1986.)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** © Hong Kong Government (Census and Statistics Department); free download under the C&SD terms of use; no open licence
+- **Link:** https://www.censtatd.gov.hk/en/data/stat_report/product/B1050003/att/B10500031986QQ04E0100.pdf
+- **Proof that it exists:** PDF, 3.4 MB, scan; cover 'Report of Employment, Vacancies and Payroll Statistics, Dec 1986. Compiled by Employment and Earnings Statistics Section, Census and Statistics Department, Hong Kong'; contents page 'QUARTERLY REPORT OF EMPLOYMENT, VACANCIES AND PAYROLL STATISTICS', Table 5 'Indices of employment, total monthly payroll (nominal) and payroll per person engaged (nominal and real) in the private sector'.
+- **What it gives (resolver's note, not checked):** For December 1986: persons engaged, vacancies and establishments by industry (3- and 4-digit ISIC), and indices of payroll per person by industry. Payroll is given as indices, not as wages by occupation.
+- **Lead:** L1490 (cited by lead-l0523-1, hk-census-1981-1991)
+- **Notes:** Use for the size of trades (restaurants, small factories) in Dec 1986, not for pay levels.
+
+### lead-l1490-3: General Household Survey, October - December 1986: Labour Force Characteristics
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** 1987
+- **Kind:** data
+- **Class:** primary (Official survey results of the time on the last quarter of 1986.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** © Hong Kong Government (Census and Statistics Department); free download under the C&SD terms of use; no open licence
+- **Link:** https://www.censtatd.gov.hk/en/data/stat_report/product/B1050001/att/B10500011986QQ04E0100.pdf
+- **Proof that it exists:** PDF, 2.6 MB, 49 pages, OCR scan; text layer: 'GENERAL HOUSEHOLD SURVEY OCTOBER - DECEMBER 1986 LABOUR FORCE CHARACTERISTICS', contents '4. Characteristics of the Employed Population', '6. Underemployment ...', '7. Summary Tables'.
+- **What it gives (resolver's note, not checked):** For October-December 1986, the quarter of the model week: the labour force, the employed by industry and occupation, unemployment and underemployment, for the whole territory (INFERRED: summary tables can include employment earnings by group).
+- **Lead:** L1490 (cited by lead-l0523-1, hk-census-1981-1991)
+- **Notes:** Territory-wide; the Monthly Digest (held) already gives the headline rates. Read the summary tables for occupation and earnings.
+
+### lead-l1491-1: Report of the Household Expenditure Survey 1984-85
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** 1986
+- **Kind:** data
+- **Class:** primary (The official report of a household survey of Oct 1984 - Sep 1985, published at the time.)
+- **Value:** high
+- **Language:** en
+- **Access:** js-only
+- **Licence:** © Hong Kong Government (Census and Statistics Department); HKU page footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'; no open licence
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/qv33st399
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/qv33st399, https://digitalrepository.lib.hku.hk/service/api/iiif/images/3f4632358/full/full/0/default.jpg
+- **Proof that it exists:** Title page: 'Report of The Household Expenditure Survey 1984 ~ 85', 'Census and Statistics Department, Hong Kong', Books Registration Ordinance number HK 862947; record page data: title 'Report of the household expenditure survey, 1984-85', date 1986, accession hkulebooks_06927, visibility open.
+- **What it gives (resolver's note, not checked):** INFERRED from its purpose: the average monthly spending of Hong Kong households in 1984/85 by item (food at home and away, rent, fuel, transport, clothing, services) and by expenditure group and household size; the base of the CPI weights of 1986. It gives the budget shape of an ordinary household two years before the model week.
+- **Lead:** L1491 (cited by lead-l0523-1, hk-census-1981-1991)
+- **Notes:** 166 page images through the IIIF manifest. Read the tables for the CPI(A) group (HK$2,000-6,499 a month), the group nearest to most City households.
+
+### lead-l1491-2: Annual report on the consumer price index, 1986
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** 1987
+- **Kind:** data
+- **Class:** primary (Official price statistics for 1986, published at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** js-only
+- **Licence:** © Hong Kong Government (Census and Statistics Department); HKU page footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'; no open licence
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/37726k802
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/37726k802
+- **Proof that it exists:** Record page data: title 'Annual report on the consumer price index, 1986', accession hkgro_c39-c7_1986, visibility open; manifest with 46 page images.
+- **What it gives (resolver's note, not checked):** INFERRED from the series: the CPI of 1986 by month and section, with the weights from the 1984/85 survey and (if this issue has them, as other issues of the series do) average retail prices of common items. Date of publication 1987 is INFERRED.
+- **Lead:** L1491 (cited by lead-l0523-1, hk-census-1981-1991)
+- **Notes:** Not seen beyond the record data. Not the record of the lead: found during the search.
+
+### lead-l1601: Hong Kong 1981 Census: District Board Tabulations
+
+- **Creator:** Census and Statistics Department, Hong Kong
+- **Date:** April 1982
+- **Kind:** data
+- **Class:** primary (Government census tables of the count of 9 March 1981, published in April 1982.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** No licence on the HKU Digital Repository record or in its IIIF manifest; site footer 'Copyright (c) 2026 The University of Hong Kong. All Rights Reserved.'; Hong Kong Government copyright.
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/kp78hj17v
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/kp78hj17v, https://digitalrepository.lib.hku.hk/service/api/iiif/images/tm70nx557/full/full/0/default.jpg
+- **Proof that it exists:** Canvas 3 (title page): 'HONG KONG 1981 CENSUS District Board Tabulations April 1982'; canvas 6 (contents p. 4): 'DISTRICT TABLES (Cont'd) Sai Kung 86 ... Yuen Long 106 Index 110 Maps 111'.
+- **What it gives (resolver's note, not checked):** The further social and economic results of the 1981 census for each of the 18 District Board districts (about four pages of tables each), among them Kowloon City District, with district maps. District-level figures for March 1981 (the tables themselves are not read yet), the context of the constituency R-01 Kowloon City and Sai Tau of lead-l0487.
+- **Lead:** L1601 (cited by lead-l0487, hk-census-1981-1991)
+- **Notes:** Page images through the IIIF image API (service ids in the manifest; canvas 1 is the blank cover). The Kowloon City District pages are listed on contents canvas 5 (not opened). The district maps (p. 111 on) can show the 1981 boundaries.

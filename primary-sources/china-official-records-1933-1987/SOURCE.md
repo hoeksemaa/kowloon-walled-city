@@ -1418,3 +1418,37 @@ testimony given later: tag its facts "retrospective (year)".
 | p. 2, boxed article, col. 6-9 | The order told the provincial and city officials to make the police protect British consulates and British nationals and their property, and to punish failures. | "對各該地方英國領館及僑民之生命財產、確實保護、如有違誤、即課以應得之責任" (to give real protection to the lives and property of the British consulates and British nationals in their areas; any failure will be punished as it deserves) |
 | p. 2, boxed article, col. 10-12 | The Executive Yuan also told the Ministry of Foreign Affairs to keep negotiating actively on the Kowloon City affair, on the government's fixed position, for a proper settlement. | "並訓令外交部、對於九龍城事件、務使政府既定之立場與方針、積極繼續交涉、迅謀正當之解決" (and instructed the Foreign Ministry, on the Kowloon City affair, to keep to the government's fixed position and policy, to continue negotiations actively and to seek a proper settlement quickly) |
 | p. 2, boxed article, second dispatch | A second Nanjing dispatch says that the Chinese Government regretted the incident in Canton deeply. | "深表遺憾" (expresses deep regret) |
+
+### lead-l1245-1: 越華報 1948-01-17, 第二版: 「抗議香港強拆九龍城民居 各界昨示威巡行 陰謀搗亂份子乘機縱火」, with 「沙面英總領館被焚 行轅佈告嚴厲查究」, 「發生縱火事件 憲警力維秩序」, 「九龍城案繼續擴大 嚴重影響中英邦交」 and 「蕭次尹等抵九龍砦 救濟欵項分配居民」
+
+- **Creator:** Yuet Wah Po (越華報), Guangzhou (廣州越華報社); 中央社 dispatches and the paper's own reports (專訊)
+- **Date:** 1948-01-17
+- **Kind:** press
+- **Class:** primary (A Guangzhou newspaper of the time, reporting the march of the day before (16 Jan 1948).)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collections yuehuabao-archive, eastasia-periodicals, newspapers); copyright of the newspaper not stated.
+- **Link:** https://archive.org/details/yuehuabao-1948.01.17/page/n1
+- **Other links:** https://archive.org/download/yuehuabao-1948.01.17/1948.01.17.pdf, https://archive.org/details/yuehuabao-1948.01.17/page/n0
+- **Proof that it exists:** archive.org item 'yuehuabao-1948.01.17', title '越華報 1948.01.17'; the page image of leaf n1 (dated 中華民國三十七年一月十七日) has the headline '抗議香港強拆九龍城民居 各界昨示威巡行 陰謀搗亂份子乘機縱火' and two photographs of the march ('大巡行開會時情形', '巡行隊伍在行進中')
+- **What it gives (resolver's note, not checked):** The Guangzhou march of 16 Jan 1948 against the demolition of homes in the City: the meeting at noon at the Sun Yat-sen Memorial Hall (中山紀念堂), a crowd of about 40,000 (中央社 figure), the report of the City delegates, the route, and the burning of the British consulate-general at Shamian. Also the arrival of 蕭次尹 at the City and the share-out of relief money to the residents.
+- **Lead:** L1245 (cited by lead-l0042, china-official-records-1933-1987)
+- **Notes:** Folder: the repo keeps the Chinese (mainland) press of 1948 on the City (中央日報) in china-official-records-1933-1987; if a mainland-press folder is preferred, a new folder 'china-mainland-press-1948' can hold the 越華報 items. Page images are about 2.5 MB each (n1_w1600). The front page (leaf n0) has '沙面不幸事件訊傳京 張院長有指示 各地英領館僑民應切實保護'. The OCR is not usable; read from the images.
+
+### lead-l1245-2: 越華報 1948-01-16, 第二版: 「對九龍城事件 示威巡行今舉行 後援會發表告各界同胞書」, with 「七項要求必須達到」, 「英警又威脅九龍城內居民 限一週內遷出 否則全數押解出境」, 「由九龍城歸來 省參會慰問團報告調查經過」 and 「港府強拆九龍城民居 寶安縣各界示威巡行」
+
+- **Creator:** Yuet Wah Po (越華報), Guangzhou (廣州越華報社); 中央社 dispatches and the paper's own reports (專訊)
+- **Date:** 1948-01-16
+- **Kind:** press
+- **Class:** primary (A Guangzhou newspaper of the time, printed on the morning of the march.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collections yuehuabao-archive, eastasia-periodicals, newspapers); copyright of the newspaper not stated.
+- **Link:** https://archive.org/details/yuehuabao-1948.01.16/page/n1
+- **Other links:** https://archive.org/download/yuehuabao-1948.01.16/1948.01.16.pdf
+- **Proof that it exists:** archive.org item 'yuehuabao-1948.01.16', title '越華報 1948.01.16'; the page image of leaf n1 (第二版) has the headline '對九龍城事件 示威巡行今舉行 後援會發表告各界同胞書'
+- **What it gives (resolver's note, not checked):** The plan of the march of 16 Jan 1948 by the support committee (後援會) and its open letter with seven demands; the report of the Guangdong Provincial Assembly (省參議會) delegation that visited the City; the Hong Kong police order that the City residents leave within one week; the march in 寶安縣.
+- **Lead:** L1245 (cited by lead-l0042, china-official-records-1933-1987)
+- **Notes:** The report of the Provincial Assembly delegation ('由九龍城歸來 省參會慰問團 報告調查經過') can describe the state of the City in Jan 1948. Read from the page image; the OCR is not usable.

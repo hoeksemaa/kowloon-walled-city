@@ -906,3 +906,54 @@ testimony given later: tag its facts "retrospective (year)".
   - The Governor's proclamation of 8 April 1899 that fixed 17 April 1899 for the laws of Hongkong to take effect in the New Territories (side note, Laws of Hongkong 1912 ed., Vol. III, p. 9): Hongkong Government Gazette, April 1899.
   - Sung Wong Toi Reservation Ordinance, 1899 (Laws of Hongkong, 1912 ed.), 1 p.: https://oelawhk.lib.hku.hk/archive/files/9396bba4fe58e11f2755017e7697a5dd.pdf (listed by the same search for 'Kowloon'; the reserve is near the City).
   - New Territories Regulation Ordinance, 1910 (Laws of Hongkong, 1912 ed.), 24 pp.: https://oelawhk.lib.hku.hk/archive/files/b9134286175b6f1cfe094d6b201c3cfd.pdf (same search).
+
+### lead-l1620-1: Hong Kong Narcotics Report 1986 (香港禁毒報告書, 1986)
+
+- **Creator:** Hong Kong. Action Committee Against Narcotics (禁毒常務委員會)
+- **Date:** 1987 (report on 1986)
+- **Kind:** document
+- **Class:** primary (The government committee's own yearly report on the drug problem, law enforcement and treatment in 1986, made at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** HKU Libraries Digital Repository: no licence on the item; footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/pz50q808m
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/pz50q808m, https://digitalrepository.lib.hku.hk/catalog/ws85hr85f
+- **Proof that it exists:** Catalog page '香港禁毒報告書, 1986 / Hong Kong Narcotics report, 1986', Hong Kong Government Reports Online > Other Government Publications; canvas 3: cover 'HONG KONG NARCOTICS REPORT 1986 ... The Action Committee Against Narcotics'; canvas 7: Contents (chapters 1-7, Appendices p. 97).
+- **What it gives (resolver's note, not checked):** The year 1986 in the drug war: the C.R.D.A. figures of reported drug users (age, sex, drug, probably district), police and customs seizures and arrests, methadone clinics and treatment centres, and education. Territory-wide context for the drug users and the police raids of the City in the week of December 1986.
+- **Lead:** L1620 (cited by lead-l1149-1, hk-government-records-1899-1996); also L1622
+- **Notes:** About 200 canvases (the IIIF manifest has more than 141). The 1985 report is catalog ws85hr85f (not opened). Check chapter 3 for raids in the City and chapter 7 and the appendices for C.R.D.A. tables by district (New Kowloon).
+
+### lead-l1620-2: Hong Kong Narcotics Report 1987 (香港禁毒報告書, 1987)
+
+- **Creator:** Hong Kong. Action Committee Against Narcotics (禁毒常務委員會)
+- **Date:** 1988 (report on 1987)
+- **Kind:** document
+- **Class:** primary (The government committee's own yearly report on 1987, made at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** HKU Libraries Digital Repository: no licence on the item; footer 'Copyright © 2026 The University of Hong Kong. All Rights Reserved.'
+- **Link:** https://digitalrepository.lib.hku.hk/catalog/hd770c700
+- **Other links:** https://digitalrepository.lib.hku.hk/service/api/iiif/manifest/hd770c700
+- **Proof that it exists:** Canvas 3: cover 'HONG KONG NARCOTICS REPORT 1987 / Enjoy Life without Drugs'.
+- **What it gives (resolver's note, not checked):** The same yearly account for 1987 (C.R.D.A. figures, enforcement, treatment), the year of the clearance announcement and the registration survey of the City.
+- **Lead:** L1620 (cited by lead-l1149-1, hk-government-records-1899-1996); also L1622
+- **Notes:** Not read; contents page not checked.
+
+### lead-l1317: Laws of Hong Kong, Crown Lands Resumption Ordinance, Chapter 124, Revised Edition 1988
+
+- **Creator:** Hong Kong Government (printed and published by the Government Printer)
+- **Date:** 1988
+- **Kind:** document
+- **Class:** primary (The official text of the law in force in 1988, printed by the government at the time.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** HKU Libraries, Historical Laws of Hong Kong Online; no licence stated on the PDF; the site warns against excessive downloading.
+- **Link:** https://oelawhk.lib.hku.hk/archive/files/7c69e8644f1e9828679b92deff1a291d.pdf
+- **Other links:** https://oelawhk.lib.hku.hk/exhibits/show/oelawhk/searchresult?stext=Crown%20Lands%20Resumption&sfield=ZZ&edition=1964&no_result=50
+- **Proof that it exists:** Title page: 'LAWS OF HONG KONG / CROWN LANDS RESUMPTION ORDINANCE / CHAPTER 124 / REVISED EDITION 1988 / PRINTED AND PUBLISHED BY THE GOVERNMENT PRINTER HONG KONG'; p. 2 history note ends '5 of 1984, R. Ed. 1984, 62 of 1985, L.N. 94/86, 71 of 1987, 2 of 1988'.
+- **What it gives (resolver's note, not checked):** The text of the resumption law as amended to 1988: resumption for a public purpose, notices, purchase by agreement (s. 4A), reversion and the end of all rights in the land (s. 5, as replaced by 71 of 1987), compensation and its assessment (ss. 6-12), provisional payment (s. 16A, as amended by 62 of 1985). It is the law under which owners' compensation claims of the clearance years were made.
+- **Lead:** L1317 (cited by lead-l0543, hk-government-records-1899-1996); also L1318, L1319
+- **Notes:** The 1964 edition 'updated to 1989' on the site holds 1980s loose-leaf revised editions. The same site has Cap. 15, Land Development Corporation Ordinance, 1987 Ed. (https://oelawhk.lib.hku.hk/archive/files/507f637f5fc2c7dd44ef8682a0ed89f0.pdf); its p. 2 margin note 'Originally 71 of 1987' confirms that No. 71 of 1987 is that ordinance (lead L1319). The amending ordinances as passed (Government Gazette, Legal Supplement No. 1, 1984, 1985, 1987) are not on this site.

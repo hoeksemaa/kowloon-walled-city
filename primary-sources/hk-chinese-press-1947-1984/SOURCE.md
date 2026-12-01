@@ -4079,3 +4079,360 @@ testimony given later: tag its facts "retrospective (year)".
 
 - **Leads:**
   - South China Morning Post, c. 26-27 Dec 1972: report that the Public Works Department did not usually extend its power into the Walled City (cited by Kung Sheung Evening News 27 Dec 1972, p. 7)
+
+### lead-l1266: 大公報 (Ta Kung Pao) 1978-12-02: 「老翁被判死刑謀殺蔡伯雄罪名昨成立」
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1978-12-02
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPTKP19781202
+- **Other links:** https://archive.org/metadata/NPTKP19781202, https://archive.org/download/NPTKP19781202/NPTKP19781202.pdf
+- **Proof that it exists:** archive.org item NPTKP19781202, title '大公報 1978-12-02'; its OCR headline list has 「老翁被判死刑謀殺蔡伯雄罪名昨成立」
+- **What it gives (resolver's note, not checked):** The verdict of 1 Dec 1978: an old man of the City was sentenced to death for the murder of 蔡伯雄 at No. 5 長安里 (killed 17 May 1978). INFERRED: the report sums up the trial (evidence, the defendant's account).
+- **Lead:** L1266 (cited by lead-l0168, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known. Not a report of the first days of the trial; it is the nearest open record found.
+
+### lead-l1266-2: 香港工商日報 (Kung Sheung Daily News) 1978-12-02: the fragments 「老翁」 「死刑」
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1978-12-02
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPKS19781202
+- **Other links:** https://archive.org/metadata/NPKS19781202, https://archive.org/download/NPKS19781202/NPKS19781202.pdf
+- **Proof that it exists:** archive.org item NPKS19781202, title '香港工商日報 1978-12-02'; its OCR headline list has the fragments 「老翁」 「死刑」
+- **What it gives (resolver's note, not checked):** INFERRED: the same verdict of 1 Dec 1978 (the OCR fragments 老翁 and 死刑 stand together); not confirmed that it is the City case.
+- **Lead:** L1266 (cited by lead-l0168, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known; check the page.
+
+### lead-l1281: 華僑日報 (Wah Kiu Yat Po) 1978-12-01: the fragments 「九龍城寨」 「塑膠廠」 「三男女」
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1978-12-01
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPWK19781201
+- **Other links:** https://archive.org/metadata/NPWK19781201, https://archive.org/download/NPWK19781201/NPWK19781201.pdf
+- **Proof that it exists:** archive.org item NPWK19781201, title '華僑日報 1978-12-01'; its OCR headline list has the fragments 「九龍城寨」 「塑膠廠」 「三男女」
+- **What it gives (resolver's note, not checked):** The fire of 30 Nov 1978 in a plastics works in the City (on Lung Chun Road (龍津道)): the building, the injured (INFERRED three, 「三男女」), the damage.
+- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1281-2: 香港工商日報 (Kung Sheung Daily News) 1978-12-01: the fragments 「城砦」 「塑膠廠」
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1978-12-01
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPKS19781201
+- **Other links:** https://archive.org/metadata/NPKS19781201, https://archive.org/download/NPKS19781201/NPKS19781201.pdf
+- **Proof that it exists:** archive.org item NPKS19781201, title '香港工商日報 1978-12-01'; its OCR headline list has the fragments 「城砦」 「塑膠廠」
+- **What it gives (resolver's note, not checked):** The same fire, reported as a plastics works in the City.
+- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1281-3: 大公報 (Ta Kung Pao) 1978-12-01: 「荃灣一織造廠大火大批棉紗被焚毀損失一百萬元九龍城一膠廠電線冒火燃燒傷三人」
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1978-12-01
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the event of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPTKP19781201
+- **Other links:** https://archive.org/metadata/NPTKP19781201, https://archive.org/download/NPTKP19781201/NPTKP19781201.pdf
+- **Proof that it exists:** archive.org item NPTKP19781201, title '大公報 1978-12-01'; its OCR headline list has 「荃灣一織造廠大火大批棉紗被焚毀損失一百萬元九龍城一膠廠電線冒火燃燒傷三人」
+- **What it gives (resolver's note, not checked):** The same fire: wiring in a plastics works in Kowloon City caught fire and burned three people (the headline says 九龍城, not the City).
+- **Lead:** L1281 (cited by lead-l0211, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1283: 華僑日報 (Wah Kiu Yat Po) 1977-06-22: the fragment 「九龍城寨大并街」 (OCR 并 for 井)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1977-06-22
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the fire of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPWK19770622
+- **Other links:** https://archive.org/metadata/NPWK19770622, https://archive.org/download/NPWK19770622/NPWK19770622.pdf
+- **Proof that it exists:** archive.org item NPWK19770622, title '華僑日報 1977-06-22'; its OCR headline list has the fragment 「九龍城寨大并街」 (OCR 并 for 井)
+- **What it gives (resolver's note, not checked):** The fire of 21 Jun 1977 at Tai Chang Street (大井街) in the City: the damage and the cause (INFERRED from the headline fragment).
+- **Lead:** L1283 (cited by lead-l0212, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1283-2: 大公報 (Ta Kung Pao) 1977-06-22: 「城砦火警五人受傷」
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1977-06-22
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time on the fire of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPTKP19770622
+- **Other links:** https://archive.org/metadata/NPTKP19770622, https://archive.org/download/NPTKP19770622/NPTKP19770622.pdf
+- **Proof that it exists:** archive.org item NPTKP19770622, title '大公報 1977-06-22'; its OCR headline list has 「城砦火警五人受傷」
+- **What it gives (resolver's note, not checked):** The same fire: five people injured.
+- **Lead:** L1283 (cited by lead-l0212, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1298: 大公報 (Ta Kung Pao) 1983-08-19: 「夏鼎基訪九龍城巡察街道街市等」
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1983-08-19
+- **Kind:** press
+- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPTKP19830819
+- **Other links:** https://archive.org/metadata/NPTKP19830819, https://archive.org/download/NPTKP19830819/NPTKP19830819.pdf
+- **Proof that it exists:** archive.org item NPTKP19830819, title '大公報 1983-08-19'; its OCR headline list has 「夏鼎基訪九龍城巡察街道街市等」
+- **What it gives (resolver's note, not checked):** The acting Governor's tour of Kowloon City on 18 Aug 1983 (the streets and the market), INFERRED from the GIS release; whether he looked at the City.
+- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1298-2: 華僑日報 (Wah Kiu Yat Po) 1983-08-19: the fragments 「夏鼎基爵士」 「九龍城」 「城砦」
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1983-08-19
+- **Kind:** press
+- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPWK19830819
+- **Other links:** https://archive.org/metadata/NPWK19830819, https://archive.org/download/NPWK19830819/NPWK19830819.pdf
+- **Proof that it exists:** archive.org item NPWK19830819, title '華僑日報 1983-08-19'; its OCR headline list has the fragments 「夏鼎基爵士」 「九龍城」 「城砦」
+- **What it gives (resolver's note, not checked):** The same tour, with a mention of the City (城砦).
+- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1298-3: 香港工商日報 (Kung Sheung Daily News) 1983-08-19: the fragments 「九龍城」 「署督」 「夏鼎基」
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1983-08-19
+- **Kind:** press
+- **Class:** primary (A Hong Kong daily's report of the time on the visit of the day before.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPKS19830819
+- **Other links:** https://archive.org/metadata/NPKS19830819, https://archive.org/download/NPKS19830819/NPKS19830819.pdf
+- **Proof that it exists:** archive.org item NPKS19830819, title '香港工商日報 1983-08-19'; its OCR headline list has the fragments 「九龍城」 「署督」 「夏鼎基」
+- **What it gives (resolver's note, not checked):** The same tour of the acting Governor (署督).
+- **Lead:** L1298 (cited by lead-l0620-2, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not known.
+
+### lead-l1223-1: 大公報 1962-03-21: 「為面臨拆遷事 城砦居民座談」 (headline as the archive.org OCR headline list gives it: 城破, INFERRED 城砦)
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
+- **Date:** 1962-03-21
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
+- **Link:** https://archive.org/details/NPTKP19620321
+- **Other links:** https://archive.org/download/NPTKP19620321/NPTKP19620321.pdf
+- **Proof that it exists:** archive.org item NPTKP19620321, title '大公报 1962-03-21'; its headline list (description) has '為面臨拆遷事城破居民座談'
+- **What it gives (resolver's note, not checked):** The first meeting of the City residents about the demolition notices of 19 March 1962 (two days after them): INFERRED the first protest that the residents' statement of 19 Jan 1963 names.
+- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+
+### lead-l1223-2: 大公報 1962-03-25: 「城砦居民反對拆遷 將於日內招待記者」 (with 「何文田京士柏坊眾盼合理安置」)
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
+- **Date:** 1962-03-25
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
+- **Link:** https://archive.org/details/NPTKP19620325
+- **Other links:** https://archive.org/download/NPTKP19620325/NPTKP19620325.pdf
+- **Proof that it exists:** archive.org item NPTKP19620325, title '大公报 1962-03-25'; a description search for the phrase '城砦居民反對拆遷' returns it
+- **What it gives (resolver's note, not checked):** The City residents' opposition to the demolitions and their plan to hold a press conference (March 1962).
+- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+
+### lead-l1223-3: 大公報 1962-03-29: 「城砦居民反拆遷 呼籲各界予支持」
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
+- **Date:** 1962-03-29
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
+- **Link:** https://archive.org/details/NPTKP19620329
+- **Other links:** https://archive.org/download/NPTKP19620329/NPTKP19620329.pdf
+- **Proof that it exists:** archive.org item NPTKP19620329, title '大公报 1962-03-29'; its headline list has '城砦居民反拆遷呼籲各界予支持'
+- **What it gives (resolver's note, not checked):** The residents' appeal to the public for support against the demolitions (March 1962).
+- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+
+### lead-l1223-4: 大公報 1962-04-02: 「城砦居民反對拆遷 招待記者訴說困難」
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
+- **Date:** 1962-04-02
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time (1962) on the residents' answer to the demolition notices.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail, newspapers); copyright of 大公報.
+- **Link:** https://archive.org/details/NPTKP19620402
+- **Other links:** https://archive.org/download/NPTKP19620402/NPTKP19620402.pdf
+- **Proof that it exists:** archive.org metadata: title '大公报 1962-04-02', subject 'Ta Kung Pao; 大公報', collection china-mail; a description search for the phrase '城砦居民反對拆遷' returns it; its headline list has '城砦居民反對拆遷招待記者訴說困難'
+- **What it gives (resolver's note, not checked):** The residents' press conference of about 1 April 1962, where they told reporters of their difficulties: the first public protest against the clearance plan of 1962, with the residents' own account of their homes and lives.
+- **Lead:** L1223 (cited by lead-l0006, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet: look for the City headline on the local news pages (港聞). The OCR (djvu.txt) is in simplified characters and poor; the headline list in the description is the finding aid.
+
+### lead-l1253-1: 華僑日報 1958-02-28, 本港新聞: 「潮州幫中有名人物 肥仔佳喪命九龍城 屍體被草蓆包裹放在公廁側 胸背等處有纍纍三角銼傷痕」, with 「龍津路一百號二樓 凌晨出現打鬥聲響 警探大搜兩木屋區 捕獲疑犯搜出血銼」
+
+- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong, 特訊
+- **Date:** 1958-02-28
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the killing (27 Feb 1958).)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field; private upload in the 'china-mail' collection; copyright of the newspaper.
+- **Link:** https://archive.org/details/NPWK19580228/page/n5
+- **Other links:** https://archive.org/download/NPWK19580228/page/n5.jpg, https://archive.org/download/NPWK19580228/NPWK19580228.pdf
+- **Proof that it exists:** archive.org item NPWK19580228, title '華僑日報 1958-02-28'; the page image of leaf n5 (本港新聞, 一九五八年二月廿八日) has the headline '潮州幫中有名人物 肥仔佳喪命九龍城' and the text '死者名柯錦程，又名肥仔佳，年約卅餘歲，潮州人'
+- **What it gives (resolver's note, not checked):** The killing in the City in the early morning of 27 Feb 1958: the victim 柯錦程 (肥仔佳), about 30-odd, Chiu Chow, a money-lender; the fight heard on the 2nd floor of No. 100 Lung Chun Road (龍津路), an opium den (煙格) with a food shop on the ground floor and a school on the 3rd floor; the body wrapped in a straw mat beside a public latrine; the police search of two hut areas and the arrest of a suspect with a bloody file. It also gives the residents' name for the City as a 'three-no-control' place (三不管).
+- **Lead:** L1253 (cited by lead-l0111, hk-chinese-press-1947-1984)
+- **Notes:** The name in this report is 柯錦程; the later reports (lead-l0111, lead-l0111-2) write 柯金城. Earlier history (1958), but it describes a City building (food shop, opium den, school in one house on 龍津路) and the latrines.
+
+### lead-l1253-2: 大公報 1958-02-28: 「龍城毒窟謀殺案 警方拘一疑兇 一煙格內人去樓空 遺有西瓜刀 死者是個煙鬼 靠放高利貸為生」 (OCR of the headline list)
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong, no named writer
+- **Date:** 1958-02-28
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the killing.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of 大公報.
+- **Link:** https://archive.org/details/NPTKP19580228
+- **Other links:** https://archive.org/download/NPTKP19580228/NPTKP19580228.pdf
+- **Proof that it exists:** archive.org item NPTKP19580228, title '大公報 1958-02-28'; its headline list (description) has '龍城毒窟謀殺案警方拘一疑兇一煙格內人去樓空遺有西瓜刀死者是個煙鬼靠放高利貸為生'
+- **What it gives (resolver's note, not checked):** A second report of the killing of 27 Feb 1958: the arrest of a suspect, the empty opium den with a melon knife left in it, and the victim as an opium smoker who lived on money-lending.
+- **Lead:** L1253 (cited by lead-l0111, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet: not on leaf n4 (第五版); look at the other local news page. The 工商日報 of the same day (NPKS19580228) also has the case in its keyword list (九龍城, 西頭村, 男子, 公廁, 警方) but not on leaf n5; not listed as a candidate.
+
+### lead-l1267-1: 工商晚報 1976-04-20, 第二頁: 「搜查九龍城砦一樓宇 破獲製毒品機關 毒梟在逃警方追緝中」 (本報訊)
+
+- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong, 本報訊
+- **Date:** 1976-04-20
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the raid.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
+- **Link:** https://archive.org/details/NPKSE19760420/page/n1
+- **Other links:** https://archive.org/download/NPKSE19760420/page/n1.jpg, https://archive.org/download/NPKSE19760420/NPKSE19760420.pdf
+- **Proof that it exists:** archive.org item NPKSE19760420, title '工商晚報 1976-04-20'; the page image of leaf n1 (第二頁, 中華民國六十五年四月二十日) has the headline '搜查九龍城砦一樓宇 破獲製毒品機關 毒梟在逃警方追緝中' and the text '該處是九龍城龍津道一號一樓宇，警方破門而入時，屋內空無一人'
+- **What it gives (resolver's note, not checked):** The police raid on a flat at No. 1 Lung Chun Road (龍津道) in the City (INFERRED 19 Apr 1976): the police broke the door of an empty flat and found suspected heroin pills, 16 lb of an unknown powder, heroin tubes, two opium pipes and drug-making tools; the police thought it a place for making and storing heroin pills; the owner escaped.
+- **Lead:** L1267 (cited by lead-l0172, hk-chinese-press-1947-1984)
+- **Notes:** The first raid of the 'second in three days' of lead-l0172; the 工商晚報 of 22 Apr calls the raid of 21 Apr the 'fourth in three days', thus there were other raids; look in the papers of 20-21 Apr for them.
+
+### lead-l1267-2: 香港工商日報 1976-04-20: the City item with the keywords 毒品價, 戒毒者, 城砦, 製毒機關 (OCR keyword list; headline not known)
+
+- **Creator:** Kung Sheung Daily News (工商日報), Hong Kong
+- **Date:** 1976-04-20
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the morning after the raid.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
+- **Link:** https://archive.org/details/NPKS19760420
+- **Other links:** https://archive.org/download/NPKS19760420/NPKS19760420.pdf
+- **Proof that it exists:** archive.org item NPKS19760420, title '香港工商日報 1976-04-20'; its keyword list (description) has '城砦' and '製毒機關'
+- **What it gives (resolver's note, not checked):** A second report of the raid on the drug-making place in the City (INFERRED the same raid at No. 1 Lung Chun Road), with, INFERRED from the keywords, drug prices and addicts.
+- **Lead:** L1267 (cited by lead-l0172, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found yet. 大公報 of the same day (NPTKP19760420) has '城[寨]有製毒機關 搜出一批毒品及製毒儀器' in its headline list (leaf not found); a third twin.
+
+### lead-l1268-1: 工商晚報 1974-07-04: 「四十八小時內 搜獲毒品廿六萬元 七十一人被拘」 (本報訊)
+
+- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong, 本報訊
+- **Date:** 1974-07-04
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the raid of 3 Jul 1974.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
+- **Link:** https://archive.org/details/NPKSE19740704/page/n5
+- **Other links:** https://archive.org/download/NPKSE19740704/page/n5.jpg, https://archive.org/download/NPKSE19740704/NPKSE19740704.pdf
+- **Proof that it exists:** archive.org item NPKSE19740704, title '工商晚報 1974-07-04'; the page image of leaf n5 has the headline '四十八小時內 搜獲毒品廿六萬元 七十一人被拘' and the text '其中以在九龍城砦內搜出的四十五磅約值二十六萬元的毒品，最爲大宗'
+- **What it gives (resolver's note, not checked):** The raid of 11 a.m. on 3 Jul 1974 by the Preventive Service (緝私處) on the 2nd floor of No. 6 Lung Chun Road (龍津道六號二樓) in the City, after a tip at 6:45 a.m.: 13 men in their forties (one in his twenties) arrested in a room as suspected smokers and one more caught fleeing from the back room; 45 lb of opium (13 lb raw, 18 lb prepared, 10 lb dross), four opium pipes and ten bowls, worth about HK$260,000 retail. It gives the address as No. 6, where the 華僑日報 report gives only 龍津道.
+- **Lead:** L1268 (cited by lead-l0177, hk-chinese-press-1947-1984)
+- **Notes:** A twin of lead-l0177 (華僑日報 4 Jul 1974), with more detail (house number, times, ages, kinds of opium). Read from the page image; the article runs on below the headline block.
+
+### lead-l1269-2: 工商晚報 1967-05-05, 第四頁: 「九龍城砦拆違法屋宇引起 數十學童包圍警署 高聲讀毛語錄叫囂 防暴隊彈壓事後拘一左派學校校長」; the headline list also has 「包圍九龍城警署涉嫌四人今提堂」
+
+- **Creator:** Kung Sheung Evening News (工商晚報), Hong Kong
+- **Date:** 1967-05-05
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, of the day after the demolition and of the morning of the hearing.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper.
+- **Link:** https://archive.org/details/NPKSE19670505/page/n3
+- **Other links:** https://archive.org/download/NPKSE19670505/NPKSE19670505.pdf
+- **Proof that it exists:** archive.org item NPKSE19670505, title '工商晚報 1967-05-05'; the page image of leaf n3 has the headline '九龍城砦拆違法屋宇引起 數十學童包圍警署 高聲讀毛語錄叫囂'; the headline list has '包圍九龍城警署涉嫌四人今提堂'
+- **What it gives (resolver's note, not checked):** A twin report of the demolition of illegal structures in the City on 4 May 1967, the children reading Mao's Quotations at the police station, the riot police, and the arrest of the headmaster of a left-wing school; and the court appearance of the four men on the morning of 5 May.
+- **Lead:** L1269 (cited by lead-l0188, hk-chinese-press-1947-1984)
+- **Notes:** The leaf of '包圍九龍城警署涉嫌四人今提堂' not found (not on leaves n2-n3); look at the other pages.
+
+### lead-l1270-1: 華僑日報 1967-05-19, 本港新聞: 「城砦拆屋案昨提審 馬蘭被控毆警 阻碍拆屋工作」, with the subheads 「被告盤問證人」, 「帮辦拔搶防備」 and 「拘捕被告經過」
+
+- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
+- **Date:** 1967-05-19
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper court report of the time (hearing of 18 May 1967).)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence statement: the archive.org metadata of the item has no rights or licenseurl field (collection china-mail); copyright of the newspaper. The scan carries a Hong Kong Public Libraries watermark.
+- **Link:** https://archive.org/details/NPWK19670519/page/n3
+- **Other links:** https://archive.org/download/NPWK19670519/page/n3.jpg, https://archive.org/download/NPWK19670519/NPWK19670519.pdf
+- **Proof that it exists:** archive.org item NPWK19670519, title '華僑日報 1967-05-19'; the page image of leaf n3 (本港新聞) has the headline '城砦拆屋案昨提審 馬蘭被控毆警 阻碍拆屋工作'
+- **What it gives (resolver's note, not checked):** The hearing of 18 May 1967 at the magistracy of the woman 馬蘭 of No. 23 龍城路, charged with assaulting a police inspector and obstructing the demolition of 4 May 1967: the evidence of the police witnesses (an inspector drew his pistol), the defendant's cross-examination and the account of her arrest.
+- **Lead:** L1270 (cited by lead-l0188, hk-chinese-press-1947-1984)
+- **Notes:** The case went on on 22 May 1967 (華僑日報 20 May 1967, NPWK19670520, headline list). The page has holes in the scan, lower down; the City article is at the top left.

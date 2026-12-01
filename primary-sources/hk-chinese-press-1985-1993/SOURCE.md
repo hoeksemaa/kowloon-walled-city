@@ -3412,3 +3412,207 @@ testimony given later: tag its facts "retrospective (year)".
 | leaf n7, para. 7 | A City dentist's monthly turnover was usually from about HK$7,000-8,000 to HK$30,000-40,000. | "現時城寨的牙醫，每月的營業額，一般由七、八千元至三、四萬元不等" (At present the Walled City dentists' monthly turnover generally ranges from seven or eight thousand dollars to thirty or forty thousand dollars.) |
 | leaf n7, para. 7 | The dentists said that if they had to change trade they would find it very hard to adapt. | "倘一旦轉業，相信很難適應環境和無所適從" (if they had to change jobs, they believe they would find it hard to adapt and would not know what to do) |
 | leaf n7, last para. | After the meeting 浦炳榮, a member of the special committee on the clearance of the City, said the committee had no set plan for the dentists; it would mainly hear the views of the trade and then report to the committee. | "該會並無特定的方案，主要是聽取牙醫行業的意見" (the committee has no specific plan; it mainly listens to the views of the dental trade) |
+
+### lead-l1572: 城寨樓宇補償安置 盼九月有具體建議 (with 以市區清拆賠償為準希望合乎情理; 三年內有五千出租公屋單位供申請; 牙醫醫生出路將成立小組討論)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1987-07-26
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report made the day after the meeting.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections 'china-mail', 'newspapers'); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19870726/page/n4
+- **Other links:** https://archive.org/download/NPWK19870726/page/n4.jpg
+- **Proof that it exists:** Item title '華僑日報 1987-07-26'; leaf n4 is the 本港新聞 page (第二張第一頁); upper middle, vertical headline 「城寨樓宇補償安置」 「盼九月有具體建議」, with the lines 「三年內有五千出租公屋單位供申請」 and 「牙醫醫生出路將成立小組討論」.
+- **What it gives (resolver's note, not checked):** The special committee meeting of 25 July 1987: compensation for City flats to follow urban clearance rates and to be 'reasonable', concrete proposals expected in September, 5,000 public rental flats over three years for City residents, and a working group on the future of the City's dentists and doctors. A second paper's account, to check the held 大公報 report.
+- **Lead:** L1572 (cited by lead-l0259-1, hk-chinese-press-1985-1993)
+- **Notes:** Headline lines read on a 1,706 x 2,458 px scan; check the characters on the full image. Do the full check of an archive.org press scan (the repo's rule for old Chinese press scans).
+
+### lead-l1212: 九龍城寨最後一期 補償金額已經訂出 (with the tables 「九龍城寨清拆事宜專責事務辦事處宣佈，適用於九龍城寨第三期（最後一期）清拆計劃的補償額如下」, 「九龍城寨清拆計劃的現況（截至一九九〇年五月三十日）」 and 「九龍城寨居民安置情況（戶數／人數）」)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1990-06-02
+- **Kind:** press
+- **Class:** primary (A news report made the day after the government announcement of 1 June 1990; it prints the government's figures as tables.)
+- **Value:** high
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collection china-mail, as for the other NPWK items in the repo).
+- **Link:** https://archive.org/details/NPWK19900602/page/n3
+- **Other links:** https://archive.org/details/NPWK19900602
+- **Proof that it exists:** Page image of leaf n3: 華僑日報, 本港新聞 page (第四頁), 2 June 1990; boxed article 「九龍城寨最後一期 補償金額已經訂出」 with a table of the phase 3 and phase 2B rates per square metre (first 23.44 m2, 23.45-60 m2, over 60 m2) and the rise in per cent.
+- **What it gives (resolver's note, not checked):** The phase 3 compensation rates of 1 June 1990 against those of phase 2B; the state of the clearance on 30 May 1990 (share of residents of each phase who accepted the offers; units handed over); and the rehousing of the residents of phases 1, 2A and 2B by kind (public housing, Home Ownership Scheme, other), in households and people.
+- **Lead:** L1212 (cited by lead-l0343, hk-chinese-press-1985-1993)
+- **Notes:** Twin of the held 大公報 report (lead-l0343). The tables are small print; read them from the full-resolution JP2 image. The OCR of the item is poor.
+
+### lead-l1213: 城寨第三期自住業主 可增獲補償購買居屋 每方米補償率較原來增加一成多 當局將為此需額外支出一千五百萬元
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1990-12-18
+- **Kind:** press
+- **Class:** primary (A news report made at the time of a government decision on the phase 3 compensation of the clearance.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (rights and licenseurl empty; collection china-mail).
+- **Link:** https://archive.org/details/NPTKP19901218/page/n10
+- **Other links:** https://archive.org/details/NPTKP19901218
+- **Proof that it exists:** Page image of leaf n10, header 大公報 一九九〇年十二月十八日 星期二, 港聞, 第十一版; headline 「城寨第三期自住業主 可增獲補償購買居屋」 with the sub-heads 「每方米補償率較原來增加一成多」 and 「當局將為此需額外支出一千五百萬元」.
+- **What it gives (resolver's note, not checked):** The raised compensation (per square metre, more than 10% higher) for owner-occupiers of phase 3 of the clearance, linked to the price of Home Ownership Scheme (居屋) flats, and the extra cost to the government of HK$15 million, December 1990.
+- **Lead:** L1213 (cited by lead-l0343, hk-chinese-press-1985-1993)
+- **Notes:** Twin of the held 華僑日報 report of the same day (NPWK19901218, leaf n4). OCR of the item is noise; read from the page image.
+
+### lead-l1574-1: 「多位讀者捐款幫助林小霞等」 (OCR headline list; 林小霞 for 林少霞)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-10-15
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881015
+- **Other links:** https://archive.org/metadata/NPTKP19881015, https://archive.org/download/NPTKP19881015/NPTKP19881015.pdf
+- **Proof that it exists:** archive.org item NPTKP19881015, title '大公報 1988-10-15'; headline list (metadata description) has: 「多位讀者捐款幫助林小霞等」 (OCR headline list; 林小霞 for 林少霞)
+- **What it gives (resolver's note, not checked):** An early list of readers' gifts for the orphan girl of the City (the case of the report of 13 Oct 1988), with the amounts. The same issue's list also has 「城寨四千業主及住戶陸續接補償安置通知」.
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known.
+
+### lead-l1574-2: 「仰慕好遺體昨晨火化 小孤女送殯 視者心酸 其姨母無力撫養 林少霞仍送兒童院」 (OCR headline list, which reads 林少響)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-10-16
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881016
+- **Other links:** https://archive.org/metadata/NPTKP19881016, https://archive.org/download/NPTKP19881016/NPTKP19881016.pdf
+- **Proof that it exists:** archive.org item NPTKP19881016, title '大公報 1988-10-16'; headline list (metadata description) has: 「仰慕好遺體昨晨火化 小孤女送殯 視者心酸 其姨母無力撫養 林少霞仍送兒童院」 (OCR headline list, which reads 林少響)
+- **What it gives (resolver's note, not checked):** The cremation of the girl's mother on 15 Oct 1988, and that her aunt could not raise her, so she went to a children's home. INFERRED: the article can give the running total of gifts.
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known. Private persons: use the names only as the repo already does.
+
+### lead-l1574-3: 「多位熱心人士送來捐款分別幫助五個不幸家庭」 (OCR headline list)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-10-27
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881027
+- **Other links:** https://archive.org/metadata/NPTKP19881027, https://archive.org/download/NPTKP19881027/NPTKP19881027.pdf
+- **Proof that it exists:** archive.org item NPTKP19881027, title '大公報 1988-10-27'; headline list (metadata description) has: 「多位熱心人士送來捐款分別幫助五個不幸家庭」 (OCR headline list)
+- **What it gives (resolver's note, not checked):** INFERRED: a list of gifts for five unlucky families; it can include the girl of the City (not confirmed; the headline does not name her).
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Not confirmed that it is about the girl; check the page.
+
+### lead-l1574-4: 「小孤女林少霞目前情況良好 天真活潑已適應兒童院生活」 (OCR headline list)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-10-29
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881029
+- **Other links:** https://archive.org/metadata/NPTKP19881029, https://archive.org/download/NPTKP19881029/NPTKP19881029.pdf
+- **Proof that it exists:** archive.org item NPTKP19881029, title '大公報 1988-10-29'; headline list (metadata description) has: 「小孤女林少霞目前情況良好 天真活潑已適應兒童院生活」 (OCR headline list)
+- **What it gives (resolver's note, not checked):** A follow-up: the girl is well and has settled into the children's home (end of Oct 1988). INFERRED: it can give the gifts received to that date.
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known.
+
+### lead-l1574-5: 「讀者洪啟瑪捐助小孤女」 (OCR headline list)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-11-02
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881102
+- **Other links:** https://archive.org/metadata/NPTKP19881102, https://archive.org/download/NPTKP19881102/NPTKP19881102.pdf
+- **Proof that it exists:** archive.org item NPTKP19881102, title '大公報 1988-11-02'; headline list (metadata description) has: 「讀者洪啟瑪捐助小孤女」 (OCR headline list)
+- **What it gives (resolver's note, not checked):** A reader's gift for the girl, with its amount.
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known.
+
+### lead-l1574-6: 「兩讀者捐千五元助小孤女及老人」 (OCR headline list)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1988-11-04
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time (Oct-Nov 1988), during the clearance.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of 大公報 (Ta Kung Pao)
+- **Link:** https://archive.org/details/NPTKP19881104
+- **Other links:** https://archive.org/metadata/NPTKP19881104, https://archive.org/download/NPTKP19881104/NPTKP19881104.pdf
+- **Proof that it exists:** archive.org item NPTKP19881104, title '大公報 1988-11-04'; headline list (metadata description) has: 「兩讀者捐千五元助小孤女及老人」 (OCR headline list)
+- **What it gives (resolver's note, not checked):** Two readers' gifts of 1,500 dollars for the girl and an old person.
+- **Lead:** L1574 (cited by lead-l0335, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known.
+
+### lead-l1616: 大公報 1987-01-23: 「城砦居民安置補償準則需六至九個月始可定出 遷拆事宜簡訊現已印製備索」 (OCR headline list)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1987-01-23
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time (9 days after the clearance announcement) on the notice itself.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of the newspaper
+- **Link:** https://archive.org/details/NPTKP19870123
+- **Other links:** https://archive.org/metadata/NPTKP19870123, https://archive.org/download/NPTKP19870123/NPTKP19870123.pdf
+- **Proof that it exists:** archive.org item NPTKP19870123, title '大公報 1987-01-23'; its headline list (metadata description) has 「城砦居民安置補償準則需六至九個月始可定出遷拆事宜簡訊現已印製備索」
+- **What it gives (resolver's note, not checked):** That the Housing Department's newsletter on the clearance (遷拆事宜簡訊) for City residents had been printed and was available on request by 23 Jan 1987, and that the rules for rehousing and compensation would take six to nine months to fix. INFERRED: the article can summarise the content of the notice.
+- **Lead:** L1616 (cited by lead-l0791, hk-chinese-press-1985-1993)
+- **Notes:** Leaf not known. The OCR headline list says 簡訊 (newsletter), the WKYP of 20 Jan 1987 says 通告單張 (notice leaflets): INFERRED the same document.
+
+### lead-l1616-2: 華僑日報 1987-01-23 (OCR headline list has the fragments 「城砦」 「居民」)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1987-01-23
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper issue of the time.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata; copyright of the newspaper
+- **Link:** https://archive.org/details/NPWK19870123
+- **Other links:** https://archive.org/metadata/NPWK19870123
+- **Proof that it exists:** archive.org item NPWK19870123, title '華僑日報 1987-01-23'; its headline list has the fragments 城砦 and 居民 (near 康樂廣場美利道)
+- **What it gives (resolver's note, not checked):** INFERRED: a City report of 23 Jan 1987, possibly on the same newsletter or the registration; the OCR is too broken to say which.
+- **Lead:** L1616 (cited by lead-l0791, hk-chinese-press-1985-1993)
+- **Notes:** Not confirmed that it is about the notice; check the pages.
+
+### lead-l1466: 華僑日報 (Wah Kiu Yat Po) 1986-11-08, 本港新聞 第三張第一頁 (leaf n8): 「無牌牙醫盼給予有限度執業權力」, subheadline 「晤兩局議員要求政府審核資格」
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1986-11-08
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, on the LegCo in-house meeting and the press conference of the day before (7 Nov 1986).)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence in the archive.org item metadata (collection china-mail, newspapers); copyright of the newspaper
+- **Link:** https://archive.org/details/NPWK19861108/page/n8
+- **Other links:** https://archive.org/download/NPWK19861108/page/n8.jpg, https://archive.org/details/NPWK19861108
+- **Proof that it exists:** archive.org item NPWK19861108, title '華僑日報 1986-11-08'; leaf n8 headline 「無牌牙醫盼給予有限度執業權力」; first sentence 「(特訊)立法局議員張人龍昨日在內務會議後稱：立法局決定成立專責小組研究「一九八六年未註冊人士行醫或執業為牙醫罰則（雜項修訂）條例草案」」
+- **What it gives (resolver's note, not checked):** The part that the TKP article lacks: LegCo set up a special group to study the 1986 bill on the penalties for unregistered persons who practise as dentists (the bill's Chinese title). The chairman of the 香港社會牙科服務促進會, 曾文彬, criticised the bill; the association asked for limited practice rights after a review of qualifications (for example eight years of clinical experience), met 葉文慶 of the two Councils, and with two other groups planned a rally in Victoria Park on 12 Nov and petitions on 18 Nov 1986. It does not name the City.
+- **Lead:** L1466 (cited by lead-l0257, hk-chinese-press-1985-1993)
+- **Notes:** Twin of lead-l0257 (TKP same day). It also checks two names that lead-l0257 reads as INFERRED from a hard scan: 曾文彬 and 葉文慶 are printed clearly here. The article continues at the lower right of the same leaf. The same record also gives (lead L1466, 華僑日報 (Wah Kiu Yat Po) 1986-11-08, 本港新聞 第二張第一頁 (leaf n4): 「屯門巴士意外慘劇 議員詢問怎樣防範 許賢發問對中央公積金立場」, 「投訴有門諮詢文件 立法局將休會辯論」 and 「越南難民怎樣處理 立法局將設立小組研究」): The rest of the in-house meeting of 7 Nov 1986: the members' questions for the LegCo sitting of 12 Nov 1986 (the Tuen Mun bus crash, the central provident fund, environmental and health hazards, and a question by 謝志偉 on the residents beside the flyover of 九龍城道), the 投訴有門 group with convener 周梁淑怡, and a new group on the Vietnamese refugees. Leaf n5 has a short report on the bus crash question (戴展華). Little on the City.
