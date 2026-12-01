@@ -259,6 +259,30 @@ tool's crawler. A library database (ProQuest, NewsBank) gives access to their
   Perspectives* 33:1 (2018), 97–112. Read its references for government
   planning records. https://doi.org/10.1080/02665433.2017.1331751
 
+**Research direction: Hong Kong radio of the week (John, 2026-11-30; not started)**
+- Aim: real recordings of Hong Kong radio of the simulated week (Mon 15 to Sun 21
+  December 1986), or as near to it as possible. With them, a player can cycle
+  through the stations of the time.
+- The repo's sources show that residents listened to the radio:
+  - An old man in the City was "rarely venturing out and with only his radio and
+    television for diversion" (*City of Darkness Revisited*, p24; used in
+    `src/life/routines.js`).
+  - Greg Girard remembers "televisions and radios" among the sounds of the City
+    (`retrospective-testimony-web`, Tatler Asia, retrospective).
+  - 芬姐 heard the news of the clearance (January 1987) from a customer, then
+    from the radio (`hk01-kaifong-series-2016`, retrospective (2016)).
+- To find:
+  - Which stations and channels were on air in December 1986, in Cantonese and in
+    English, for example RTHK (香港電台).
+  - Recordings of broadcasts: station archives, off-air recordings of listeners on
+    archive.org, sound archives of libraries.
+  - Daily radio programme listings, if the newspapers of 15 to 21 December 1986
+    printed them (for example the archive.org scans of 華僑日報, ids
+    NPWK<yyyymmdd>; not checked). If no recording exists, the listings still
+    give what was on.
+  - The licence of each recording. Most broadcasts are not open: such a file must
+    stay in `local/`, or the app must link to the copy of the holder.
+
 ## Leads from the room research (2026-11-05)
 
 The two sweeps of the room research (2026-11-04 and 2026-11-05) did not get
