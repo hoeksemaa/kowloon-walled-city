@@ -1273,7 +1273,7 @@ full pages before you use these facts.
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 8 of 8 items read by the reading of the source search of 2026-11.
+- **Status:** read: 9 of 9 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l0116: Interview: Photographing the 'Shabby, Squalid Dignity' of the Kowloon Walled City
@@ -1541,3 +1541,41 @@ full pages before you use these facts.
 | section 「罪惡之城」背後的真相, paragraph 1 | On the way a drug user asked him for money; he got away from him and shouted his classmate's name, and the classmate answered from above, 'Come in!' | "在路上遇到了一個吸毒者向我索錢，我把他甩掉，並大喊同學的名字" (On the way I met a drug addict who asked me for money; I shook him off and shouted my classmate's name.) |
 | section 「罪惡之城」背後的真相, paragraph 1 | At the address the classmate had given, a family sat at the doorway eating a meal, and he could see no stairs. He walked in through the door; the family paid no attention to him. | "只見門口邊坐著一戶人家，正在吃飯，周圍沒有任何樓梯" (I saw only a family sitting by the doorway, eating, and there were no stairs anywhere around.) |
 | section 「罪惡之城」背後的真相, paragraph 1 | Through the doorway, at the back, there was a simple spiral staircase. He climbed it and found his classmate. This one spiral stair served several buildings. | "原來，這條旋轉梯是由幾座大廈共用的" (It turned out that this spiral staircase was shared by several buildings.) |
+
+### lead-l1441: 入城記
+
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Chris Leung (梁煥松), '入城記', blog 子貓物語~~附庸風雅, posted 30 June 2011, 06:37 (label 吉光片羽話當年), with 8 comments; https://chrisleung1954.blogspot.com/2011/06/blog-post_30.html
+- **Class:** retrospective (First-hand testimony of one daytime visit in 1970, written in 2011 (retrospective (2011)). It belongs in primary-sources/. The opening lines on the history of the City and the author's reply on the police and the fire service are background, not witnessed: those facts are kind secondary. The visit is of 1970, before the police clean-up of the 1970s, thus it is background for December 1986, not a picture of it.)
+- **Date of the record:** 2011-06-30 (post); the visit was in 1970 (the day is not given)
+- **Files:**
+  - `lead-l1441-blog-post_30-b9f62110.html` (in `local/`, not in git): HTML of the blog post 入城記 (text only, with 8 comments); https://chrisleung1954.blogspot.com/2011/06/blog-post_30.html; 154613 bytes; SHA-256 `8025185b0f81069cc0e0b053d460d1b663a991c684add43282b28c2c2172a10a`; licence: No open licence. The post says: '(文章允許轉貼，請具作者名字：梁煥松)' (reposting allowed if the author's name 梁煥松 is given). This is not a named CC licence. (https://chrisleung1954.blogspot.com/2011/06/blog-post_30.html)
+- **Note:** its 5 secondary facts (narration, later captions) are in the secondary twin, [`../../secondary-sources/retrospective-testimony-web/SOURCE.md`](../../secondary-sources/retrospective-testimony-web/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| blog post, body, para. 2 | Most Hong Kong people only passed the City outside it, on a vehicle or on foot. They saw the row of old buildings that faced outward, covered with signs for dentists ('XX Dental'). | "看到朝外面的一列舊樓，掛滿「XX牙科」招牌" (They saw the row of old buildings facing outward, hung full of 'XX Dental' signs.) |
+| blog post, body, para. 2 | The dentists of the outer row were trained in mainland China and had no qualification to practise in Hong Kong. They served the people of the district cheaply. | "充斥著大陸訓練出來、不獲香港執業資格的牙醫，廉價為坊眾服務" (Full of dentists trained on the mainland, without Hong Kong qualification to practise, serving the neighbourhood cheaply.) |
+| blog post, body, para. 2 | People who did not live in the City saw it as a place of filth and vice, and did not dare to go in. | "非城寨居民視之為藏垢納污之地，不敢進入" (Non-residents of the City saw it as a place that harbours filth and vice, and did not dare to enter.) |
+| blog post, body, para. 5 | In 1970 the author was a secondary-school student at a boys' school. He and his classmates heard that the City had blue films and a strip show, and wanted to see them. | "1970年，我還是個中學生 ... 聽見城寨裡有小電影和脫衣舞看" (In 1970 I was still a secondary-school student ... we heard that inside the City there were blue films and striptease to watch.) |
+| blog post, body, para. 6 | The strip show had a name, 「華聲」. In the evening a special coach for it waited near the 油麻地市政圖書館, in the area of 廟街 and 榕樹頭 (Yau Ma Tei). A man touted to passers-by: '華聲, 華聲, leaving now!' | "叫「華聲」，晚上有專車停在油麻地市政圖書館附近的廟街/榕樹頭一帶" (It was called 「華聲」; in the evening a special coach parked near the 油麻地市政圖書館, around 廟街/榕樹頭.) |
+| blog post, body, para. 7 | The boys went once by day, led by a classmate who had been there a few days before. On that visit the classmate had wandered lost inside. A drug addict ('道友') came up, asked if he was looking for 華聲, and took a few dollars to lead him there. | "有個「道友」上前，問他「是不是找華聲」，索取了幾元報酬帶他去的" (An addict came up and asked him 'are you looking for 華聲?', and took a few dollars as a fee to take him there.) |
+| blog post, body, para. 8 | The boys took a bus to Kowloon City, walked a few minutes, and went into the City. | "坐巴士到九龍城，走幾分鐘便鑽入城寨" (We took a bus to Kowloon City, walked a few minutes and slipped into the Walled City.) |
+| blog post, body, para. 8 | Kowloon City outside was then an old, poor district, but inside the Walled City it was even more broken down. | "當時的九龍城都是比較殘舊的貧區，比較下來城寨內更是破爛" (Kowloon City then was a rather run-down poor district; by comparison, inside the Walled City was even more dilapidated.) |
+| blog post, body, para. 8 | The streets were narrow and twisted left and right. From the street a person looking up saw only a small piece of sky. | "街道狹窄，左穿右插，人在街上抬頭只望到一小片天" (The streets were narrow, twisting left and right; looking up from the street one saw only a small patch of sky.) |
+| blog post, body, para. 8 | Illegally connected electric wires ran everywhere overhead, in all directions. | "違法接駁的電線，橫七豎八的飛來飛去" (Illegally connected electric wires flew this way and that in a jumble.) |
+| blog post, body, para. 8 | In many places water dripped onto the head and face of a person in the street. It came from leaking water pipes, or from wet clothes hung out to dry from the floors above. | "很多地方有水滴得你一頭一臉，原來是漏水的水管，或樓上伸出去晾的濕衫" (In many places water dripped all over your head and face: it was leaking water pipes, or wet clothes hung out to dry from upstairs.) |
+| blog post, body, para. 8 | A musty, mouldy smell filled the whole City. | "整個城寨，瀰漫著一股霉臭的氣味" (The whole City was filled with a musty, mouldy smell.) |
+| blog post, body, para. 9 | Here and there in the City were dog-meat restaurants with open signboards, called 「香肉飯店」 ('fragrant meat' restaurants; 香肉 means dog meat). | "都是掛正招牌的「香肉飯店」----香肉者，狗肉也" (Everywhere were 'fragrant meat restaurants' with signboards hung openly; 'fragrant meat' is dog meat.) |
+| blog post, body, para. 9 | The boys had heard that the City had dens ('架步') that supplied drugs to smoke on the spot. They did not dare to look at them and walked past quickly. The author does not say that he saw anyone use drugs. | "還有供應毒品就地吸食的架步，看也不敢看，急步而過" (There were also dens supplying drugs to be smoked on the spot; we did not dare even look, and hurried past.) |
+| blog post, body, para. 10 | INFERRED: At 華聲 the doorman made them buy tickets: 5 dollars a set, in yellow and red. One ticket paid for one blue-film show. The currency is not named (INFERRED: Hong Kong dollars). | "守門口的人要我們買票，5元一套，有黃有紅，看一場小電影用一張" (The doorkeeper made us buy tickets, $5 a set, yellow and red; one ticket for each blue-film showing.) |
+| blog post, body, para. 10 | The 'cinema' was dark, with some tens of men in it, watching blue films with large close-ups on a screen. | "陰暗的「戲院」內，坐了幾十個好此道者" (In the dim 'cinema' sat several dozen enthusiasts.) |
+| blog post, body, para. 10 | Each film lasted a few minutes. After it came a live striptease. A ticket collector shouted for the tickets, and told those without a ticket to hold out their money. | 「收飛收飛！有飛拎住飛，無飛拎住錢！」 ('Tickets, tickets! If you have a ticket hold your ticket; if not, hold your money!') |
+| blog post, body, para. 11 | The dancer was a young woman who came out already naked, her long hair over most of her face. She swayed a little to the music for one song, then went back, and another film began. | "一首音樂播完，返回後面去了，跟著又是小電影" (When one song finished she went back behind, and then came another blue film.) |
+| blog post, body, para. 12 | When the boys came out of the door, several procuresses ('龜婆') pulled at them and offered young prostitutes, who were upstairs. | "就有幾個「龜婆」過來，拉著我們問要不要妓女：「叫唔叫雞？後生女！雞仔！」上樓就有" (Several madams came over, pulled at us and asked if we wanted a prostitute: 'Want a girl? Young girls!' Available upstairs.) |
+| blog post, comments, author's reply, 2011-06-30 16:51 | The author went into the City only once. | "我也是入過僅此一次而已" (I too went in only this one time.) |
+| blog post, comments, comment of 2011-06-30 07:57 | A commenter (display name 曾堯 Joe Tsang) went into the City a few times because a friend lived there. Each time he walked quickly along a fixed route. He gives no date. | "因有朋友住在城寨，去過幾次，但每次去都是匆匆走特定路線" (Because a friend lived in the City I went a few times, but each time I hurried along a set route.) |
+
+- **Leads:**
+  - C.G. New (Christopher New), The Chinese Box (novel; its prologue is set in the Walled City): a later depiction, cited in the post body; edition and date not given
+  - Comment by 翔 (2011-06-30 15:52): a team of Japanese experts drew a map of the whole City (probably the map in 『大図解 九龍城』 or the survey of 1992-1993; not stated)

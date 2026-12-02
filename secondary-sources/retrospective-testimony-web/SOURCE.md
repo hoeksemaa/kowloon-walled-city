@@ -1129,7 +1129,7 @@ corrected the 明周 line on 1987–1992, and I split the long sentences.
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 7 of 7 items read by the reading of the source search of 2026-11.
+- **Status:** read: 8 of 8 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l1008: 敏叔｜九龍寨城公園裡的活字典
@@ -1239,3 +1239,19 @@ corrected the 明周 line on 1987–1992, and I split the long sentences.
 | single web page, section 城寨留情 | The writers date the end of the clearance of the City to 1994. | "在一九九四年九龍城寨完成清拆以前" (Before the clearance of the Kowloon Walled City was completed in 1994) |
 | single web page, section 城寨留情 | The writers say that the film 《省港旗兵》 (1984, 麥當雄) ends with a fight in the lanes of the City. The source gives no English title. | "《省港旗兵》片末的城寨巷戰" (the lane battle in the Walled City at the end of 《省港旗兵》) |
 | single web page, section on film language | INFERRED: The writers call the director 杜琪峯 someone who 'came out of' the Walled City. INFERRED: this can mean the Kowloon City area; check other sources before use. | "他很崇拜在九龍城寨出身的導演杜琪峯" (He greatly admires the director 杜琪峯, who came out of the Kowloon Walled City.) |
+
+### lead-l1441: 入城記
+
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Chris Leung (梁煥松), '入城記', blog 子貓物語~~附庸風雅, posted 30 June 2011, 06:37 (label 吉光片羽話當年), with 8 comments; https://chrisleung1954.blogspot.com/2011/06/blog-post_30.html
+- **Class:** retrospective (First-hand testimony of one daytime visit in 1970, written in 2011 (retrospective (2011)). It belongs in primary-sources/. The opening lines on the history of the City and the author's reply on the police and the fire service are background, not witnessed: those facts are kind secondary. The visit is of 1970, before the police clean-up of the 1970s, thus it is background for December 1986, not a picture of it.)
+- **Date of the record:** 2011-06-30 (post); the visit was in 1970 (the day is not given)
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/retrospective-testimony-web/SOURCE.md`](../../primary-sources/retrospective-testimony-web/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| blog post, body, para. 4 | The author states that because Hong Kong law did not apply in the City, it had brothels and similar illegal trades. | "由於香港法律在城寨不適用，裡面有妓寨之類的違法勾當" (Because Hong Kong law did not apply in the City, inside there were brothels and such illegal business.) |
+| blog post, comments, author's reply, 2011-07-01 16:21 | The author states that the residents of the City had Hong Kong identity cards, were not sent back to the mainland, and were rehoused after the clearance. | "城寨居民的人有香港身份證，不會遣返，城寨清拆後有安置" (The City's residents had Hong Kong identity cards; they were not repatriated; after the clearance they were rehoused.) |
+| blog post, comments, author's reply, 2011-07-01 16:21 | The author states that under British rule the Fire Services sent men into the City to fight fires, but the fire regulations did not control the buildings in the City. He does not give a period. | "有火警時消防處派人入城救火，但是消防條例不規管寨內建築物" (When there was a fire the Fire Services Department sent men into the City to fight it, but the fire regulations did not regulate buildings inside.) |
+| blog post, comments, author's reply, 2011-07-01 16:21 | The author states that police did not usually patrol inside the City, but after a crime the police sent men in to investigate. He does not give a period. | "平日沒有警察進寨巡邏，但發生罪案後，警察時也會派人進去查案" (Ordinarily no police went in to patrol, but after a crime the police would also send men in to investigate.) |
+| blog post, body, para. 3 | The author's philosophy teacher at the University of Hong Kong, C.G. New, wrote a novel, The Chinese Box. Its prologue shows a prostitute waking up in the Walled City. | "處女作The Chinese Box的的序幕，就是一個妓女在九龍城寨裡一覺醒來的場面" (The prologue of his first novel, The Chinese Box, is the scene of a prostitute waking up in Kowloon Walled City.) |

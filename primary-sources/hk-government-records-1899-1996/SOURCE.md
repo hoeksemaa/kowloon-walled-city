@@ -377,7 +377,7 @@ testimony given later: tag its facts "retrospective (year)".
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 20 of 20 items read by the reading of the source search of 2026-11.
+- **Status:** read: 21 of 21 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l0313: Laws of Hong Kong, Medical Clinics Ordinance, Chapter 343, Revised Edition 1987
@@ -1033,3 +1033,30 @@ testimony given later: tag its facts "retrospective (year)".
   - Land Development Corporation Ordinance (No. 71 of 1987), s. 20, which replaced s. 5; consolidated as Cap. 15, 1987 Ed., https://oelawhk.lib.hku.hk/archive/files/507f637f5fc2c7dd44ef8682a0ed89f0.pdf (p. 2 gives commencement '15 January 1988' in manuscript).
   - Ordinance No. 2 of 1988, s. 8(2) (amends s. 12(aa)): cited on p. 7.
   - The Gazette notice (in English and Chinese, s. 4(1)) that ordered the resumption of the land of the Walled City, if the clearance used this law: not cited here, date not known.
+
+### lead-l1412: Chapter 167, Dogs and Cats (Minor Amendments, 1989 Ed.), p. 211
+
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Hong Kong Government, 'Chapter 167, Dogs and Cats', Minor Amendments, 1989 Ed., p. 211, to The Laws of Hong Kong (revised edition 1964), amendments of 1970-1983 (79 of 1970; L.N. 282 of 1980; L.N. 390 of 1981; L.N. 17 of 1982; L.N. 14 of 1983); sheet code $1.50-D01678900E0; HKU Libraries, Historical Laws of Hong Kong Online, https://oelawhk.lib.hku.hk/archive/files/346b021ac8f0e1b5449fd93491f5bee1.pdf
+- **Class:** primary (Legislation in force at the time, printed by the Government (1989 sheet of the amendments made from 1970 to 1983). A record made at the time; it belongs in primary-sources/. It is general law, not about the City by name.)
+- **Date of the record:** 1989 (sheet of the 1989 edition); amendments dated 1970, 1980, 1981, 1982 and 1983
+- **Files:**
+  - `lead-l1412-346b021ac8f0e1b5449fd93491f5bee1-74a6517e.pdf` (in `local/`, not in git): Chapter 167, Dogs and Cats, Minor Amendments 1989 Ed., p. 211 (scan PDF, 1 page, 18 KB, no text layer); https://oelawhk.lib.hku.hk/archive/files/346b021ac8f0e1b5449fd93491f5bee1.pdf; 18862 bytes; SHA-256 `4f4d43bc7964655dca0e1ea32592dad342847775302689ca30e61e400162c085`; licence: Hong Kong legislation (Crown copyright at the time); HKU Libraries, Historical Laws of Hong Kong Online: no open licence stated; the library notice says 'Licences prohibit excessive downloading' (http://www.lib.hku.hk/general/warning.html)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, heading | The page is the 1989 sheet of minor amendments to Chapter 167, Dogs and Cats, of the Laws of Hong Kong. It lists the changes to the Dogs and Cats Ordinance and to the Dogs and Cats Regulations. | "Minor Amendments 1989 Ed.] Dogs and Cats [CAP. 167" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 2(3) | INFERRED: L.N. 390 of 1981 raised the penalty in regulation 23 of the Dogs and Cats Regulations from one thousand dollars to $5,000. Regulation 23 is the penalty rule of the 1978 edition, which covers the ban on the slaughter of dogs and cats for food and on the sale of their flesh (regulation 22) (INFERRED from the 1978 edition, lead-l0197, p. A6). Thus in December 1986 the fine for dog meat was $5,000, with the six months' imprisonment that this page does not change. | "in regulation 23 by repealing “one thousand dollars” and substituting “$5,000”. L.N. 390 of 1981" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 2(2), new reg. 4, margin note 'Fees for dog licences L.N. 282 of 1980' | INFERRED: L.N. 282 of 1980 replaced regulation 4 of the Dogs and Cats Regulations: from then on no fee was payable for a dog licence. The 1978 edition had a fee of $15 (lead-l0197). Thus in December 1986 a dog licence was free, but a dog still needed a licence (INFERRED: the page removes only the fee). | "No licence fee shall be payable for the issue of a licence in respect of a dog." |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 1(3) | L.N. 390 of 1981 raised the fine in section 7 of the Dogs and Cats Ordinance from one thousand dollars to $5,000. In the 1967 revised edition of the Ordinance, section 7 is the offence of obstructing any detention, arrest, search, seizure, removal, killing or destruction under the Ordinance, with a fine of one thousand dollars and imprisonment for six months (Laws of Hong Kong, Revised Edition 1967, Dogs and Cats Ordinance, Cap. 167, p. 4, s. 7, https://oelawhk.lib.hku.hk/archive/files/8c7e8b2b5848b33c960d835574874d98.pdf). Thus from 1981 the fine for this obstruction was $5,000, and the six months' imprisonment stayed. | "in section 7 by repealing “one thousand dollars” and substituting “$5,000”. L.N. 390 of 1981" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 1(2) | L.N. 390 of 1981 raised a sum in section 5 of the Dogs and Cats Ordinance from fifty dollars to $100. In the 1967 revised edition, s. 5(3) fines a person who does not obey a magistrate's order that a dangerous dog be destroyed or kept under proper control: fifty dollars for every day that he does not obey (Laws of Hong Kong, Revised Edition 1967, Dogs and Cats Ordinance, Cap. 167, p. 3, s. 5). Thus from 1981 this fine was $100 a day. | "in section 5 by repealing “fifty dollars” and substituting “$100”; L.N. 390 of 1981" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 1(1) | Ordinance 79 of 1970, section 2, changed 'seven' to '4' in section 4(4) of the Dogs and Cats Ordinance. In the 1967 revised edition, s. 4(4) says that if a dog or cat detained in an observation kennel or a quarantine station is not removed within seven days after the end of its observation or quarantine period, a veterinary officer can have it destroyed, sold or otherwise disposed of (Laws of Hong Kong, Revised Edition 1967, Dogs and Cats Ordinance, Cap. 167, p. 2, s. 4(4)). Thus from 1970 the owner had 4 days to remove the animal. | "in section 4(4) by repealing “seven” and substituting “4”; 79 of 1970 s. 2" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, para. 2(1) | L.N. 17 of 1982 and L.N. 14 of 1983 replaced 'Secretary for the New Territories' with 'Secretary for District Administration' wherever it occurs in the Dogs and Cats Regulations. | "by repealing “Secretary for the New Territories” wherever occurring and substituting “Secretary for District Administration”" |
+| Laws of Hong Kong, Minor Amendments, 1989 Ed., Cap. 167 Dogs and Cats, p. 211, top right | The amendment sheet was sold for $1.50; its print code is D01678900E0. | "$1.50—D01678900E0" |
+
+- **Leads:**
+  - Dogs and Cats Ordinance, Laws of Hong Kong, Revised Edition 1967 (the title page says 1967; it gives the subjects of ss. 4(4), 5 and 7 amended here): https://oelawhk.lib.hku.hk/archive/files/8c7e8b2b5848b33c960d835574874d98.pdf (opened by the checker on 2026-12-02 for ss. 4(4), 5 and 7 only; the rest not read)
+  - Dogs and Cats (Fees) Order, 1964 edition: https://oelawhk.lib.hku.hk/archive/files/79a2030bde247c6215243a03b9ab3b17.pdf (not opened)
+  - Approved observation kennels notice under Cap. 167, 1964 edition: https://oelawhk.lib.hku.hk/archive/files/225a5db3f35545d027f8f6bd8f23490a.pdf (not opened)
+  - L.N. 390 of 1981 (raised the penalties of Cap. 167), Hong Kong Government Gazette 1981, Legal Supplement No. 2
+  - L.N. 282 of 1980 (abolished the dog licence fee), Hong Kong Government Gazette 1980, Legal Supplement No. 2
