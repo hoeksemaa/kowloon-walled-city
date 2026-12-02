@@ -851,7 +851,7 @@ testimony given later: tag its facts "retrospective (year)".
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 23 of 23 items read by the reading of the source search of 2026-11.
+- **Status:** read: 28 of 28 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l1158: 许家屯走访九龙城
@@ -1513,84 +1513,135 @@ testimony given later: tag its facts "retrospective (year)".
 
 ### lead-l1323: Status Of Kowloon City Defined
 
-- **Creator:** Hong Kong Sunday Herald
-- **Date:** 1946-09-15
-- **Kind:** press
-- **Class:** primary (The English text of the Hong Kong Government statement of 14 Sep 1946, printed the next day.)
-- **Value:** medium
-- **Language:** en
-- **Access:** open
-- **Licence:** No rights statement or licence on the archive.org item (collection china-mail); copyright of the publisher
-- **Link:** https://archive.org/details/NPSH19460915/page/n4
-- **Other links:** https://archive.org/download/NPSH19460915/page/n4.jpg
-- **Proof that it exists:** Item title 'Hong Kong Sunday Herald 1946-09-15'; page 5 (leaf n4), lower middle, headline 'Status Of Kowloon City Defined', first words 'Certain articles which have recently appeared in the Chinese Press indicate that in some quarters there is a misapprehension as to the status of Kowloon City'.
-- **What it gives (resolver's note, not checked):** The English wording of the government's statement of 14 Sep 1946 on the status of Kowloon City, against claims in the Chinese press (the grounds that it gives are not read yet). The English twin of the held Chinese text.
-- **Lead:** L1323 (cited by lead-l0011-2, china-official-records-1933-1987)
-- **Notes:** Same record as candidate lead-l1386 (chunk leads__47): merge the two. The Chinese twin is lead-l0011-2 in the same folder. Do the full check of an archive.org press scan. The same record also gives (lead L1386, Status Of Kowloon City Defined): The English text of the Hong Kong Government statement of 14 Sep 1946: the 1898 Peking Convention, the clause on the Chinese officials in the City, the end of their jurisdiction in 1899 and almost fifty years of British jurisdiction. Lets the repo check the Chinese wording of the held lead-l0011-2.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Hong Kong Sunday Herald, 'Status Of Kowloon City Defined', 15 Sep 1946, Page 5 (archive.org leaf n4), https://archive.org/details/NPSH19460915/page/n4
+- **Class:** primary (A newspaper text of the time: the English text of a statement on the status of Kowloon City, printed one day after the Hong Kong Government spokesman made it (INFERRED from the Chinese twin lead-l0011-2). The statement is the Hong Kong Government's, not China's: the item fits primary-sources/hk-english-press-1899-1994 better than china-official-records-1933-1987. It stays in the primary tree.)
+- **Date of the record:** 1946-09-15 (the issue); the statement INFERRED 1946-09-14 from the Chinese twin
+- **Files:**
+  - `lead-l1323-n4-eee30ec8.jpg` (in `local/`, not in git): Full-size page image of leaf n4 (printed Page 5), with the article at the bottom centre (about 4.1 MB); https://archive.org/download/NPSH19460915/page/n4.jpg; 4132521 bytes; SHA-256 `b23450b28025ad6a2a8e6a366204a80b80ffb183fb48a27bc2bc1eda618ad0b7`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPSH19460915)
+  - `lead-l1323-NPSH19460915-4808b292.pdf` (in `local/`, not in git): Whole issue, image PDF (2.8 MB); https://archive.org/download/NPSH19460915/NPSH19460915.pdf; 2760034 bytes; SHA-256 `5ed58c12a28a73a9601b38bb8f05b5cefaa99c4c53ceddf7fad177458c37c828`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPSH19460915)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, headline | The headline says that the status of Kowloon City is defined. | "Status Of Kowloon City Defined" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, deck | The deck says that articles in the Chinese press show that some people misunderstand the status of Kowloon City: they think that it differs from the rest of the New Territories. | "in some quarters there is a misapprehension as to the status of Kowloon City" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 1 | The statement says that the Chinese articles keep calling Kowloon City Chinese territory, and even say that a treaty kept the land inside the City wall Chinese. | "it is even stated that it was laid down by treaty that the territory within the city wall of Kowloon City was to remain Chinese" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 1 | The statement says that these statements are wrong and that the public must be told the true position. | "it is desirable that those inaccurate statements should be contradicted and that the public should be informed of the true position" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 1 | The statement says that under the Peking Convention of 1898 Britain and China agreed to enlarge British territory under a lease of ninety-nine years, north to the Deep Bay-Mirs Bay frontier. | "enlarged under a lease for ninety-nine years so that they should extend northwards to what may be briefly described as the Deep Bay-Mirs Bay frontier" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 1 | The statement says that the Convention did not leave Kowloon City out of the leased territory, and that its wording does not fit any aim to leave it out. | "Kowloon City was not excluded from the leased territory" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 1-2 | The statement says that the Convention let the Chinese officials then in the City of Kowloon keep their jurisdiction, except where it conflicted with the military needs of the defence of Hong Kong. | "the Chinese officials then stationed there should continue to exercise jurisdiction except so far as might be inconsistent with the military requirements" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 2 | The statement argues that if Kowloon City had been outside the lease, the Convention would not need a clause on the Chinese officials, because the jurisdiction would stay with the sovereign state. | "there would, of course, have been no need for any stipulation as to the jurisdiction of Chinese officials" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 2 | The statement says that from 1 July 1898, when the Convention came into force, Kowloon City became part of the extended British territory for the term of the lease, under British sovereignty. | "Kowloon City became, for the period of the lease, part of the extended British territory and came under British sovereignty" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 2 | The statement says that in 1899 the jurisdiction of the Chinese officials in Kowloon City was found to conflict with the military needs of the defence of Hong Kong, and was ended. | "In 1899 the exercise of jurisdiction by Chinese officials in Kowloon City was found to be inconsistent with the military requirements" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre, col. 2, last lines | The statement says that for nearly 50 years the British authorities have had sole jurisdiction in Kowloon City, as in the rest of the New Territories. | "for nearly 50 years, the British authorities have exercised sole jurisdiction in Kowloon City as in the remainder of the New Territories" |
+| Page 5 (archive.org leaf n4), article 'Status Of Kowloon City Defined', bottom centre | INFERRED: INFERRED: The English article names no author, no source and no date for the statement. The Chinese twin in the Kung Sheung Daily News (香港工商日報) of the same day (lead-l0011-2) gives it as a Hong Kong Government spokesman's statement of 'yesterday', thus 14 Sep 1946. The two texts agree point by point. Where the Chinese says 'full jurisdiction' (全部法權), the English says 'sole jurisdiction'. | "the British authorities have exercised sole jurisdiction" |
+
+- **Leads:**
+  - The Chinese press articles of early September 1946 that called Kowloon City Chinese territory and said that a treaty kept the land inside the wall Chinese (named, not identified; Hong Kong Sunday Herald, 15 Sep 1946, p. 5).
 ### lead-l1403: 特派員辦事處聲明 龍城屋權 倘乏業權根據 卽無法律立場 不能邀得我政府保障
 
-- **Creator:** Wah Kiu Yat Po (華僑日報)
-- **Date:** 1947-12-25
-- **Kind:** press
-- **Class:** primary (A Hong Kong newspaper report of the day after the statement of the Chinese Special Commissioner's office (Foreign Affairs) for Kwangtung and Kwangsi.)
-- **Value:** medium
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
-- **Link:** https://archive.org/details/NPWK19471225/page/n3
-- **Other links:** https://archive.org/download/NPWK19471225/page/n3.jpg, https://archive.org/details/NPKS19471225, https://archive.org/details/NPKSE19471226
-- **Proof that it exists:** Item title '華僑日報 1947-12-25'; leaf n3 is 第一張第四頁 (中華民國卅六年十二月廿五日 星期四); upper middle, headline 「龍城屋權」 with 「特派員辦事處聲明」 and 「倘乏業權根據 卽無法律立場 不能邀得我政府保障」.
-- **What it gives (resolver's note, not checked):** The statement of 24 Dec 1947 of the Special Commissioner's office (外交部兩廣特派員辦事處) on the hut dwellers of the old walled Kowloon City: residents who cannot show title (業權) to their land have no legal standing and cannot claim the protection of the Chinese government. Shows the limits of the Chinese support for the squatters before the evictions of January 1948.
-- **Lead:** L1403 (cited by lead-l0471, hk-english-press-1899-1994)
-- **Notes:** The repo keeps the Chinese official statements of 1947-48 printed in the Hong Kong press in china-official-records-1933-1987 (lead-l0038, top-china-8). Twins: 工商日報 25 Dec 1947 and 工商晚報 26 Dec 1947 (not opened). Do the full check of an archive.org press scan.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Wah Kiu Yat Po (華僑日報), 〈特派員辦事處聲明 龍城屋權 倘乏業權根據 卽無法律立場 不能邀得我政府保障〉, 25 Dec 1947 (中華民國卅六年十二月廿五日), 第一張第四頁 (archive.org leaf n3), https://archive.org/details/NPWK19471225/page/n3
+- **Class:** primary (A Hong Kong daily's report of the time, with the text of a written statement of the Chinese Foreign Ministry's Special Commissioner's office in Hong Kong, made on 24 Dec 1947. The words are an official Chinese statement, thus the folder china-official-records-1933-1987 fits.)
+- **Date of the record:** 1947-12-25 (the issue); the meeting and the statement on 1947-12-24 (昨午, INFERRED from the date of the issue)
+- **Files:**
+  - `lead-l1403-n3-b3858f73.jpg` (in `local/`, not in git): Full-size page image of leaf n3 (printed 第一張第四頁), with the article at the top centre (about 5.1 MB); https://archive.org/download/NPWK19471225/page/n3.jpg; 5091307 bytes; SHA-256 `5c68afbeb4ef8a33b0ccb61ef413054a275a14f3bcf35fdce3ebfab2668b0d7e`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPWK19471225)
+  - `lead-l1403-NPWK19471225-6ca58f81.pdf` (in `local/`, not in git): Whole issue, image PDF (4.8 MB); https://archive.org/download/NPWK19471225/NPWK19471225.pdf; 4790137 bytes; SHA-256 `6bf83216293f78c9944bc515f8bc3d5034e91256004ed739be009f38b5b4dcb8`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPWK19471225)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, headline | The headline says that the office of the Special Commissioner made a statement on house rights in Kowloon City: without a basis of title the residents have no legal standing and cannot get the protection of the Chinese government. | "特派員辦事處聲明 龍城屋權 倘乏業權根據 卽無法律立場 不能邀得我政府保障" (Statement of the Special Commissioner's office: Kowloon City house rights; if there is no basis of title, there is no legal standing, and the protection of our government cannot be obtained) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, col. 1-2 | INFERRED: Representatives of the residents inside the wall of Kowloon City, led by 朱沛唐, went on the afternoon of 24 Dec 1947 ('yesterday afternoon' in the issue of 25 Dec) to the office of the Foreign Ministry's Special Commissioner for Kwangtung and Kwangsi. INFERRED: the third character of the name is blurred in this scan; I read 朱沛唐 from the clearer twin report in the Kung Sheung Daily News (香港工商日報) of the same day. | "九龍城城牆內居民代表朱沛唐等，昨午赴外交部兩廣特派員公署辦事處" (the representatives of the residents inside the wall of Kowloon City, 朱沛唐 and others, went yesterday afternoon to the office of the Foreign Ministry's Special Commissioner for the Two Kwangs) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, col. 2-4 | They met the Special Commissioner, 郭德華, and asked for instructions on the question of the demolition of houses in Kowloon City. | "謁見郭特派員德華，就九龍城拆屋問題有所請示" (called on Special Commissioner 郭德華 and asked for instructions on the question of the demolition of houses in Kowloon City) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, col. 5-6 | After the meeting the Hong Kong office of the Special Commissioner gave out a written statement. | "香港辦事處于接見九龍城居民代表後，發表書面聲明如下" (after receiving the Kowloon City residents' representatives, the Hong Kong office issued the following written statement) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, statement, point 1 | Point 1 of the statement: the office will deal with the Kowloon City affair as the Foreign Ministry orders. The government means to settle the whole Kowloon question reasonably at a suitable time. | "本署對于九龍城事件自當遵照部令辦理，整個九龍問題，政府意旨于適當時期予以合理解決" (this office will of course handle the Kowloon City affair according to the Ministry's orders; the government intends to settle the whole Kowloon question reasonably at a suitable time) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, statement, point 2 | Point 2 of the statement: the Kwangtung Provincial Government has ordered its staff to check the title (業權) to the land where the wooden huts now stand. | "現在建築木屋地帶之業權，正由廣東省政府飭屬查核中" (the title to the area where wooden huts are now built is being checked by the Kwangtung Provincial Government through its subordinates) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, statement, point 2 | Point 2 goes on: a hut owner who has no basis of title has no legal standing and cannot get the protection of the Chinese government. | "倘乏業權根據，即無法律立場，不能邀得中國" (if there is no basis of title, there is no legal standing, and [the protection of] the Chinese [government] cannot be obtained) |
+| 第一張第四頁 (archive.org leaf n3), article 「特派員辦事處聲明 龍城屋權」, top centre, last column | INFERRED: INFERRED: The printed text stops at 'cannot get [the protection of] the Chinese' at the foot of the last column; the rest of the sentence is not on the page. The twin report in the Kung Sheung Daily News (香港工商日報) of the same day ends the sentence with 'government's lawful protection' and adds a third point: the office cares about the lawful rights of overseas Chinese and will protect them. | "律立場，不能邀得中國" |
+
+- **Leads:**
+  - Kung Sheung Daily News (香港工商日報), 25 Dec 1947, 第五頁 (archive.org NPKS19471225, leaf n4), 〈外部辦事處重要聲明 我政府對整個九龍問題 適當時期予以合理解決〉 (專訊): the full text of the same statement, with a third point (the office will protect the lawful rights of overseas Chinese), and a 又訊 paragraph: 郭德華 met the Governor (港督葛量洪爵士) on the 九龍砦城 question after his return to Hong Kong; the result was not made public; the residents' representatives said that the residents will obey the orders of the Chinese government.
+  - Kung Sheung Evening News (工商晚報), 26 Dec 1947: a possible third report of the statement (named in plan.json, not opened).
 ### lead-l1407: 我致英政府照會內容發表 重申我國在九龍城主權 希望英方接納我要求圓滿解決 (華僑日報, 7 Feb 1948, front page)
 
-- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
-- **Date:** 1948-02-07
-- **Kind:** press
-- **Class:** primary (A Hong Kong paper of the time that prints the content of the Chinese Government's note to Britain on the City, released at Nanking on 6 Feb 1948.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement on the archive.org item (as for the other NPWK items in the repo).
-- **Link:** https://archive.org/details/NPWK19480207/page/n0
-- **Other links:** https://archive.org/details/NPKS19480207
-- **Proof that it exists:** Masthead 華僑日報 THE WAH KIU YAT PO, 中華民國卅七年二月七日 星期六; lead headline 「重申我國在九龍城主權」 under 「我致英政府照會內容發表」
-- **What it gives (resolver's note, not checked):** The Chinese text (or a summary) of China's note of February 1948 in reply to the British note of January 1948: China restates its sovereignty and jurisdiction over Kowloon City and asks Britain to accept its demands; 1948 sovereignty dispute, not daily life. 工商日報 of the same day has a parallel report ('重申九龍城治權').
-- **Lead:** L1407 (cited by lead-l0472-2, hk-english-press-1899-1994)
-- **Notes:** Read the page image (OCR of the NPWK items of 1948 is weak). Compare with the English summary in China Mail 7 Feb 1948 (lead-l0472-2).
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Wah Kiu Yat Po (華僑日報), 〈我致英政府照會內容發表 重申我國在九龍城主權 希望英方接納我要求圓滿解決〉 (dispatches of 美聯社, 合眾社 and 路透社 from Nanking and of 美聯社 from Canton, 6 Feb 1948), 7 Feb 1948 (中華民國卅七年二月七日), 第一張第一頁 (archive.org leaf n0), https://archive.org/details/NPWK19480207/page/n0
+- **Class:** primary (A news report of the time: wire dispatches of 6 Feb 1948 that give the content of an official Chinese diplomatic note (sent 24 Jan 1948) and the words of Chinese ministers. The note is an official Chinese record, thus the folder china-official-records-1933-1987 fits. It is about the 1948 sovereignty dispute, not daily life.)
+- **Date of the record:** 1948-02-07 (the issue); the dispatches 1948-02-06; the note 1948-01-24 (上月廿四日)
+- **Files:**
+  - `lead-l1407-n0-fad965d6.jpg` (in `local/`, not in git): Full-size page image of leaf n0 (front page, 第一張第一頁), with the lead article at the top right (about 5.2 MB); https://archive.org/download/NPWK19480207/page/n0.jpg; 5242797 bytes; SHA-256 `c0f0688c3efdea3952e76c9d0e3180781de968e95b8f98c9f3df733cc20568e0`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPWK19480207)
+  - `lead-l1407-NPWK19480207-11e5262f.pdf` (in `local/`, not in git): Whole issue, image PDF (4.5 MB); https://archive.org/download/NPWK19480207/NPWK19480207.pdf; 4535170 bytes; SHA-256 `bad62725693e3ab78b7837ee8d8fdd9e244087fc25e3b9e4f330efe61b746c19`; licence: No rights or licence field in the archive.org metadata (private upload in collections china-mail, newspapers); the newspaper text is the copyright of its publisher (https://archive.org/details/NPWK19480207)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, headline | The front-page headline says that the content of China's note to the British government was published: China restates its sovereignty over Kowloon City and hopes that Britain will accept its demands for a full settlement. | "我致英政府照會內容發表 重申我國在九龍城主權 希望英方接納我要求圓滿解決" (Content of our note to the British government published; restates our country's sovereignty in Kowloon City; hopes Britain accepts our demands for a satisfactory settlement) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, first dispatch (中央社, Nanking, 6 Feb), col. 1 | The page gives five wire dispatches dated 6 Feb 1948. The first, from the Associated Press (美聯社) in Nanking, says that China's note to the British government on the Kowloon incident (九龍事件) was published that day, and that it was long and detailed. | "中國政府對九龍事件致英政府之照會今已發表，內容頗詳" (the Chinese government's note to the British government on the Kowloon incident has now been published; its content is quite detailed) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, first dispatch, col. 2 | The note first urged the British government to see the true meaning of the Sino-British convention of 1898 on the leased territory of Kowloon. | "照會首勸英政府認識一八九八年九龍租借地中英條約之真意義" (the note first urges the British government to recognise the true meaning of the 1898 Sino-British convention on the Kowloon leased territory) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, first dispatch, col. 3-4 | The note argued that when the powers took spheres of influence, China could not resist, and kept a minimum of jurisdiction in each leased territory, so that it could go on ruling that special area. | "唯有在每一租借地保留最低限度之治權" (could only keep a minimum degree of jurisdiction in each leased territory) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, first dispatch, col. 4 | The note said that this arrangement let China keep governing the special area and go on exercising its jurisdiction there. | "管治此特別區域，使中國可以繼續執行其治權" (to govern this special area, so that China could continue to exercise its jurisdiction) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch (合眾社, Nanking, 6 Feb) | The United Press (合眾社) dispatch says that the note restates China's sovereignty over Kowloon City. | "內容為重申中國在九龍城之主權" (its content restates China's sovereignty over Kowloon City) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch | The note also says that the Hong Kong government forced the residents of Kowloon City to move out last month (January 1948), and that this broke the treaty. | "香港政府在上月迫令九龍城居民遷徙，乃爲違反條約行爲" (last month the Hong Kong government forced the Kowloon City residents to move, which was an act against the treaty) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch | The note says that the burning of the British consulate at Shameen (沙面), Canton, was caused by the Kowloon City incident. | "廣州沙面英領事館之被焚案，乃因九龍城事件所引起者" (the burning of the British consulate at Shameen, Canton, was caused by the Kowloon City incident) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch | The Chinese ambassador in London, 鄭天錫, handed the note to the British Foreign Secretary (英外相貝文). Its content was published on the afternoon of 6 Feb 1948. | "由駐倫敦中國大使鄭天錫遞交於英外相貝文，今日下午乃將內容發表" (handed by the Chinese ambassador in London, 鄭天錫, to British Foreign Secretary 貝文; its content was published this afternoon) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch | The British government's recent note to China had said that the Hong Kong government has exercised jurisdiction in Kowloon City since 1899 without a break. | "自一八九九年香港政府已在九龍城執行治權，從無間斷" (since 1899 the Hong Kong government has exercised jurisdiction in Kowloon City without interruption) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, second dispatch | China's note answered that the Chinese officials in Kowloon City had withdrawn in the past only because armed force drove them out. | "駐九龍城之中國官吏，從前因被武力壓迫而撤退" (the Chinese officials stationed in Kowloon City formerly withdrew because they were oppressed by armed force) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch (路透社, Nanking, 6 Feb) | The Reuters (路透社) dispatch says that Foreign Minister 王世杰 reported to the State Council on 6 Feb 1948 that China was still working through diplomacy. He said that talks were going on in Nanking and London, but had made no progress (仍無進展). | "外長王世杰今日出席國務會議報告" (Foreign Minister 王世杰 today attended the State Council and reported) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch | The Foreign Ministry published the text of the note that the ambassador in London sent to the British Foreign Office on 24 Jan 1948 ('the 24th of last month'). | "於上月廿四日致送於英外交部之照會內" (in the note sent to the British Foreign Office on the 24th of last month) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch | The note says that the Hong Kong government is responsible for the Kowloon City incident. | "關於九龍城事件之責任，應由香港政府負責之" (the responsibility for the Kowloon City incident must be borne by the Hong Kong government) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch | The note says that while the two sides were negotiating, the Hong Kong government suddenly began the demolitions, which made the dispute larger and then led to other incidents. | "政府突取拆遷行動，致使局面擴大；後又引起其他事件" (the government suddenly took demolition action, so that the situation grew larger; afterwards other incidents followed) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch, col. 6-7 | The note gives the British view: the Kowloon City incident came about partly because the county magistrate of Po On (寶安縣長) came to Kowloon City to inspect it. The character 寶 is blurred here, but it is clear in the next column. | "九龍城事件之發生，半由於寶安縣長到九龍城視察" (the Kowloon City incident came about partly because the Po On county magistrate came to Kowloon City to inspect) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, third dispatch, col. 7-8 | The note answers that this view is wrong: in law the Po On county magistrate is the officer responsible for governing the Kowloon City area. On 5 Jan 1948 he went to see the refugees near Kowloon City who had been forced to move, and this was the least of his duties. | "寶安縣長在法理上乃負責管理九龍城區域者，彼在一月五日察視九龍城附近被迫遷之難民" (the Po On county magistrate is in law the one responsible for governing the Kowloon City area; on 5 January he inspected the refugees near Kowloon City who had been forced to move) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, fourth dispatch (路透社, Nanking, 6 Feb) | A second Reuters dispatch says that the note of ambassador 鄭天錫 based China's position on the 1898 Peking Convention, compared with the other leases that China signed with other powers in the same year, and quoted the clause of the Convention on the status of Kowloon City. | "查一八九八年北京條約其中所規定九龍城地位者" (looking at the 1898 Peking Convention, the part of it that defines the status of Kowloon City) |
+| 第一張第一頁 (front page, archive.org leaf n0), lead article 「我致英政府照會內容發表」, top right, fifth dispatch (美聯社, Canton, 6 Feb) | An Associated Press (美聯社) dispatch from Canton says that the Secretary-General of the Kuomintang, 吳鐵城, told the press that he expected the Kowloon incident to be settled peacefully with Britain. | "預料九龍事件可與英國和平解決" (expects that the Kowloon incident can be settled peacefully with Britain) |
+
+- **Leads:**
+  - The full text of China's note of 24 Jan 1948 to the British Foreign Office on Kowloon City, handed in London by ambassador 鄭天錫 (published by the Foreign Ministry in Nanking on 6 Feb 1948; summarised in Wah Kiu Yat Po, 7 Feb 1948, p. 1).
+  - The British note to China of January 1948 that said the Hong Kong government had exercised jurisdiction in Kowloon City without a break since 1899 (quoted in the United Press dispatch, Wah Kiu Yat Po, 7 Feb 1948, p. 1).
+  - Kung Sheung Daily News (香港工商日報), 7 Feb 1948 (archive.org NPKS19480207): the parallel report 「重申九龍城治權」 (named in plan.json, not opened).
 ### lead-l1411: 越華報 1948-07-01, 第二版: 「省參大會通過重要議案續誌 請香港履行緝私協定 及取締匿跡煽亂匪徒」 (中央社訊)
 
-- **Creator:** Yuet Wah Po (越華報), Guangzhou; Central News Agency (中央社)
-- **Date:** 1948-07-01
-- **Kind:** press
-- **Class:** primary (A daily paper of the time that prints the motions and resolutions of the Kwangtung Provincial Assembly (廣東省參議會) session of June-July 1948.)
-- **Value:** low
-- **Language:** zh
-- **Access:** open
-- **Licence:** No rights statement seen on the archive.org item (metadata gives only title, date, description and subjects).
-- **Link:** https://archive.org/details/yuehuabao-1948.07.01/page/n1
-- **Other links:** https://archive.org/details/yuehuabao-1948.07.02/page/n1, https://archive.org/details/NPKS19480702
-- **Proof that it exists:** Masthead 越華報, 中華民國三十七年七月一日, 第二版; headline 「省參大會通過重要議案續誌」; motion text 「…在九龍城設自治警察機構，以資管理案」
-- **What it gives (resolver's note, not checked):** The resolution of the Kwangtung Provincial Assembly, session of June-July 1948, on Kowloon City: a motion to have the county set up a self-government police body in Kowloon City, passed 'as the review opinion'; also the motions asking Hong Kong to keep the anti-smuggling agreement and to stop sheltering 'bandits'. 1948 sovereignty politics, not daily life.
-- **Lead:** L1411 (cited by lead-l0483, hk-english-press-1899-1994)
-- **Notes:** Read from the page image; OCR is useless. The reading of the councillors' names and of 保安 (for 寶安) needs a check at full size. The 2 Jul issue (leaf n1) has the closing report.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Yuet Wah Po (越華報), Canton, 〈省參大會通過重要議案續誌 請香港履行緝私協定 及取締匿跡煽亂匪徒〉 (中央社訊), 1 Jul 1948 (中華民國卅七年七月一日), 第二版 (archive.org leaf n1), https://archive.org/details/yuehuabao-1948.07.01/page/n1
+- **Class:** primary (A Canton newspaper report of the time (a Central News Agency item) on the motions passed by the Kwangtung Provincial Assembly on 30 June 1948. The motions are official Chinese provincial records, thus the folder china-official-records-1933-1987 fits. 1948 sovereignty politics, not daily life.)
+- **Date of the record:** 1948-07-01 (the issue); the session 1948-06-30 (INFERRED: the numeral is under a stain)
+- **Files:**
+  - `lead-l1411-n1-42080e43.jpg` (in `local/`, not in git): Full-size page image of leaf n1 (第二版), with the article on the right side (about 5.4 MB); https://archive.org/download/yuehuabao-1948.07.01/page/n1.jpg; 5405607 bytes; SHA-256 `f12ca54228f421b5b4288f2d0fa917288ba14029abb13c7a7410e0ba54275d5e`; licence: No rights or licence field in the archive.org metadata (collections yuehuabao-archive, eastasia-periodicals, newspapers); copyright status of the newspaper not stated (https://archive.org/details/yuehuabao-1948.07.01)
+  - `lead-l1411-1948.07.01-83df474a.pdf` (in `local/`, not in git): Whole issue, image PDF (17.8 MB); https://archive.org/download/yuehuabao-1948.07.01/1948.07.01.pdf; 17763051 bytes; SHA-256 `66485454631d3a7f91dbc1790240761623ded98896b219dec21a6487be24a0d1`; licence: No rights or licence field in the archive.org metadata (collections yuehuabao-archive, eastasia-periodicals, newspapers); copyright status of the newspaper not stated (https://archive.org/details/yuehuabao-1948.07.01)
 
+| Page | Fact | Words in the source |
+|---|---|---|
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, headline | The headline says that the report on the important motions passed by the Provincial Assembly continues: it asks Hong Kong to keep the anti-smuggling agreement and to suppress the bandits who hide there and stir up revolt. | "省參大會通過重要議案續誌 請香港履行緝私協定 及取締匿跡煽亂匪徒" (Provincial Assembly passes important motions, report continued: Hong Kong asked to carry out the anti-smuggling agreement and to suppress hidden bandits who incite revolt) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, col. 1-3 | INFERRED: The Central News Agency (中央社) report says that the fourth session of the Kwangtung Provincial Assembly passed these motions at its meeting of 30 June 1948. INFERRED: a stain covers the numeral of the day; the front-page report on the same page says the Assembly passed motions 'yesterday' (昨), which is 30 June. | "省參會四次大會卅日，通過要案如次" (the fourth session of the Provincial Assembly on the 30th passed the following important motions) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motion 1 | INFERRED: Motion 1, from the Vice-Speaker 陳 (given name read as 述經; INFERRED, two characters are blurred), asked the government to press the Hong Kong government to carry out the China-Hong Kong anti-smuggling agreement. | "請政府促令港政府，履行中港緝私協定" (asks the government to urge the Hong Kong government to carry out the China-Hong Kong anti-smuggling agreement) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motion 1 | Motion 1 also asked the government to negotiate for the suppression of all bandits who disturb order, hide in Hong Kong and stir up revolt. | "交涉取締一切擾亂秩序匪徒匿跡香港，煽動叛亂" (negotiate the suppression of all bandits who disturb order, hide in Hong Kong and incite revolt) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motion 1 | The Assembly passed motion 1 as the review group proposed. | "決議：照審查小組意見通過" (resolved: passed according to the opinion of the review group) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motion 4 | Motion 4, from councillor 李日光 and others, asked the government to order the county government of Po On to set up a self-government police body in Kowloon City to manage it. The paper prints the county as 保安縣, not the usual 寶安縣: the characters are clear at full size. | "請政府令飭保安縣政府在九龍城設自治警察機構，以資管理案" (motion asking the government to order the 保安 county government to set up a self-government police organisation in Kowloon City, for its management) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motion 4 | The Assembly passed motion 4 as the review opinion proposed. The report gives no detail of the police body, its size or its cost. | "決議：審查意見通過" (resolved: the review opinion passed) |
+| 第二版 (archive.org leaf n1), article 「省參大會通過重要議案續誌」 (中央社訊), right side, motions 2-3 | The other motions in the report are not about Kowloon City: relief bodies in each county, land reform ('land to the tiller', 耕者有田) and the campaign against the Communists (戡亂). | "實行「耕者有田」政策案" (motion to carry out the policy of 'land to the tiller') |
+
+- **Leads:**
+  - The Kwangtung Provincial Assembly (廣東省參議會), fourth session, 1948: the record of the motion of councillor 李日光 and others for a self-government police body in Kowloon City (passed 30 June 1948; reported in 越華報, 1 Jul 1948, 第二版). The official proceedings of the session are not in the repo.
+  - 越華報, 2 Jul 1948, 第二版 (archive.org yuehuabao-1948.07.02, leaf n1): the closing report of the session, 「省參大會昨閉幕 通過議案共二百餘宗」, not read in full.
+  - The China-Hong Kong anti-smuggling agreement (中港緝私協定) of 1948 that motion 1 names.
 ### lead-l1460: A Comment On The Statement Of The CPUSA (Renmin Ribao editorial, March 8, 1963)
 
-- **Creator:** People's Daily (人民日報) editorial department; English transcription by the Maoist Documentation Project, marxists.org
-- **Date:** 1963-03-08
-- **Kind:** press
-- **Class:** primary (An official PRC party-paper editorial of the time; it states the PRC position on Hong Kong, Kowloon and the 1898 Convention.)
-- **Value:** low
-- **Language:** en
-- **Access:** open
-- **Licence:** No licence statement on the page; credits 'Transcription by the Maoist Documentation Project' and 'HTML revised 2005, 2013 by Marxists.org'.
-- **Link:** https://www.marxists.org/subject/china/documents/polemic/cpusa.htm
-- **Proof that it exists:** Page title 'A Comment On The Statement Of The CPUSA'; 'SOURCE: Renmin Ribao, Editorial, March 8, 1963'
-- **What it gives (resolver's note, not checked):** The PRC position of March 1963 that Hong Kong, Kowloon and Macao are questions of unequal treaties (the 1898 Convention for the Extension of Hongkong among them), to be settled by negotiation when conditions are ripe; the background of the 1963 halt of the City clearance. It does not name the Walled City.
-- **Lead:** L1460 (cited by lead-l1163, us-government-records-1948-1994)
-- **Notes:** English translation of the time (Peking Review / Foreign Languages Press text, INFERRED); a reader can add the Chinese original from 人民日報 of 8 Mar 1963.
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** People's Daily (人民日報) editorial, 'A Comment On The Statement Of The CPUSA', 8 Mar 1963 (English text; transcription by the Maoist Documentation Project, HTML revised 2005, 2013 by Marxists.org), https://www.marxists.org/subject/china/documents/polemic/cpusa.htm
+- **Class:** primary (An official Chinese Communist Party statement of the time (a People's Daily editorial of 8 Mar 1963), in an English translation. The page does not name the translator; the translation is INFERRED to be the official one of the time (Peking Review / Foreign Languages Press). It is a PRC policy text, thus china-official-records-1933-1987 fits. It does not name the Walled City; it states the PRC position on 'Hongkong, Kowloon and Macao' a few weeks after the PRC protest of January 1963 on the clearance of the City.)
+- **Date of the record:** 1963-03-08
+- **Files:**
+  - `lead-l1460-cpusa.htm-8ce6faa3.html` (in `local/`, not in git): HTML of the page (the English text of the editorial, about 33 KB); https://www.marxists.org/subject/china/documents/polemic/cpusa.htm; 33169 bytes; SHA-256 `71bb000db23ea9f96b5dd77b966634e8bc83a406bec9bc3ecf7be36b168bc2d5`; licence: No licence statement on the page; it credits 'Transcription by the Maoist Documentation Project' and 'HTML revised 2005, 2013 by Marxists.org' (https://www.marxists.org/subject/china/documents/polemic/cpusa.htm)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial answers a statement of the Communist Party of the USA of 9 Jan 1963, which said that China did not follow in Taiwan, Hong Kong and Macao the adventurous policy that it urged on others. | “correctly, not following the adventurous policy in Taiwan, Hongkong and Macao that they advocate for others. Why this double standard approach?” |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial lists the 'unequal treaties' forced on old China; the Convention for the Extension of Hongkong of 1898 is one of them, beside the treaties of Nanking (1842) and Peking (1860). | "the Convention for the Extension of Hongkong of 1898" |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial says that by such treaties some powers occupied Hong Kong and leased Kowloon by force. | "some occupied Hongkong and forcibly leased Kowloon" |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial says that when the People's Republic was founded, its government said that it would examine the treaties of earlier Chinese governments and recognize, abrogate, revise or renegotiate each of them. | "would recognize, abrogate, revise or renegotiate them according to their respective contents" |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial says that China holds that the outstanding issues left from the past are to be settled peacefully by negotiation when conditions are ripe, and that until then the status quo stays. | "when conditions are ripe, they should be settled peacefully through negotiations and that, pending a settlement, the status quo should be maintained" |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial puts the questions of Hong Kong, Kowloon and Macao in this class of issues. It does not name the Walled City. | "Within this category are the questions of Hongkong, Kowloon and Macao" |
+| marxists.org transcription, paragraph on the CPUSA statement and the history of the unequal treaties (about 2/3 down the page) | The editorial says that China has no need to prove its courage against imperialism by a show of force over Hong Kong and Macao. | "there is no need for the Chinese people to prove their courage and staunchness in combating imperialism by making a show of force on the questions of Hongkong and Macao" |
+
+- **Leads:**
+  - People's Daily (人民日報), 8 Mar 1963: the Chinese original of this editorial (its Chinese title not checked).
+  - Communist Party of the United States of America, 'On the Ideological Position of the Communist Party of China', New York, 9 Jan 1963 (the statement that the editorial answers; note [*] of the page).

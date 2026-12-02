@@ -206,3 +206,66 @@ See the leads under each item in the primary folder.
 | NPKS19620918 leaf n4 (printed 第五頁), feature 九龍城砦內工廠 限下月中前登記 (本報特稿), lower middle, tier 2 | The residents said that about 1953 striptease shows flourished in the City and drew many people from Hong Kong and Kowloon. The police only closed the paths outside the City to stop the audience from coming in, and took no action against the shows inside. | "一九五三年間，城砦內風靡一時之脫衣艷舞如雨後春筍，吸引了不少港九居民" (Around 1953 the striptease shows that were all the rage in the City sprang up like bamboo shoots after rain, drawing many Hong Kong and Kowloon residents) |
 | NPKS19620918 leaf n4 (printed 第五頁), feature 九龍城砦內工廠 限下月中前登記 (本報特稿), lower middle, tier 3 | The article says that after 1949 the City lost contact with the Republic of China Government and had no residents' body for public affairs. For a time lawless people moved in because of its special status. | "九龍城砦與中華民國政府即已失去聯絡，城砦內亦無居民辦理公務之機構" (Kowloon Walled City lost contact with the Republic of China Government, and there was no body of residents in the City to handle public affairs) |
 | NPKS19620918 leaf n4 (printed 第五頁), feature 九龍城砦內工廠 限下月中前登記 (本報特稿), lower middle, tier 3 | The article says the City was once a 'three-no-control' (三不管) area and a paradise for drug sellers and users, which decent people did not dare to enter. After police squads raided it often, the criminals moved elsewhere and things began to improve. | "九龍城砦曾一度成為「三不管」地區，是販毒吸毒者的樂園" (Kowloon Walled City once became a 'three-no-control' area, a paradise for drug sellers and drug users) |
+
+### lead-l1289-2: 東頭村工業東區昨拆屋 龍城路後街民房亦被拆 居民認爲屬城砦區 一度堅決拒絕遷出 終被警察督工拆除 (with 反拆會決支持房屋被拆居民; 聲言要拚命)
+
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** 香港工商日報 (Kung Sheung Daily News), Hong Kong, Saturday 9 February 1963, 第五頁: 本報訊 「東頭村工業東區昨拆屋 龍城路後街民房亦被拆 居民認爲屬城砦區 一度堅決拒絕遷出 終被警察督工拆除 居民反拆會昨夜星夜召開緊急會議應付」, with 「住客持刀登屋頂 聲言要拚命」, 「反拆會決支持房屋被拆居民 今晨繼續送給飯菜茶水」 and photo captions. Scan: archive.org item NPKS19630209, leaf n4, https://archive.org/details/NPKS19630209/page/n4
+- **Class:** primary (A newspaper report (本報訊) of the day after the demolitions of 8 Feb 1963, with press photos taken at the site. Only the remark that the houses stand on the Qing moat is background history.)
+- **Date of the record:** 1963-02-09 (the events: 8 Feb 1963)
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md`](../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| 香港工商日報 1963-02-09, 第五頁 (archive.org leaf n4), top right, main report, column 3 | The report says that the houses on the back street of Lung Shing Road stood on the moat (護城河) left from the Qing dynasty. | "龍城路後街的民房，是建在滿清時代留下的護城河上" (the homes on the back street of Lung Shing Road are built on the moat left from the Qing period) |
+
+### lead-l1382: 外交辦事處發表聲明 拆屋事件將由中英政府求取合理解決 昨日鄉民集會城內空氣緊張 (with 城內外滿佈警探 造成嚴重局面 貼出標語被人撕毀 鄉民代表被警傳訊; 警方傳訊鄉民代表經過; 居民聯合會組織經過)
+
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** 香港工商日報 (Kung Sheung Daily News), Hong Kong, Sunday 7 December 1947, 第五頁: 本報專訊 「拆屋事件 外交辦事處發表聲明 將由中英政府求取合理解決 昨日鄉民集會城內空氣緊張」, with 「城內外滿佈警探 造成嚴重局面 貼出標語被人撕毀 鄉民代表被警傳訊」, 「警方傳訊鄉民代表經過」, 「代表報告事件經過」, 「居民聯合會組織經過」 and a photo caption. Scan: archive.org item NPKS19471207, leaf n3, https://archive.org/details/NPKS19471207/page/n3
+- **Class:** primary (A newspaper report of the day after the residents' press reception of 6 Dec 1947, with the texts of the statements of the time and photos taken at the meeting. The residents' quotation of the 1898 Convention is background history (kind secondary).)
+- **Date of the record:** 1947-12-07 (the events: 27 Nov to 6 Dec 1947)
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md`](../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| 香港工商日報 1947-12-07, 第五頁 (archive.org leaf n3), upper left and middle, section 「代表報告事件經過」 (the residents' written report), columns 1-17 | INFERRED: The residents' report quoted the Convention of June 1898 (中英展拓香港界址專條): Chinese officials could stay in the City and do their work, a jetty near Kowloon City was kept for Chinese ships, and residents of the extended area must not be forced to move or lose their property. | "所有九龍城內駐紮之中國官員，仍可在城內各司其事" (all the Chinese officials stationed inside Kowloon City may still do their duties in the City) |
+
+### lead-l1390: 葉公超表示：我注意九龍城案 郭德華將與港府商談 (with 九龍城居民今日全體休業靜觀拆屋)
+
+- **Status:** Read on 2026-12-01; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** 華僑日報 (Wah Kiu Yat Po), Hong Kong, Thursday 11 December 1947, 第一張第四頁: 「葉公超表示：我注意九龍城案 郭德華將與港府商談 九龍城居民今日全體休業靜觀拆屋」 (中央社南京十日電 and 特訊), with 「立委力爭」, 「西人調查」, 「歷次交涉」 and 「今日應付」. Scan: archive.org item NPWK19471211, leaf n3, https://archive.org/details/NPWK19471211/page/n3
+- **Class:** primary (A Hong Kong newspaper report of the time: a news agency dispatch of 10 Dec 1947 and the paper's own reports of 9 and 10 Dec. The residents' account of the past (1920-1941) is background history (kind secondary). The repo keeps Chinese official statements of 1947 in china-official-records-1933-1987, but this is a press report with residents' news, so hk-chinese-press-1947-1984 fits.)
+- **Date of the record:** 1947-12-11 (the events: 9 and 10 Dec 1947)
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md`](../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| 華僑日報 1947-12-11, 第一張第四頁 (archive.org leaf n3), lower middle, section 「歷次交涉」 | INFERRED: He said that the City had been governed from the Jiaqing (嘉慶) reign of the Qing, nearly 150 years before, and that the Republic had seen many attempts at forced removal. | "城設治遠在淸季嘉慶年間，迄今垂百五十年" (the City was set up as a seat of government in the Jiaqing reign of the Qing, nearly 150 years ago) |
+| 華僑日報 1947-12-11, 第一張第四頁 (archive.org leaf n3), lower middle, section 「歷次交涉」 | INFERRED: He said that in 1920 (民國九年), when 伍廷芳 was Foreign Minister, the Hong Kong government gave City residents two years to leave, but China won the negotiation and the matter dropped. From 1922 to 1924, under Special Commissioner 朱兆莘, Hong Kong again ordered removal and again gave up after negotiation. | "民國九年伍廷芳氏任外長時，港府曾以兩年期限令城內居民全部遷離" (in the ninth year of the Republic, when 伍廷芳 was Foreign Minister, the Hong Kong government gave a two-year limit for all residents inside the City to leave) |
+| 華僑日報 1947-12-11, 第一張第四頁 (archive.org leaf n3), lower middle, section 「今日應付」 | INFERRED: He said that the Hong Kong government again ordered removal fifteen days before the Pacific War began in 1941. China was then at war with Japan and could do little before Hong Kong fell. | "迨至一九四一年太平洋戰爭發生前十五日，港府再令遷拆" (it went on until fifteen days before the Pacific War broke out in 1941, when the Hong Kong government again ordered removal and demolition) |
+
+### lead-l1285: 城砦昨寧靜 反拆會發表聲明決不搬遷 下月八日爲首批拆遷限期; 中共抗議城砦拆遷 主要目的志在宣傳 另一作用是向港府施壓力 迫使協助防止游擊隊活動 台北表示城砦事件是舊爭執重演; with a sketch map of the City (九龍城砦略圖)
+
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Kung Sheung Daily News (香港工商日報), 「城砦昨寧靜 反拆會發表聲明決不搬遷 下月八日爲首批拆遷限期」, with 「對中共有深切認識之專家觀察 中共抗議城砦拆遷 主要目的志在宣傳 另一作用是向港府施壓力 迫使協助防止游擊隊活動 台北表示城砦事件是舊爭執重演」 and the sketch map 「九龍城砦概圖」, 19 January 1963, 第四頁, archive.org item NPKS19630119, leaf n3, https://archive.org/details/NPKS19630119/page/n3
+- **Class:** primary (A news report of the time (19 January 1963) on the events of 18 January 1963, with a sketch map drawn for the paper. Primary tree.)
+- **Date of the record:** 1963-01-19 (reports the events of 18 January 1963)
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md`](../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| NPKS19630119, leaf n3 (第四頁), top centre, 「城砦昨寧靜」 | The Government had made the City one of the areas of the Tung Tau (東頭) resettlement scheme. On 19 March 1962 the Resettlement Department served clearance and resettlement notices on the residents of the City. | "在去年三月十九日，即由徙置事務處向九龍城砦居民發出拆遷徙置通告" (On 19 March last year the Resettlement Department issued clearance and resettlement notices to the residents of Kowloon Walled City.) |
+| NPKS19630119, leaf n3 (第四頁), top centre, 「城砦昨寧靜」 | The residents, both those served and those not served, then formed the joint committee against demolition. It held several press conferences, saying the residents had lived there for generations and had kept the one piece of Chinese land overseas. | "申訴當地居民歷代世居，將中國海外僅有的一塊土地保存下來" (Pleading that the residents had lived there for generations and preserved the only piece of Chinese land overseas.) |
+
+### lead-l1303: 社論：論九龍城砦的新問題——由中共向英國抗議拆遷一事說起
+
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** Kung Sheung Daily News (香港工商日報), 社論 (editorial), 「論九龍城砦的新問題——由中共向英國抗議拆遷一事說起」, 19 January 1963, 第二頁, archive.org item NPKS19630119, leaf n1, https://archive.org/details/NPKS19630119/page/n1
+- **Class:** primary (An editorial of the time (19 January 1963): the opinion of an anti-Communist Hong Kong paper on the City and the clearance dispute. Primary tree as a record of contemporary opinion; its statements on the City's past (1948) are background.)
+- **Date of the record:** 1963-01-19
+- **Note:** The secondary part of the item of the same id in [`../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md`](../../primary-sources/hk-chinese-press-1947-1984/SOURCE.md).
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| NPKS19630119, leaf n1 (第二頁), top left, 社論 | The editorial recalls that in 1948 the residents' opposition to a clearance led to bloodshed, an anti-British movement in China and the sacking of the British consulate on Shamian (沙面), Canton. | "當年城砦居民就因反對拆遷而發生血案，更因此而激起中國人民的反英風潮，導致搗毀廣州沙面英領館事件" (That year the City residents' opposition to clearance led to a bloody incident, which stirred an anti-British wave among the Chinese people and led to the wrecking of the British consulate at Shamian, Canton.) |

@@ -608,7 +608,7 @@ testimony given later: tag its facts "retrospective (year)".
 
 ## More items: the leads of the reading of 2026-11 (catalogued, not read)
 
-- **Status:** read: 26 of 26 items read by the reading of the source search of 2026-11.
+- **Status:** read: 27 of 27 items read by the reading of the source search of 2026-11.
   A checker checked a sample of the facts. Each fact gives its page and a short exact quote.
 
 ### lead-l0474: China Mail 1948-01-14 (p. 2: 'Frivolous Legal Submission' / 'Kowloon City Men Sentenced', continued p. 12; front page: Walled City visit and relief)
@@ -1261,17 +1261,19 @@ testimony given later: tag its facts "retrospective (year)".
 
 ### lead-l1236: CHINA TO PAY FOR CANTON (Nanking, Jan. 27)
 
-- **Creator:** The China Mail (Hong Kong), wire report
-- **Date:** 1948-01-28
-- **Kind:** press
-- **Class:** primary (A newspaper wire report of the time on the Chinese answer of January 1948.)
-- **Value:** low
-- **Language:** en
-- **Access:** open
-- **Licence:** No licence stated (archive.org china-mail collection).
-- **Link:** https://archive.org/details/NPCM19480128/page/n0
-- **Other links:** https://archive.org/details/NPCM19480128
-- **Proof that it exists:** Front page of the China Mail, No. 33882, Wednesday January 28, 1948: right column 'CHINA TO PAY FOR CANTON. Nanking, Jan. 27. The British Embassy spokesman said today that the Chinese Government had informed the Ambassador, Sir Ralph Stevenson, of its agreement to pay compensation for British losses in Canton'
-- **What it gives (resolver's note, not checked):** China's answer of late Jan 1948: it would pay for the British losses at Canton (Shamian, 16 Jan 1948), no progress on the Kowloon eviction talks, and the Ambassador sent China's demand for compensation for the evicted squatters of the City to London.
-- **Lead:** L1236 (cited by lead-l0851-3, world-press-1899-1995)
-- **Notes:** Short item (one column). Earlier history (1948).
+- **Status:** Read on 2026-12-02; a checker checked a sample of the facts on 2026-12-02.
+- **Citation:** The China Mail (Hong Kong), 'CHINA TO PAY FOR CANTON', Nanking, Jan. 27, United Press, 28 January 1948, front page, archive.org item NPCM19480128, leaf n0, https://archive.org/details/NPCM19480128/page/n0
+- **Class:** primary (A wire report of the time (Nanking, 27 January 1948). Primary tree. Earlier history of the City (1948).)
+- **Date of the record:** 1948-01-28 (reports a statement of 27 January 1948)
+- **Files:**
+  - `lead-l1236-n0-43ef3ad0.jpg` (in `local/`, not in git): Page image of leaf n0 (front page) of The China Mail, 28 January 1948, with the item (JPEG from the archive.org page service); https://archive.org/download/NPCM19480128/page/n0.jpg; 3968159 bytes; SHA-256 `fa0a6c39641fe71aa51ec0b6e51860283d5ab5867a44b6eff6bdf9d468e02773`; licence: No rights statement or licence in the archive.org item metadata; copyright of The China Mail (https://archive.org/metadata/NPCM19480128)
+
+| Page | Fact | Words in the source |
+|---|---|---|
+| NPCM19480128, leaf n0 (front page), right-hand column, 'CHINA TO PAY FOR CANTON' | On 27 January 1948 a British Embassy spokesman in Nanking said the Chinese Government had agreed to pay for British losses in Canton under international law. | "agreement to pay compensation for British losses in Canton according to generally accepted principles of international law" |
+| NPCM19480128, leaf n0 (front page), right-hand column, 'CHINA TO PAY FOR CANTON' | The spokesman said there was no progress in the talks on the Kowloon eviction issue. | "there was no progress in the talks on the Kowloon eviction issue" |
+| NPCM19480128, leaf n0 (front page), right-hand column, 'CHINA TO PAY FOR CANTON' | The Ambassador, Sir Ralph Stevenson, had sent to London China's demand for compensation for the evicted Chinese squatters of Kowloon City. | "The British Ambassador had referred China's demand for compensation for the evicted Chinese squatters of Kowloon City to London." |
+| NPCM19480128, leaf n0 (front page), right-hand column, 'CHINA TO PAY FOR CANTON' | The Washington Evening Star wrote that the aim of the anti-British demonstrations in Canton, Shanghai and elsewhere was to raise the recovery of Hong Kong, and blamed ultra-nationalists and Communists. | "the "aim is obviously to raise the whole issue of the recovery of Hong Kong" |
+
+- **Leads:**
+  - China's demand for compensation for the evicted squatters of Kowloon City, referred by Sir Ralph Stevenson to London in January 1948: Foreign Office files at The National Archives (FO 371, China, 1948), not identified.
