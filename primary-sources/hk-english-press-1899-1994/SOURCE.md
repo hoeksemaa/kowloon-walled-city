@@ -1258,3 +1258,20 @@ testimony given later: tag its facts "retrospective (year)".
   - Hongkong General Chamber of Commerce, letters of 1898 to the Secretary of State for Foreign Affairs and to the Hongkong Government on the Kowloon City clause of the Convention of 9 June 1898 (named in this letter, China Mail 14 Sept 1898, p. 3).
   - The Times (London), 1898: text of the Convention of Peking of 9 June 1898 (named in this letter).
   - China Mail 2 and 8 Sept 1898, 14 Oct 1898 and Hongkong Daily Press 15 Oct 1898 (alt_urls of this item, not opened): can hold more of the Chamber's petition.
+
+### lead-l1236: CHINA TO PAY FOR CANTON (Nanking, Jan. 27)
+
+- **Creator:** The China Mail (Hong Kong), wire report
+- **Date:** 1948-01-28
+- **Kind:** press
+- **Class:** primary (A newspaper wire report of the time on the Chinese answer of January 1948.)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPCM19480128/page/n0
+- **Other links:** https://archive.org/details/NPCM19480128
+- **Proof that it exists:** Front page of the China Mail, No. 33882, Wednesday January 28, 1948: right column 'CHINA TO PAY FOR CANTON. Nanking, Jan. 27. The British Embassy spokesman said today that the Chinese Government had informed the Ambassador, Sir Ralph Stevenson, of its agreement to pay compensation for British losses in Canton'
+- **What it gives (resolver's note, not checked):** China's answer of late Jan 1948: it would pay for the British losses at Canton (Shamian, 16 Jan 1948), no progress on the Kowloon eviction talks, and the Ambassador sent China's demand for compensation for the evicted squatters of the City to London.
+- **Lead:** L1236 (cited by lead-l0851-3, world-press-1899-1995)
+- **Notes:** Short item (one column). Earlier history (1948).

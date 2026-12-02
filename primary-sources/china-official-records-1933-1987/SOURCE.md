@@ -1510,3 +1510,87 @@ testimony given later: tag its facts "retrospective (year)".
   - 越華報, an issue after 16 Jan 1948 (probably 18 or 19 Jan): the continuation (續) of 「由九龍城歸來 省參會慰問團報告調查經過」, with the rest of the delegation's findings after section (甲); archive.org items yuehuabao-1948.01.18 and later
   - The report of the Guangdong Provincial Assembly delegation to Kowloon City (廣東省參議會九龍城居民慰問團報告書), Jan 1948, in the records of the 廣東省參議會
   - 越華報 1948-01-16 p. 2: 「省參會決電中央 向英强硬抗議」 and 「港府顧問飛京」 (not read in full)
+
+### lead-l1323: Status Of Kowloon City Defined
+
+- **Creator:** Hong Kong Sunday Herald
+- **Date:** 1946-09-15
+- **Kind:** press
+- **Class:** primary (The English text of the Hong Kong Government statement of 14 Sep 1946, printed the next day.)
+- **Value:** medium
+- **Language:** en
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collection china-mail); copyright of the publisher
+- **Link:** https://archive.org/details/NPSH19460915/page/n4
+- **Other links:** https://archive.org/download/NPSH19460915/page/n4.jpg
+- **Proof that it exists:** Item title 'Hong Kong Sunday Herald 1946-09-15'; page 5 (leaf n4), lower middle, headline 'Status Of Kowloon City Defined', first words 'Certain articles which have recently appeared in the Chinese Press indicate that in some quarters there is a misapprehension as to the status of Kowloon City'.
+- **What it gives (resolver's note, not checked):** The English wording of the government's statement of 14 Sep 1946 on the status of Kowloon City, against claims in the Chinese press (the grounds that it gives are not read yet). The English twin of the held Chinese text.
+- **Lead:** L1323 (cited by lead-l0011-2, china-official-records-1933-1987)
+- **Notes:** Same record as candidate lead-l1386 (chunk leads__47): merge the two. The Chinese twin is lead-l0011-2 in the same folder. Do the full check of an archive.org press scan. The same record also gives (lead L1386, Status Of Kowloon City Defined): The English text of the Hong Kong Government statement of 14 Sep 1946: the 1898 Peking Convention, the clause on the Chinese officials in the City, the end of their jurisdiction in 1899 and almost fifty years of British jurisdiction. Lets the repo check the Chinese wording of the held lead-l0011-2.
+
+### lead-l1403: 特派員辦事處聲明 龍城屋權 倘乏業權根據 卽無法律立場 不能邀得我政府保障
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1947-12-25
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the day after the statement of the Chinese Special Commissioner's office (Foreign Affairs) for Kwangtung and Kwangsi.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19471225/page/n3
+- **Other links:** https://archive.org/download/NPWK19471225/page/n3.jpg, https://archive.org/details/NPKS19471225, https://archive.org/details/NPKSE19471226
+- **Proof that it exists:** Item title '華僑日報 1947-12-25'; leaf n3 is 第一張第四頁 (中華民國卅六年十二月廿五日 星期四); upper middle, headline 「龍城屋權」 with 「特派員辦事處聲明」 and 「倘乏業權根據 卽無法律立場 不能邀得我政府保障」.
+- **What it gives (resolver's note, not checked):** The statement of 24 Dec 1947 of the Special Commissioner's office (外交部兩廣特派員辦事處) on the hut dwellers of the old walled Kowloon City: residents who cannot show title (業權) to their land have no legal standing and cannot claim the protection of the Chinese government. Shows the limits of the Chinese support for the squatters before the evictions of January 1948.
+- **Lead:** L1403 (cited by lead-l0471, hk-english-press-1899-1994)
+- **Notes:** The repo keeps the Chinese official statements of 1947-48 printed in the Hong Kong press in china-official-records-1933-1987 (lead-l0038, top-china-8). Twins: 工商日報 25 Dec 1947 and 工商晚報 26 Dec 1947 (not opened). Do the full check of an archive.org press scan.
+
+### lead-l1407: 我致英政府照會內容發表 重申我國在九龍城主權 希望英方接納我要求圓滿解決 (華僑日報, 7 Feb 1948, front page)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
+- **Date:** 1948-02-07
+- **Kind:** press
+- **Class:** primary (A Hong Kong paper of the time that prints the content of the Chinese Government's note to Britain on the City, released at Nanking on 6 Feb 1948.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (as for the other NPWK items in the repo).
+- **Link:** https://archive.org/details/NPWK19480207/page/n0
+- **Other links:** https://archive.org/details/NPKS19480207
+- **Proof that it exists:** Masthead 華僑日報 THE WAH KIU YAT PO, 中華民國卅七年二月七日 星期六; lead headline 「重申我國在九龍城主權」 under 「我致英政府照會內容發表」
+- **What it gives (resolver's note, not checked):** The Chinese text (or a summary) of China's note of February 1948 in reply to the British note of January 1948: China restates its sovereignty and jurisdiction over Kowloon City and asks Britain to accept its demands; 1948 sovereignty dispute, not daily life. 工商日報 of the same day has a parallel report ('重申九龍城治權').
+- **Lead:** L1407 (cited by lead-l0472-2, hk-english-press-1899-1994)
+- **Notes:** Read the page image (OCR of the NPWK items of 1948 is weak). Compare with the English summary in China Mail 7 Feb 1948 (lead-l0472-2).
+
+### lead-l1411: 越華報 1948-07-01, 第二版: 「省參大會通過重要議案續誌 請香港履行緝私協定 及取締匿跡煽亂匪徒」 (中央社訊)
+
+- **Creator:** Yuet Wah Po (越華報), Guangzhou; Central News Agency (中央社)
+- **Date:** 1948-07-01
+- **Kind:** press
+- **Class:** primary (A daily paper of the time that prints the motions and resolutions of the Kwangtung Provincial Assembly (廣東省參議會) session of June-July 1948.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement seen on the archive.org item (metadata gives only title, date, description and subjects).
+- **Link:** https://archive.org/details/yuehuabao-1948.07.01/page/n1
+- **Other links:** https://archive.org/details/yuehuabao-1948.07.02/page/n1, https://archive.org/details/NPKS19480702
+- **Proof that it exists:** Masthead 越華報, 中華民國三十七年七月一日, 第二版; headline 「省參大會通過重要議案續誌」; motion text 「…在九龍城設自治警察機構，以資管理案」
+- **What it gives (resolver's note, not checked):** The resolution of the Kwangtung Provincial Assembly, session of June-July 1948, on Kowloon City: a motion to have the county set up a self-government police body in Kowloon City, passed 'as the review opinion'; also the motions asking Hong Kong to keep the anti-smuggling agreement and to stop sheltering 'bandits'. 1948 sovereignty politics, not daily life.
+- **Lead:** L1411 (cited by lead-l0483, hk-english-press-1899-1994)
+- **Notes:** Read from the page image; OCR is useless. The reading of the councillors' names and of 保安 (for 寶安) needs a check at full size. The 2 Jul issue (leaf n1) has the closing report.
+
+### lead-l1460: A Comment On The Statement Of The CPUSA (Renmin Ribao editorial, March 8, 1963)
+
+- **Creator:** People's Daily (人民日報) editorial department; English transcription by the Maoist Documentation Project, marxists.org
+- **Date:** 1963-03-08
+- **Kind:** press
+- **Class:** primary (An official PRC party-paper editorial of the time; it states the PRC position on Hong Kong, Kowloon and the 1898 Convention.)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** No licence statement on the page; credits 'Transcription by the Maoist Documentation Project' and 'HTML revised 2005, 2013 by Marxists.org'.
+- **Link:** https://www.marxists.org/subject/china/documents/polemic/cpusa.htm
+- **Proof that it exists:** Page title 'A Comment On The Statement Of The CPUSA'; 'SOURCE: Renmin Ribao, Editorial, March 8, 1963'
+- **What it gives (resolver's note, not checked):** The PRC position of March 1963 that Hong Kong, Kowloon and Macao are questions of unequal treaties (the 1898 Convention for the Extension of Hongkong among them), to be settled by negotiation when conditions are ripe; the background of the 1963 halt of the City clearance. It does not name the Walled City.
+- **Lead:** L1460 (cited by lead-l1163, us-government-records-1948-1994)
+- **Notes:** English translation of the time (Peking Review / Foreign Languages Press text, INFERRED); a reader can add the Chinese original from 人民日報 of 8 Mar 1963.

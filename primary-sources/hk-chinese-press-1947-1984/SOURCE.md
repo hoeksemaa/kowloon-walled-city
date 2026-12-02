@@ -4532,3 +4532,511 @@ testimony given later: tag its facts "retrospective (year)".
 
 - **Leads:**
   - 華僑日報 1967-05-20 (archive.org NPWK19670520): the next day of the hearing of 馬蘭, continued on the morning of 19 May 1967 in the second court of the North Kowloon Magistracy (this report says 今日上午十時在第二法庭續訊).
+
+### lead-l1271: 警方拆卸九龍砦城僭建屋 砦城坊衆一度秩序[...] (with 羣聚九龍城警署前; box 婦人與校長 涉嫌打幫辦)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1967-05-05
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the next day on the demolitions of 4 May 1967.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19670505/page/n4
+- **Other links:** https://iiif.archive.org/iiif/NPWK19670505$4/full/full/0/default.jpg
+- **Proof that it exists:** Item title '華僑日報 1967-05-05'; leaf n4 header 「第二張第一頁」 「夏曆丁未年三月廿六日」; article text 「昨中午港府新聞處對九龍城寨拆屋事件發表公佈稱：今晨…到九龍城寨拆一些非法附屬建築物」 and 「警方准彼等以廿元保…今(五)日在北九龍裁判署」.
+- **What it gives (resolver's note, not checked):** The 4 May 1967 demolition of illegal additions in the City by the Resettlement staff and police; the government statement (about eleven structures); the pupils of 新華學校 and the kaifong at Kowloon City Police Station; the arrests and bail, and the charge against a woman and the principal. A third paper's account beside the held 工商日報 (lead-l0188) and 大公報 (lead-l0189) reports.
+- **Lead:** L1271 (cited by lead-l0188, hk-chinese-press-1947-1984)
+- **Notes:** A black blot covers part of the headline and the top columns; the deck lines are only partly legible. Do the full check of an archive.org press scan.
+
+### lead-l1272-1: 東頭村拆卸僭建屋事件 新華校長黃中平 昨晚被警方拘捕
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1967-07-25
+- **Kind:** press
+- **Class:** primary (A newspaper report of the next morning on the arrest of 24 July 1967.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19670725/page/n4
+- **Other links:** https://iiif.archive.org/iiif/NPWK19670725$4/full/full/0/default.jpg
+- **Proof that it exists:** Item title '華僑日報 1967-07-25'; leaf n4, right middle, headline 「東頭村拆卸僭建屋事件 新華校長黃中平 昨晚被警方拘捕」, text 「(特訊)東頭村道新華學校校長黃中平…於昨日下午六時在該校內被警方拘捕」 and 「搜出一一九張煽動性大字報」.
+- **What it gives (resolver's note, not checked):** The arrest of 黃中平, principal of 新華學校 on 東頭村道, at the school at 6 p.m. on 24 July 1967; the search (119 inciting posters, bottles); the background of the 4 May 1967 demolition case and his jumped bail. A second account beside the held 工商日報 report (lead-l0158-2).
+- **Lead:** L1272 (cited by lead-l0188-3, hk-chinese-press-1947-1984)
+- **Notes:** Do the full check of an archive.org press scan.
+
+### lead-l1272-2: 鷹犬非法闖入九龍城寨 劫掠街坊會及新華學校 強行綁架校長黃中平 施暴時英兵直升機出齊 又惡意扯下五星紅旗並將毛主席畫像拋擲地下 (with 城寨居民及新華學校鬥委會聲明 港英暴行嚇不倒人 城寨居民決予反擊)
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1967-07-25
+- **Kind:** press
+- **Class:** primary (A leftist newspaper report of the next morning, with the statement of the City residents and the school's struggle committee.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPTKP19670725/page/n3
+- **Other links:** https://iiif.archive.org/iiif/NPTKP19670725$3/full/full/0/default.jpg
+- **Proof that it exists:** Item title '大公報 1967-07-25'; leaf n3 (header 大公報 一九六七年七月廿五日 星期二), headline 「鷹犬非法闖入九龍城寨 劫掠街坊會及新華學校」 with photo caption 「九龍城街坊福利會內物件遭港英鷹犬搗毀，懸掛的國旗也被扯下」.
+- **What it gives (resolver's note, not checked):** The leftist account of the police entry into the City on 24 July 1967: the search of the 九龍城街坊福利會 office and 新華學校, the arrest of 黃中平, soldiers and helicopters; and the statement of the City residents and the 新華學校 struggle committee with four demands (release, compensation, admission of guilt, guarantee). The other side of the held 工商日報 report.
+- **Lead:** L1272 (cited by lead-l0188-3, hk-chinese-press-1947-1984)
+- **Notes:** Propaganda language of 1967; give the facts as claims of the paper. Do the full check of an archive.org press scan.
+
+### lead-l1280: 九龍砦城「白粉道人」被狙擊斃命 疑與桃色事件有關 四潮籍人被帶返警署訊問
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1958-11-26
+- **Kind:** press
+- **Class:** primary (A newspaper report made the day after the death of 25 Nov 1958.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19581126/page/n4
+- **Other links:** https://iiif.archive.org/iiif/NPKS19581126$4/full/full/0/default.jpg, https://archive.org/details/NPKSE19581126
+- **Proof that it exists:** Item title '香港工商日報 1958-11-26'; leaf n4 (第五頁, 本港新聞), lower centre, headline 「九龍砦城「白粉道人」 被狙擊斃命 疑與桃色事件有關 四潮籍人被帶返警署訊問」 (本報專訊), text naming 龍津道八十號.
+- **What it gives (resolver's note, not checked):** The first report of the fatal beating of the man known as the 'heroin Taoist' (白粉道人) in front of No. 80 Lung Chun Road (龍津道) in the City on 24 Nov 1958, his death in hospital, the love-affair motive and the four Chiu Chow men taken to the police station. The first account of the case that the held 1959 court reports tell.
+- **Lead:** L1280 (cited by lead-l0205, hk-chinese-press-1947-1984)
+- **Notes:** Twin of gap-street-address-search-8 and lead-l0205. 工商晚報 26 Nov 1958 「龍城發生情殺疑案」 is a possible second report, not opened. Do the full check of an archive.org press scan.
+
+### lead-l1287: 城砦東頭居民業主 接獲限期拆遷通知 昨爲此舉行記者招待會
+
+- **Creator:** Ta Kung Pao (大公報)
+- **Date:** 1962-11-24
+- **Kind:** press
+- **Class:** primary (A newspaper report made the day after the press conference of 23 Nov 1962.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPTKP19621124/page/n2
+- **Other links:** https://iiif.archive.org/iiif/NPTKP19621124$2/full/full/0/default.jpg
+- **Proof that it exists:** Item title '大公報 1962-11-24'; leaf n2 (第三版), lower left, vertical headline 「城砦東頭居民業主 接獲限期拆遷通知 昨爲此舉行記者招待會」.
+- **What it gives (resolver's note, not checked):** The press conference of the owners and residents of the City and Tung Tau (東頭) on 23 Nov 1962, after they got demolition notices with a deadline: their names, numbers and demands at the start of the 1962-63 clearance dispute (not read yet).
+- **Lead:** L1287 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Short item in small print; read it on the full-size image. Do the full check of an archive.org press scan.
+
+### lead-l1288: 九龍城砦拆遷事件新發展 三名「反拆會」委員 被邀晤見警務處長
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1962-11-28
+- **Kind:** press
+- **Class:** primary (A newspaper report of the time on the meeting of the anti-demolition committee with the police.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19621128/page/n4
+- **Other links:** https://archive.org/download/NPKS19621128/page/n4.jpg
+- **Proof that it exists:** Item title '香港工商日報 1962-11-28'; leaf n4 (第五頁), top right, headline 「九龍城砦拆遷事件新發展 三名「反拆會」委員 被邀晤見警務處長」.
+- **What it gives (resolver's note, not checked):** The invitation of three members of the City's anti-demolition committee (反拆會) to meet the Commissioner of Police in Nov 1962: probably their names and the course of the dispute before the PRC protest of Jan 1963 (not read yet).
+- **Lead:** L1288 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Do the full check of an archive.org press scan.
+
+### lead-l1289-1: 九龍寨城第一批房屋 督拆甚順利 各戶早領白咭俱已獲得徙置 使用大車爲居民搬家入徙置區
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1963-02-09
+- **Kind:** press
+- **Class:** primary (A newspaper report made the day after the first demolitions of 8 Feb 1963.)
+- **Value:** high
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19630209/page/n4
+- **Other links:** https://archive.org/download/NPWK19630209/page/n4.jpg
+- **Proof that it exists:** Item title '華僑日報 1963-02-09'; leaf n4 (第二張第一頁), top right headline 「九龍寨城第一批房屋 督拆甚順利」 and deck 「使用大車爲居民搬家入徙置區」, with photos.
+- **What it gives (resolver's note, not checked):** The first demolitions of the 1963 clearance (8 Feb 1963): the households had white cards (白咭) and resettlement places, lorries moved them, the Resettlement Department and police oversaw it; photos.
+- **Lead:** L1289 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Corrects the OCR reading 大軍 in lead-l0219 to 大車. Do the full check of an archive.org press scan.
+
+### lead-l1289-2: 東頭村工業東區昨拆屋 龍城路後街民房亦被拆 居民認爲屬城砦區 一度堅決拒絕遷出 終被警察督工拆除 (with 反拆會決支持房屋被拆居民; 聲言要拚命)
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1963-02-09
+- **Kind:** press
+- **Class:** primary (A newspaper report made the day after the demolitions of 8 Feb 1963, with press photos.)
+- **Value:** high
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19630209/page/n4
+- **Other links:** https://archive.org/download/NPKS19630209/page/n4.jpg
+- **Proof that it exists:** Item title '香港工商日報 1963-02-09'; leaf n4 (第五頁), top right headline 「東頭村工業東區昨拆屋 龍城路後街民房亦被拆」; the page has four demolition photos.
+- **What it gives (resolver's note, not checked):** The demolitions of 8 Feb 1963 in the Tung Tau industrial area east and on the back street of Lung Shing Road (龍城路後街), whose residents thought it part of the City; the committee's support with food; a resident with a knife on a roof; photos of the demolition.
+- **Lead:** L1289 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Do the full check of an archive.org press scan.
+
+### lead-l1289-3: 港府發言人聲明 砦城東北例行清除 城內屋宇並無拆卸 將替露宿者解決住居問題 (with 東頭村工業東區一戶人 住屋被拆半毀 抵死不肯離去 終被警員將之強行帶走)
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1963-02-10
+- **Kind:** press
+- **Class:** primary (A newspaper report of a government statement of the time.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19630210/page/n3
+- **Other links:** https://archive.org/download/NPKS19630210/page/n3.jpg
+- **Proof that it exists:** Item title '香港工商日報 1963-02-10'; leaf n3 (第四頁), top right headline 「砦城東北例行清除 城內屋宇並無拆卸」 under 「港府發言人聲明」.
+- **What it gives (resolver's note, not checked):** The government statement of 9 Feb 1963 that the clearance north-east of the City was routine and that no houses inside the City were pulled down, with the plan for those left without homes; one household that refused to leave a half-demolished house.
+- **Lead:** L1289 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Do the full check of an archive.org press scan.
+
+### lead-l1290: 城砦內發生血案 坐蓐婦人遭斬傷 一名男子涉嫌被拘控
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1963-03-22
+- **Kind:** press
+- **Class:** primary (A newspaper crime report of the time.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19630322/page/n5
+- **Other links:** https://archive.org/download/NPKS19630322/page/n5.jpg
+- **Proof that it exists:** Item title '香港工商日報 1963-03-22'; leaf n5 (第六頁), right middle, headline 「城砦內發生血案 坐蓐婦人遭斬傷」 with the line 「一名男子涉嫌被拘控」.
+- **What it gives (resolver's note, not checked):** An attack with a chopper on a woman in her month of confinement after birth, inside the City, March 1963, and the arrest of a man: probably the address and the people (not read yet).
+- **Lead:** L1290 (cited by lead-l0219, hk-chinese-press-1947-1984)
+- **Notes:** Short item. Do the full check of an archive.org press scan.
+
+### lead-l1295: 城砦大火四百災民 分別獲新居或安置
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1975-05-16
+- **Kind:** press
+- **Class:** primary (A newspaper report of the next morning on the Housing Department statement of 15 May 1975.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19750516/page/n5
+- **Other links:** https://archive.org/download/NPKS19750516/page/n5.jpg, https://archive.org/details/NPTKP19750516
+- **Proof that it exists:** Item title '香港工商日報 1975-05-16'; leaf n5 (第六頁), upper middle, headline 「城砦大火四百災民 分別獲新居或安置」.
+- **What it gives (resolver's note, not checked):** The Housing Department statement on the about 400 confirmed victims of the 西頭村 fire of 14 May 1975: public housing in 藍田, 秀茂坪 or 美東村, or rebuilding in the 坪石 resettlement area. A second text of the statement, to check the held 工商晚報 report.
+- **Lead:** L1295 (cited by lead-l0234-3, hk-chinese-press-1947-1984)
+- **Notes:** Twin of lead-l0234-3. Do the full check of an archive.org press scan.
+
+### lead-l1335: 不願搬離家園 城砦坊眾書告各界 呼籲即促請港府收回拆遷成命 (with 保民村再接拆遷令 京士柏提四要求)
+
+- **Creator:** Ta Kung Pao (大公報), Hong Kong
+- **Date:** 1962-03-23
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time, three days after the clearance notices of 19 March 1962.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPTKP19620323/page/n3
+- **Other links:** https://archive.org/download/NPTKP19620323/page/n3.jpg
+- **Proof that it exists:** Item title '大公報 1962-03-23'; leaf n3 is 第一張第四版 (masthead 一九六二年三月廿三日 星期五); middle right, headline 「城砦坊衆書告各界」 with 「不願搬離家園」 and 「呼籲即促請港府收回拆遷成命」, then 「保民村再接拆遷令 京士柏提四要求」.
+- **What it gives (resolver's note, not checked):** The open letter of the City residents (坊眾) to the public against the clearance notices of March 1962, and their appeal to the government to withdraw the order; set beside the clearance notices in other squatter areas (保民村, 京士柏). Fills the gap between the held reports of 21 and 25 March 1962.
+- **Lead:** L1335 (cited by lead-l0004, hk-chinese-press-1947-1984)
+- **Notes:** Do the full check of an archive.org press scan (the repo's rule for old Chinese press scans). Part of the run of lead-l1223-1 to -4.
+
+### lead-l1338: 竹籮抬走一個夾萬 飛型歹徒行刧
+
+- **Creator:** Kung Sheung Evening News (工商晚報)
+- **Date:** 1963-02-06
+- **Kind:** press
+- **Class:** primary (A Hong Kong evening paper's report of the day after the robbery (本報訊).)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKSE19630206/page/n3
+- **Other links:** https://archive.org/download/NPKSE19630206/page/n3.jpg
+- **Proof that it exists:** Item title '工商晚報 1963-02-06'; leaf n3 is 第四頁 (中華民國五十二年二月六日 星期三); bottom middle, headline 「竹籮抬走一個夾萬」 「飛型歹徒行刧」; text begins 「【本報訊】九龍砦城之西城路，發生蒙面賊劫夾萬事件」.
+- **What it gives (resolver's note, not checked):** A robbery in the City on the evening of 5 Feb 1963: masked young robbers (飛型) took a safe in a bamboo basket from the 4/F flat at No. 9 Sai Shing Road (西城路), the home of the owner of a store (士多) on Tai Tseng Street (大井街); the people in the flat, the time and the loss (cash of a few hundred dollars).
+- **Lead:** L1338 (cited by lead-l0019-3, hk-chinese-press-1947-1984)
+- **Notes:** Twin of lead-l0019-3 (大公報, 7 Feb 1963). I read only the first columns on a crop; check the store name and the sums on the full image. Do the full check of an archive.org press scan.
+
+### lead-l1340: 砦城怪告示 要居民明天辦徙置 當局未有此類告示
+
+- **Creator:** Kung Sheung Evening News (工商晚報)
+- **Date:** 1963-05-31
+- **Kind:** press
+- **Class:** primary (A Hong Kong evening paper's report of the time on the notice posted in the City and the government's denial.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKSE19630531/page/n3
+- **Other links:** https://archive.org/download/NPKSE19630531/page/n3.jpg, https://archive.org/details/NPWK19630531
+- **Proof that it exists:** Item title '工商晚報 1963-05-31'; leaf n3 is 第四頁 (中華民國五十二年五月三十一日 星期五); middle of the page, headline 「砦城怪告示」 with 「要居民明天辦徙置」 and 「當局未有此類告示」.
+- **What it gives (resolver's note, not checked):** The unsigned notice posted in the City in late May 1963 that told residents to register for resettlement the next day, and the statement of the authorities that they had issued no such notice. A second account beside the held 大公報 report (lead-l0019-4).
+- **Lead:** L1340 (cited by lead-l0019-4, hk-chinese-press-1947-1984)
+- **Notes:** The 華僑日報 report of the same day (NPWK19630531) is longer by its headline and can be a better twin; I did not find its page. Do the full check of an archive.org press scan.
+
+### lead-l1359: 姜浩然被殺案 初級偵訊終結證據成立 王楚南等轉解高院定讞
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1959-05-16
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper court report of the time, made the day after the end of the preliminary inquiry.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19590516/page/n5
+- **Other links:** https://archive.org/download/NPWK19590516/page/n5.jpg, https://archive.org/details/NPTKP19590516, https://archive.org/details/NPKS19590516
+- **Proof that it exists:** Item title '華僑日報 1959-05-16'; leaf n5 is 第二張第二頁 (本港新聞 2), masthead 中華民國四十八年五月十六日; centre of the page, headline 「姜浩然被殺案」 with 「初級偵訊終結證據成立」 and 「王楚南等轉解高院定讞」.
+- **What it gives (resolver's note, not checked):** The end of the preliminary inquiry of May 1959 into the killing of 姜浩然 at the 南興冰室, No. 80 Lung Chun Road (龍津道), and the committal of 王楚南 and the three other accused to the High Court. Completes the held run of reports (lead-l0205, lead-l0206-1 to -4, gap-street-address-search-8).
+- **Lead:** L1359 (cited by lead-l0206-4, hk-chinese-press-1947-1984)
+- **Notes:** The 大公報 report of the same day (NPTKP19590516, headline list 「城砦命案表證成立」) is a second twin; I did not open it. Do the full check of an archive.org press scan.
+
+### lead-l1382: 外交辦事處發表聲明 拆屋事件將由中英政府求取合理解決 昨日鄉民集會城內空氣緊張 (with 城內外滿佈警探 造成嚴重局面 貼出標語被人撕毀 鄉民代表被警傳訊; 警方傳訊鄉民代表經過; 居民聯合會組織經過)
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1947-12-07
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the day after the residents' meeting of 6 Dec 1947, with photos taken at the meeting.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19471207/page/n3
+- **Other links:** https://archive.org/download/NPKS19471207/page/n3.jpg, https://archive.org/details/NPKSE19471207, https://archive.org/details/NPWK19471207
+- **Proof that it exists:** Item title '香港工商日報 1947-12-07'; leaf n3, printed 第五頁, 中華民國卅六年十二月七日 星期日; top right, headline 「拆屋事件」 with 「外交辦事處發表聲明」 and 「將由中英政府求取合理解決 昨日鄉民集會城內空氣緊張」; next to it 「城內外滿佈警探 造成嚴重局面」 and 「鄉民代表被警傳訊」, and two photos with a 圖片說明.
+- **What it gives (resolver's note, not checked):** The residents' meeting inside the City on 6 Dec 1947 against the eviction notices: the police around and inside the City, posters torn down, the residents' representatives taken to the police, the formation of the residents' association (居民聯合會), the Chinese Foreign Affairs office statement, and photos of the meeting and the representatives.
+- **Lead:** L1382 (cited by lead-l0007, hk-english-press-1899-1994)
+- **Notes:** Twins of the same day, not opened: 工商晚報 NPKSE19471207 and 華僑日報 NPWK19471207. Do the full check of an archive.org press scan.
+
+### lead-l1388: 九龍城治權問題 廣州輿論抨擊英國政策
+
+- **Creator:** Central News Agency (中央社), Canton, 17 Sep 1946, in Kung Sheung Evening News (工商晚報)
+- **Date:** 1946-09-18
+- **Kind:** press
+- **Class:** primary (A news agency dispatch of the time, printed the next day in a Hong Kong evening paper.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKSE19460918/page/n0
+- **Other links:** https://archive.org/download/NPKSE19460918/page/n0.jpg
+- **Proof that it exists:** Item title '工商晚報 1946-09-18'; leaf n0 is 第一頁 (masthead 中華民國卅五年九月十八日 星期三); upper middle, headline 「九龍城治權問題」 with 「廣州輿論抨擊英國政策」; the text begins 【中央社廣州十七日電】.
+- **What it gives (resolver's note, not checked):** The Canton press comment of 17 Sep 1946 on the jurisdiction over Kowloon City and on British colonial policy, as the Central News Agency sent it; the Chinese side of the dispute of September 1946, beside the held government statements.
+- **Lead:** L1388 (cited by lead-l0012-1, hk-english-press-1899-1994)
+- **Notes:** A short item of about 15 columns. The folder dates start in 1947; the held 1946 Chinese reports are in china-official-records-1933-1987 (lead-l0011-2, lead-l0012-2). Do the full check of an archive.org press scan.
+
+### lead-l1390: 葉公超表示：我注意九龍城案 郭德華將與港府商談 (with 九龍城居民今日全體休業靜觀拆屋)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1947-12-11
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the day after the press conference, with a report of the residents' action of the same days.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19471211/page/n3
+- **Other links:** https://archive.org/download/NPWK19471211/page/n3.jpg, https://archive.org/details/NPKS19471211
+- **Proof that it exists:** Item title '華僑日報 1947-12-11'; leaf n3 is 第一張第四頁 (中華民國卅六年十二月十一日 星期四); middle of the page, headline 「葉公超表示：」 「我注意九龍城案」 「郭德華將與港府商談」, and the line 「九龍城居民今日全體休業靜觀拆屋」.
+- **What it gives (resolver's note, not checked):** The Chinese Vice-Minister of Foreign Affairs 葉公超 (George Yeh) on 10 Dec 1947: China watches the Kowloon City case, and the Special Commissioner 郭德華 (T. W. Kwok) will negotiate with the Hong Kong government; and the residents' decision to stop work on 11 Dec 1947, the day the eviction notices ran out.
+- **Lead:** L1390 (cited by lead-l0044-1, hk-english-press-1899-1994)
+- **Notes:** The repo keeps the Chinese official statements of 1947-48 in primary-sources/china-official-records-1933-1987 (for example lead-l0038, 華僑日報 9 Dec 1947); that folder can fit better. Do the full check of an archive.org press scan.
+
+### lead-l1400: 郭德華離港赴穗 龍城居民發聲明 明六點
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1947-12-19
+- **Kind:** press
+- **Class:** primary (A Hong Kong newspaper report of the time with a statement of the Kowloon City residents' association.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (collections china-mail and newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPWK19471219/page/n3
+- **Other links:** https://archive.org/download/NPWK19471219/page/n3.jpg, https://archive.org/details/NPKS19471219, https://archive.org/details/NPWK19471220/page/n3
+- **Proof that it exists:** Item title '華僑日報 1947-12-19'; leaf n3 is 第一張第四頁 (中華民國卅六年十二月十九日 星期五); top left, headlines 「郭德華離港赴穗」 and 「龍城居民發聲明 明六點」.
+- **What it gives (resolver's note, not checked):** The six-point statement of the Kowloon City residents (居民聯合會) after the eviction order of 16 Dec 1947 (INFERRED from the China Mail: the order is void because the City is Chinese territory, and the residents will resist removal), with the departure of the Special Commissioner 郭德華 for Canton.
+- **Lead:** L1400 (cited by lead-l0050-2, hk-english-press-1899-1994)
+- **Notes:** Date to settle: the China Mail gives 19 Dec as the day of the statement; the 華僑日報 printed a statement on the morning of 19 Dec. Twin: 工商日報 19 Dec 1947 (not opened). Do the full check of an archive.org press scan.
+
+### lead-l1409-1: 九龍城砦法治權屬於英國 署理律政司胡頓明確指出 老人街冼貴被謀殺案合議庭還押宣判 (華僑日報, 27 Nov 1959)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
+- **Date:** 1959-11-27
+- **Kind:** press
+- **Class:** primary (A local press report of the Full Court hearing of 26 Nov 1959, the next day.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item; the scan carries a 'Hong Kong Public Libraries' watermark.
+- **Link:** https://archive.org/details/NPWK19591127/page/n5
+- **Other links:** https://archive.org/details/NPWK19591127
+- **Proof that it exists:** Page header 'WAH KIU YAT PO', 本港新聞 2, 一九五九年十一月廿七日 星期五; headline 「九龍城砦法治權屬於英國」 / 「署理律政司胡頓明確指出」
+- **What it gives (resolver's note, not checked):** The Chinese report of the habeas corpus hearing before the Full Court on 26 Nov 1959 in the murder of 冼貴 in Lo Yan Street (老人街): the acting Attorney General's argument that the rule of law in the Walled City belongs to Britain, and the remand of the accused for the ruling.
+- **Lead:** L1409 (cited by lead-l0477, hk-english-press-1899-1994)
+- **Notes:** Read from the page image; OCR is poor. Compare with the China Mail of 26 and 30 Nov 1959 (held).
+
+### lead-l1409-2: 合議庭昨日開庭裁定 對於九龍城砦港庭有司法權 謀殺冼貴案疑犯王漢要求釋放拒絕不准 (華僑日報, 1 Dec 1959; with 合議庭決定書)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報), Hong Kong
+- **Date:** 1959-12-01
+- **Kind:** press
+- **Class:** primary (A local press report of the Full Court ruling of 30 Nov 1959, with (INFERRED from the headline list) the text of the decision.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item.
+- **Link:** https://archive.org/details/NPWK19591201
+- **Other links:** https://archive.org/details/NPKS19591201
+- **Proof that it exists:** archive.org item '華僑日報 1959-12-01'; description (headline list): '合議庭昨日開庭裁定 對於九龍城砦港庭有司法權 謀殺冼貴案疑犯王漢要求釋放拒絕不准 ... 合議庭決定書'. Page not located (leaf n4 checked, not on it).
+- **What it gives (resolver's note, not checked):** The Full Court ruling of 30 Nov 1959 that Hong Kong courts have jurisdiction over the Walled City, the refusal of 王漢's application for release, and (INFERRED) the Chinese text of the court's decision; 工商日報 of the same day has a parallel report.
+- **Lead:** L1409 (cited by lead-l0477, hk-english-press-1899-1994)
+- **Notes:** Find the page among the local-news leaves (n5-n10 likely).
+
+### lead-l1418: 九龍城西頭村今晨大火 毀屋四十 兩男一女被燒傷 焚燒三小時損失十餘萬 (工商晚報, 29 Nov 1966, front page)
+
+- **Creator:** Kung Sheung Evening News (工商晚報), 本報訊
+- **Date:** 1966-11-29
+- **Kind:** press
+- **Class:** primary (A local press report of the same day on the fire.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement on the archive.org item (as for the other NPKSE items in the repo).
+- **Link:** https://archive.org/details/NPKSE19661129/page/n0
+- **Other links:** https://archive.org/details/NPKSE19661129, https://archive.org/details/NPWK19661130
+- **Proof that it exists:** Masthead 工商晚報, 中華民國五十五年十一月廿九日 星期二; front-page headline '九龍城西頭村今晨大火' / '毀屋四十' / '兩男一女被燒傷'
+- **What it gives (resolver's note, not checked):** The place, time and size of the squatter fire of 29 Nov 1966 at Sai Tau Tsuen (西頭村), Nam Kok Road (南角道) end near Carpenter Road (賈炳達道): start 6.25 a.m. in a bean-curd shop at No. 9, burned nearly three hours, nearly 40 houses and shops lost, two men and a woman hurt, loss over HK$100,000. It shows the fire was beside the City, not in it.
+- **Lead:** L1418 (cited by lead-l0399, hk-government-records-1899-1996)
+- **Notes:** Full-text OCR of the item is garbled: read the page image. The photo (top centre) shows the fire scene with a shop sign.
+
+### lead-l1608: 華僑日報 1963-09-03: 香港水務局答允在城砦安裝街喉 (OCR of the headline list)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1963-09-03
+- **Kind:** press
+- **Class:** primary (A newspaper report of the time on the agreement of the Water Supplies Department (水務局) to put street taps (街喉) in the City.)
+- **Value:** medium
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection, Wah Kiu Yat Po scans).
+- **Link:** https://archive.org/details/NPWK19630903
+- **Other links:** https://archive.org/metadata/NPWK19630903
+- **Proof that it exists:** archive.org metadata: title '華僑日報 1963-09-03'; description line '香港水務局答允在城砦安裝街喉'
+- **What it gives (resolver's note, not checked):** The Water Supplies Department's promise of September 1963 to install public street taps in the City, after a request of the kaifong association: the start of the public water supply that the City used until the 1980s.
+- **Lead:** L1608 (cited by lead-l0162-4, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found; the headline sits about 40% into the list (INFERRED: a local-news page of 第二張 or 第三張). Twin report of lead-l0162-4 (大公報).
+
+### lead-l1225-1: 華僑日報 1948-01-13: 徹底拆除木屋木架發生大衝突 龍城民眾流血 (OCR of the headline list: 潽底拆除木屋木架發生大衝突龍城民眾流血)
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1948-01-13
+- **Kind:** press
+- **Class:** primary (A Hong Kong Chinese newspaper report of the day after the clearance clash of 12 Jan 1948.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPWK19480113
+- **Other links:** https://archive.org/details/NPWK19480113/page/n3
+- **Proof that it exists:** archive.org metadata: title '華僑日報 1948-01-13'; description lines '潽底拆除木屋木架發生大衝突龍城民眾流血', '龍城居民代表告急', '王部長要求英方不再派警進入龍城'
+- **What it gives (resolver's note, not checked):** The Hong Kong Chinese account of the police clearance of 12 Jan 1948: the huts and frames pulled down, the clash and the wounded residents, the appeals of the residents' representatives, relief from Macau, and the Foreign Minister's demand that no more police enter the City.
+- **Lead:** L1225 (cited by lead-l0023, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found (INFERRED leaf n3, the local news page; the image server failed on 2026-12-01). The first character of the headline is OCR '潽', INFERRED 徹. Earlier history (1948): low weight.
+
+### lead-l1225-2: 香港工商日報 1948-01-13: 九龍城流血慘案 / 拆屋居民擲石反抗 / 警察開槍 (OCR of the headline list)
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1948-01-13
+- **Kind:** press
+- **Class:** primary (A Hong Kong Chinese newspaper report of the day after the clash.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPKS19480113
+- **Proof that it exists:** archive.org metadata: title '香港工商日報 1948-01-13'; description lines '九龍城傷人事件', '拆屋', '九龍城流血慘案', '拆屋居民擲石反抗', '警察開槍'
+- **What it gives (resolver's note, not checked):** The clash of 12 Jan 1948: residents threw stones against the demolition, the police fired, and residents were hurt.
+- **Lead:** L1225 (cited by lead-l0023, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found. Earlier history (1948).
+
+### lead-l1225-3: 工商晚報 1948-01-12: 九龍城拆屋事件演變至更嚴重階段 / 開鎗放催淚彈發生流血慘劇 (OCR of the headline list)
+
+- **Creator:** Kung Sheung Evening News (工商晚報)
+- **Date:** 1948-01-12
+- **Kind:** press
+- **Class:** primary (An evening-paper report of the same day as the clash.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPKSE19480112
+- **Proof that it exists:** archive.org metadata: title '工商晚報 1948-01-12'; description lines '九龍城拆屋事件演變至更嚴重階段', '開鎗放催淚彈發生流血慘劇'
+- **What it gives (resolver's note, not checked):** The first report, on the afternoon of 12 Jan 1948, of the shooting and tear gas at the clearance in the City.
+- **Lead:** L1225 (cited by lead-l0023, hk-chinese-press-1947-1984)
+- **Notes:** Leaf not found. Earlier history (1948).
+
+### lead-l1231: 華僑日報 1948-01-27: 外特處約晤龍城傷愈居民 / 居民會登記結果 原有大小木屋一三五幢 人口一六二五名 已拆一一六幢 受損失者一四四〇人 損失百萬以上 尚有未登記者
+
+- **Creator:** Wah Kiu Yat Po (華僑日報)
+- **Date:** 1948-01-27
+- **Kind:** press
+- **Class:** primary (A newspaper report of the time that prints the results of the residents' association's own register of January 1948.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPWK19480127/page/n3
+- **Other links:** https://archive.org/details/NPWK19480127
+- **Proof that it exists:** Page image of leaf n3 (華僑日報, 中華民國卅七年一月廿七日, 星期二): headline 「外特處約晤龍城傷愈居民」 with 「居民會登記結果 原有大小木屋一三五幢 人口一六二五名 已拆一一六幢 受損失者一四四〇人 損失百萬以上 尚有未登記者」
+- **What it gives (resolver's note, not checked):** The final count of the residents' association register of Jan 1948: 135 wooden huts, 1,625 people, 116 huts pulled down, 1,440 people with losses, losses above one million (dollars), and some not registered; also the meeting of the Special Commissioner's office with the recovered wounded.
+- **Lead:** L1231 (cited by lead-l0035, hk-chinese-press-1947-1984)
+- **Notes:** Leaf n3, centre of the page, below 「九龍交通進步」. Same page: 「賑龍城同胞捐賑者多」 (relief donations). Earlier history (1948): the best count of the huts and people of the 1947-48 squatter settlement in the City. It also gives a later loss total for lead L1249 (the residents' list of losses of 5 Jan 1948, not found).
+
+### lead-l1241: 九龍城四十八戶 再接迫遷通告 限今日申請換地否則實行督拆 居民聯會昨再發表聲明
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1947-12-30
+- **Kind:** press
+- **Class:** primary (A newspaper report of the time with the statement of the residents' association (九龍城居民聯合會) of 29 Dec 1947.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence stated (archive.org china-mail collection).
+- **Link:** https://archive.org/details/NPKS19471230/page/n4
+- **Other links:** https://archive.org/details/NPKS19471230
+- **Proof that it exists:** Page image of leaf n4 (工商日報, 中華民國卅六年十二月三十日, 星期二, 第五頁): top-right headline 「九龍城四十八戶 再接迫遷通告」, decks 「限今日申請換地否則實行督拆」 and 「居民聯會昨再發表聲明」
+- **What it gives (resolver's note, not checked):** The second removal notices of 29 Dec 1947 to 48 households of the City (apply for exchange land by 30 Dec, or the demolition will be enforced) and the new statement of the residents' association of 29 Dec 1947.
+- **Lead:** L1241 (cited by lead-l0037, china-official-records-1933-1987); also L1240
+- **Notes:** Twin of the 華僑日報 report of the same day (lead-l0037). 工商晚報 30 Dec 1947 (NPKSE19471230) has a shorter follow-up ('居民聯會今日又開會議'), not opened. Earlier history (1947).
+
+### lead-l1285: 城砦昨寧靜 反拆會發表聲明決不搬遷 下月八日爲首批拆遷限期; 中共抗議城砦拆遷 主要目的志在宣傳 另一作用是向港府施壓力 迫使協助防止游擊隊活動 台北表示城砦事件是舊爭執重演; with a sketch map of the City (九龍城砦略圖)
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1963-01-19
+- **Kind:** press
+- **Class:** primary (Newspaper reports of the next day on the City in the 1963 clearance dispute, with a map that the paper drew at the time.)
+- **Value:** high
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19630119/page/n3
+- **Other links:** https://iiif.archive.org/iiif/NPKS19630119$3/full/full/0/default.jpg
+- **Proof that it exists:** Item title '香港工商日報 1963-01-19'; leaf n3 (第四頁), top right 「中共抗議城砦拆遷 主要目的志在宣傳」, top left 「城砦昨寧靜 反拆會發表聲明決不搬遷 下月八日爲首批拆遷限期」, middle right a street map with 東頭村道, 大井街, 老人街, 西城路 and 龍津道.
+- **What it gives (resolver's note, not checked):** The statement of the anti-demolition committee (反拆會) that the residents would never move; the first clearance deadline of 8 Feb 1963; the quiet in the City on 18 Jan 1963; the anti-Communist paper's reading of the PRC protest and the Taipei comment. The sketch map shows the City's streets in Jan 1963 and the clearance area (to check on the full image).
+- **Lead:** L1285 (cited by lead-l0219, hk-chinese-press-1947-1984); also L1303
+- **Notes:** The map is the most useful part: read its caption and labels on the full-size image. Do the full check of an archive.org press scan.
+
+### lead-l1303: 社論：論九龍城砦的新問題——由中共向英國抗議拆遷一事說起
+
+- **Creator:** Kung Sheung Daily News (香港工商日報)
+- **Date:** 1963-01-19
+- **Kind:** press
+- **Class:** primary (An editorial of the time: the paper's opinion on the PRC protest of 17 Jan 1963; its opinions are primary for the views of 1963, its history is background.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No rights statement or licence on the archive.org item (collections china-mail, newspapers); copyright of the publisher
+- **Link:** https://archive.org/details/NPKS19630119/page/n1
+- **Other links:** https://iiif.archive.org/iiif/NPKS19630119$1/full/full/0/default.jpg
+- **Proof that it exists:** Item title '香港工商日報 1963-01-19'; leaf n1 (第二頁), top left, box 社論 with the title 「論九龍城砦的新問題」 and the subtitle 「由中共向英國抗議拆遷一事說起」.
+- **What it gives (resolver's note, not checked):** The view of the anti-Communist Kung Sheung on the City's status and the 1963 clearance dispute after the PRC protest.
+- **Lead:** L1303 (cited by lead-l0645, hk-chinese-press-1947-1984)
+- **Notes:** Opinion piece. The reports of the same issue are in candidate lead-l1285. Do the full check of an archive.org press scan.

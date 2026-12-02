@@ -1033,3 +1033,20 @@ testimony given later: tag its facts "retrospective (year)".
   - Land Development Corporation Ordinance (No. 71 of 1987), s. 20, which replaced s. 5; consolidated as Cap. 15, 1987 Ed., https://oelawhk.lib.hku.hk/archive/files/507f637f5fc2c7dd44ef8682a0ed89f0.pdf (p. 2 gives commencement '15 January 1988' in manuscript).
   - Ordinance No. 2 of 1988, s. 8(2) (amends s. 12(aa)): cited on p. 7.
   - The Gazette notice (in English and Chinese, s. 4(1)) that ordered the resumption of the land of the Walled City, if the clearance used this law: not cited here, date not known.
+
+### lead-l1412: Chapter 167, Dogs and Cats (Minor Amendments, 1989 Ed.), p. 211
+
+- **Creator:** Hong Kong Government (The Laws of Hong Kong, revised edition 1964, minor amendments sheet of the 1989 edition); HKU Libraries, Historical Laws of Hong Kong Online
+- **Date:** 1989 (amendments of 1970-1983, among them L.N. 390 of 1981)
+- **Kind:** document
+- **Class:** primary (The official consolidated statute book of the time; it records the amendments in force (L.N. 390 of 1981 and others).)
+- **Value:** low
+- **Language:** en
+- **Access:** open
+- **Licence:** Hong Kong legislation (Crown copyright at the time); HKU Libraries notice: 'Licences prohibit excessive downloading'; no open licence stated (as for lead-l0197).
+- **Link:** https://oelawhk.lib.hku.hk/archive/files/346b021ac8f0e1b5449fd93491f5bee1.pdf
+- **Other links:** https://oelawhk.lib.hku.hk/exhibits/show/oelawhk/searchresult?stext=Dogs+and+Cats&sfield=ZZ&edition=1964&no_result=10
+- **Proof that it exists:** Header 'Minor Amendments 1989 Ed.] Dogs and Cats [CAP. 167'; 'CHAPTER 167 DOGS AND CATS'; '(3) in regulation 23 by repealing "one thousand dollars" and substituting "$5,000". L.N. 390 of 1981'
+- **What it gives (resolver's note, not checked):** The amendments to the Dogs and Cats Ordinance and Regulations up to 1989: the penalty of reg. 23 (the dog-meat ban) raised from $1,000 to $5,000 by L.N. 390 of 1981; the Ordinance's penalties raised by the same notice; no dog licence fee from L.N. 282 of 1980. Thus the law in force in December 1986.
+- **Lead:** L1412 (cited by lead-l0197, hk-government-records-1899-1996)
+- **Notes:** One page scan (CCITT image, no text layer). Add it to lead-l0197 as a file, or as its own item. The other 1964-edition Cap. 167 files on oelawhk (Ordinance 8c7e8b2b5848b33c960d835574874d98.pdf, Fees Order 79a2030bde247c6215243a03b9ab3b17.pdf, kennels notice 225a5db3f35545d027f8f6bd8f23490a.pdf) were not opened.

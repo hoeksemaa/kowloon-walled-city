@@ -1541,3 +1541,20 @@ full pages before you use these facts.
 | section 「罪惡之城」背後的真相, paragraph 1 | On the way a drug user asked him for money; he got away from him and shouted his classmate's name, and the classmate answered from above, 'Come in!' | "在路上遇到了一個吸毒者向我索錢，我把他甩掉，並大喊同學的名字" (On the way I met a drug addict who asked me for money; I shook him off and shouted my classmate's name.) |
 | section 「罪惡之城」背後的真相, paragraph 1 | At the address the classmate had given, a family sat at the doorway eating a meal, and he could see no stairs. He walked in through the door; the family paid no attention to him. | "只見門口邊坐著一戶人家，正在吃飯，周圍沒有任何樓梯" (I saw only a family sitting by the doorway, eating, and there were no stairs anywhere around.) |
 | section 「罪惡之城」背後的真相, paragraph 1 | Through the doorway, at the back, there was a simple spiral staircase. He climbed it and found his classmate. This one spiral stair served several buildings. | "原來，這條旋轉梯是由幾座大廈共用的" (It turned out that this spiral staircase was shared by several buildings.) |
+
+### lead-l1441: 入城記
+
+- **Creator:** Chris Leung (梁煥松), blog 子貓物語~~附庸風雅
+- **Date:** 2011-06-30
+- **Kind:** testimony
+- **Class:** retrospective (First-hand memory, written in 2011, of the author's own visit to the City in 1970.)
+- **Value:** low
+- **Language:** zh
+- **Access:** open
+- **Licence:** No licence; the page lets readers repost the text if they credit the author 梁煥松 (as the fetch summary gave it; check the exact words when reading).
+- **Link:** https://chrisleung1954.blogspot.com/2011/06/blog-post_30.html
+- **Other links:** http://chrisleung1954.blogspot.hk/2011/06/blog-post_30.html
+- **Proof that it exists:** Page title '子貓物語~~附庸風雅: 入城記'; first sentence: '九龍城寨 (又稱九龍城砦、九龍砦城)，由於歷史原因，一度是殖民地時期的香港境內「中國領土」，現在已經清拆乾淨，變了一片大空地的城寨公園。'
+- **What it gives (resolver's note, not checked):** A schoolboy's visit of 1970: the dentists' signs on the outer row, the narrow damp alleys, dog-meat restaurants, open drug use, and the strip show at 「華聲」 with its ticket price (HK$5) and the touts for prostitutes.
+- **Lead:** L1441 (cited by lead-l1017, retrospective-testimony-web)
+- **Notes:** 1970, not the 1980s: background on the vice trades before the police clean-up of the 1970s.

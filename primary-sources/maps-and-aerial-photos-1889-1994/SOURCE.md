@@ -1015,3 +1015,20 @@ testimony given later: tag its facts "retrospective (year)".
 - **Leads:**
   - Admiralty Chart No. 1466, edition of 1864 (named by china-27, note 13, as showing the fort before its extension up Pak Hok Shan (白鶴山)); not found online.
   - Admiralty Chart No. 1466 with corrections to 1903 (Field 1891, Moore 1892-93 surveys), on Commons: a second candidate for the City before 1899.
+
+### lead-l1313: Hong Kong & Kowloon Survey Sheets, 1963, 1:600 & 1:1200 (hkmaps.hk layer '1963 - 1:600 & 1:1200 Survey Sheets')
+
+- **Creator:** Crown Lands & Survey Office, Public Works Department, Hong Kong (layer from the Lands Department, CSDI, served by hkmaps.hk)
+- **Date:** 1963
+- **Kind:** map
+- **Class:** primary (A government survey of the time (1963 edition), drawn from the survey of the City as it stood.)
+- **Value:** high
+- **Language:** en
+- **Access:** js-only
+- **Licence:** hkmaps.hk viewer, free to view; the layer's tiles are token-protected (no direct download). The source sheets are Lands Department open data (DATA.GOV.HK dataset 'Old Survey Sheets', 1:600 1952-1970s, HKMS series AJ), whose host gives our tools a certificate error.
+- **Link:** https://hkmaps.hk/
+- **Other links:** https://data.gov.hk/en-data/dataset/hk-landsd-openmap-old-survey-sheets, https://www.hkmapservice.gov.hk/OneStopSystem/map-search?product=OSSCatB&series=AJ
+- **Proof that it exists:** hkmaps.hk, tab Plans, layer '1963 - 1:600 & 1:1200 Survey Sheets'; Map Information panel: 'Title Hong Kong & Kowloon Survey Sheets; Year 1963; Scale 1:600 & 1:1200; Grid / Coordinate System New Imperial Grid; Publisher / Creator / Source Crown Lands & Survey Office, Public Works Department, H.K.; Document Source Lands Department, CSDI'. At the City site the sheet draws the dense building plots, with 'TUNG TAU RESETTLEMENT ESTATE' blocks C, F, G and H to the north-east.
+- **What it gives (resolver's note, not checked):** The plot-by-plot layout of the City in 1963, at the time of the 1962-63 clearance dispute: building outlines, lanes, open drying grounds, factories, cultivation and a playground, and the new Tung Tau resettlement blocks beside it. The base for dating the growth of the City between the 1922 sheet (maps-4) and the 1974-78 1:1000 sheets (maps-3).
+- **Lead:** L1313 (cited by lead-l0808-1, maps-and-aerial-photos-1889-1994)
+- **Notes:** Viewer only: read it on screen at lv. 18-20, or get the original GeoTIFF of the 1:600 sheet of the City (INFERRED number 180-NW-1, series AJ) from HKMS 2.0 when its certificate works. The earlier yearly layers (1954-1962) and later ones (1964-1969) can show the same block at other dates; not checked.
