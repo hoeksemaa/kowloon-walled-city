@@ -26,6 +26,9 @@
   `structure.html`, the CSS and every canvas text). Do not add or name any other font. The
   generic `sans-serif` stays after it only for the glyphs that Silkscreen does not have (the
   Chinese).
+- The source viewer (`source-viewer/`, John, 2026-12-02) is a local tool to explore the sources, not
+  a part of the app. The one-font rule does not apply to it (John: "use whatever font you want for
+  the viewer"). Keep it off the public site (`.vercelignore`) and keep its cache out of git.
 - The life of the main app is in `src/life/` (since 2026-11-06): the people and their
   households and days, the things in the rooms, the utilities, the ten mysteries and the lit
   windows. `src/streetNames.js` gives the street names. John's aim for it: a rich and accurate
