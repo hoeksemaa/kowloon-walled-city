@@ -65,6 +65,7 @@ The images and scans of both source trees are listed by date in
 | [`visitor-photos-1970-1993/`](visitor-photos-1970-1993/SOURCE.md) | Visitor photos on Flickr and other sites, 1970-1993. Catalogued, not read: 15 items (value high) | 1970-2023 | catalogue only | https://www.flickr.com/photos/threshxold/albums/72157604461344814 |
 | [`legco-and-urban-council-1919-1997/`](legco-and-urban-council-1919-1997/SOURCE.md) | LegCo and Urban Council records, 1919-1997 (other sittings, briefs, papers, PAC). Catalogued, not read: 12 items (value high) | 1975-1996 | catalogue only | https://legco.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991000505283006976&vid=852LEGCO_INST:LEGCO&lang=en |
 | [`hko-weather-1986-1992/`](hko-weather-1986-1992/SOURCE.md) | Hong Kong Observatory records, 1986-1992. Catalogued, not read: 12 items (value high) | 1884-2026 | catalogue only | https://data.weather.gov.hk/weatherAPI/cis/csvfile/HKO/ALL/daily_HKO_CLD_ALL.csv |
+| [`hk-radio-1986/`](hk-radio-1986/SOURCE.md) | Hong Kong radio of December 1986 (John's research direction, for ambience): the 10 channels of RTHK (香港電台), Commercial Radio (商業電台) and BFBS; 25 off-air recordings of 1985-1988, 3 of them from the week 15-21 Dec 1986 (embed only); no radio listing found in the papers of the week | 1980-1990 | no (embed only) | https://www.youtube.com/watch?v=Zr_zByftIi8 |
 | [`salvation-army-1965-1993/`](salvation-army-1965-1993/SOURCE.md) | Salvation Army papers and year books, 1965-1993. Catalogued, not read: 10 items (value high) | 1965-1984 | catalogue only | https://www.themoviedb.org/movie/854340 |
 | [`dutch-press-delpher-1986-1993/`](dutch-press-delpher-1986-1993/SOURCE.md) | Dutch press on Delpher, 1986-1993. Catalogued, not read: 9 items (value high) | 1970-1993 | catalogue only | https://resolver.kb.nl/resolve?urn=ddd:011207383:mpeg21:a1024:ocr |
 | [`hk-census-1981-1991/`](hk-census-1981-1991/SOURCE.md) | Hong Kong census and by-census, 1981-1991. Catalogued, not read: 9 items (value high) | 1982-1992 | catalogue only | https://www.censtatd.gov.hk/en/data/stat_report/product/B1129055/att/B11290601986XXXXE0100.pdf |
@@ -259,7 +260,7 @@ tool's crawler. A library database (ProQuest, NewsBank) gives access to their
   Perspectives* 33:1 (2018), 97–112. Read its references for government
   planning records. https://doi.org/10.1080/02665433.2017.1331751
 
-**Research direction: Hong Kong radio of the week (John, 2026-11-30; not started)**
+**Research direction: Hong Kong radio of the week (John, 2026-11-30; researched 2026-12-02, see [`hk-radio-1986/`](hk-radio-1986/SOURCE.md))**
 - Aim: real recordings of Hong Kong radio of the simulated week (Mon 15 to Sun 21
   December 1986), or as near to it as possible. With them, a player can cycle
   through the stations of the time.
