@@ -273,3 +273,56 @@ export function heatmap(el, rows, cols, value, opts = {}) {
   });
   el.appendChild(root);
 }
+
+// ---------- matrix ----------
+// A square matrix of `names` (in their order), after Bostock's "Les Misérables Co-occurrence". opts:
+// fill(i, j) -> colour or null; tip(i, j) -> [title, rows]; onCell(i, j); onLabel(i); sel: [i, j] or null.
+// Hover lights the row and the column; the labels are on the left and on top.
+export function matrix(el, names, opts) {
+  el.replaceChildren();
+  const n = names.length, cs = opts.cell || 18, L = opts.labelW || 190, T = opts.labelH || 150;
+  const W = L + n * cs + 100, H = T + n * cs + 4; // room on the right for the slanted column labels
+  const root = svg('svg', { width: W, height: H, class: 'chart mx' });
+  const rowLab = [], colLab = [];
+  names.forEach((name, i) => {
+    const t = svg('text', { x: L - 6, y: T + i * cs + cs - 5, 'text-anchor': 'end', class: 'tick rowlab mx-lab' });
+    t.textContent = name;
+    const c = svg('text', { x: 0, y: 0, transform: `translate(${L + i * cs + cs - 5}, ${T - 6}) rotate(-55)`, class: 'tick rowlab mx-lab' });
+    c.textContent = name;
+    for (const e of [t, c]) {
+      if (opts.onLabel) e.addEventListener('click', () => opts.onLabel(i));
+      root.appendChild(e);
+    }
+    rowLab.push(t); colLab.push(c);
+  });
+  const band = svg('g', { class: 'mx-band' });
+  const rb = svg('rect', { x: L, y: 0, width: n * cs, height: cs, class: 'mx-hl' });
+  const cb = svg('rect', { x: 0, y: T, width: cs, height: n * cs, class: 'mx-hl' });
+  band.append(rb, cb);
+  band.style.display = 'none';
+  root.appendChild(band); // under the cells: it shows in the gaps between them
+  let lit = null;
+  const light = (i, j) => {
+    if (lit) { rowLab[lit[0]].classList.remove('on'); colLab[lit[1]].classList.remove('on'); }
+    lit = i == null ? null : [i, j];
+    band.style.display = lit ? 'block' : 'none';
+    if (!lit) return;
+    rowLab[i].classList.add('on'); colLab[j].classList.add('on');
+    rb.setAttribute('y', T + i * cs); cb.setAttribute('x', L + j * cs);
+  };
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const fill = opts.fill(i, j);
+    if (!fill) continue;
+    const r = svg('rect', { x: L + j * cs, y: T + i * cs, width: cs - 2, height: cs - 2, rx: 2, fill, class: 'cell' });
+    r.addEventListener('pointermove', (ev) => { light(i, j); const [title, rows] = opts.tip(i, j); showTip(ev, title, rows); });
+    r.addEventListener('pointerleave', () => { light(null); hideTip(); });
+    if (opts.onCell) r.addEventListener('click', () => { hideTip(); opts.onCell(i, j); });
+    root.appendChild(r);
+  }
+  if (opts.sel) {
+    for (const [i, j] of [opts.sel, [opts.sel[1], opts.sel[0]]]) {
+      root.appendChild(svg('rect', { x: L + j * cs - 1, y: T + i * cs - 1, width: cs, height: cs, rx: 3, class: 'mx-sel' }));
+    }
+  }
+  el.appendChild(root);
+}

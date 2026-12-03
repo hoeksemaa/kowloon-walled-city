@@ -25,6 +25,7 @@ cache, the viewer loads the full images and cannot show TIFF files.
 | Timeline | Facts or items by year: the year of the record, or the years that the facts name. Drag across the bars to filter. Topics over time. The chronicle of the records in date order. |
 | Facts | The facts as cards, with facets and counts. |
 | Random | One random fact at a time, with all its context: its record, its neighbour facts, its source, the topic words that matched, and its year on the timeline. **Next** (or Space, →) draws again; ← goes back. A tally compares your draws with the whole pool, to give a feel for the distribution. The filters set the pool. |
+| Matrix | Which topics the facts name together, against chance (red: more often, blue: less). Click a cell for the facts with both topics; the strongest and weakest ties are listed. After Bostock's "Les Misérables Co-occurrence". |
 | Sources | One row for each `SOURCE.md`; a page for each source and for each item, with its files, page scans and facts. |
 | Names | The English (中文) pairs of the facts: streets, places, organizations, papers and people. |
 | Images | The scans and photos of the items, in date order, by type. |
@@ -34,7 +35,7 @@ The filters apply on every view, and the URL keeps them.
 
 `lab.html` is the design lab (2026-12-02): eight rough sketches of new views on the real data, each
 after a published design (image timeline, image plot, calendar, streamgraph, beeswarm, fact field,
-topic matrix, map). John picks the ones to build into the viewer. It loads d3 from a CDN.
+topic matrix, map). John picked the topic matrix (now the Matrix view); the lab stays as it is. It loads d3 from a CDN.
 
 ## Topics
 
