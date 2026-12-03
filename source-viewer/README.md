@@ -24,7 +24,7 @@ cache, the viewer loads the full images and cannot show TIFF files.
 | Overview | Counts and bars: kinds, check levels, topics, sources, names, languages, INFERRED, and the two year charts. Click any bar to filter. |
 | Timeline | Facts or items by year: the year of the record, or the years that the facts name. Drag across the bars to filter. Topics over time. The chronicle of the records in date order. |
 | Facts | The facts as cards, with facets and counts. |
-| Random | One random fact at a time, with all its context: its record, its neighbour facts, its source, the topic words that matched, and its year on the timeline. **Next** (or Space, →) draws again; ← goes back. A tally compares your draws with the whole pool, to give a feel for the distribution. The filters set the pool. |
+| Random | One random fact on the full screen, raw: the fact, the words of the source, the record, its citation, class and status, and its images or page scans. No counts, no charts, no tags. **Next** (or Space, →) draws again; ← goes back. The filters set the pool. |
 | Matrix | Which topics the facts name together, against chance (red: more often, blue: less). Click a cell for the facts with both topics; the strongest and weakest ties are listed. After Bostock's "Les Misérables Co-occurrence". |
 | Sources | One row for each `SOURCE.md`; a page for each source and for each item, with its files, page scans and facts. |
 | Names | The English (中文) pairs of the facts: streets, places, organizations, papers and people. |

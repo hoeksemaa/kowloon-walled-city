@@ -213,7 +213,7 @@ const TABS = [
   ['overview', 'Overview'], ['timeline', 'Timeline'], ['facts', 'Facts'], ['random', 'Random'], ['matrix', 'Matrix'], ['sources', 'Sources'],
   ['names', 'Names'], ['images', 'Images'], ['help', 'Help'],
 ];
-const FILTER_VIEWS = new Set(['overview', 'timeline', 'facts', 'random', 'matrix', 'names', 'images']);
+const FILTER_VIEWS = new Set(['overview', 'timeline', 'facts', 'matrix', 'names', 'images']);
 
 function frame(r, F) {
   const tabView = r.view === 'source' || r.view === 'item' ? 'sources' : r.view;
@@ -259,6 +259,7 @@ function render() {
   const sameView = lastView === r.view + r.args.join('/');
   const y = scrollY;
   app.replaceChildren();
+  app.classList.toggle('full', r.view === 'random');
   view(r, F);
   lastView = r.view + r.args.join('/');
   if (!sameView && !r.p.get('fact')) scrollTo(0, 0);
@@ -972,11 +973,11 @@ function viewItem(r) {
   if (f) requestAnimationFrame(() => { const row = $(`#fact-${CSS.escape(f)}`); if (row) row.scrollIntoView({ block: 'center' }); });
 }
 
-// ---------- Random: one random fact at a time, with all its context ----------
-// (John, 2026-12-02: "a random fact in the entire data set ... all of the context about that fact ... click
-// next". The aim is a feel for the distribution of the data.) A draw is uniform over the facts under the
-// filters; with no filter, over all the facts. The tally counts only the random draws of this visit.
-const RND = { draw: null, drawn: [], drawnSet: new Set(), trail: [] };
+// ---------- Random: one random fact, raw, on the full screen ----------
+// (John, 2026-12-02: "a random fact in the entire data set ... click next"; then: "a single fact with all of
+// the information to fill up the full screen ... zero analysis ... the raw meat of the fact".) A draw is
+// uniform over the facts under the filters; with no filter, over all the facts. No counts, no charts, no tags.
+const RND = { draw: null, trail: [] };
 const randomHref = (f) => link(`random/${f.item.src.tree}/${encodeURIComponent(f.item.src.folder)}/${encodeURIComponent(f.item.id)}/${f.n}`);
 function factOf(args) {
   if (args.length < 4) return null;
@@ -984,133 +985,78 @@ function factOf(args) {
   const it = s && s.allItems.find((x) => x.id === args[2]);
   return it ? it.facts.find((f) => String(f.n) === args[3]) || null : null;
 }
-const DATE_FROM = { record: 'the date of the record', citation: 'the citation (the item gives no date of the record)', folder: 'the folder (the item gives no date)' };
 function viewRandom(r, F) {
   const pool = filtered(F);
   if (!pool.length) { app.innerHTML = '<p class="empty">No facts match the filters. Remove a filter above.</p>'; return; }
   let f = factOf(r.args);
   if (!f) {
     f = pool[Math.floor(Math.random() * pool.length)];
-    RND.draw = f;
     history.replaceState(null, '', randomHref(f));
   }
-  if (RND.draw === f && !RND.drawnSet.has(f)) { RND.drawn.push(f); RND.drawnSet.add(f); }
   RND.draw = null;
   if (RND.trail[RND.trail.length - 1] !== f) RND.trail.push(f);
   const it = f.item, src = it.src;
   const ctx = { tree: src.tree, folder: src.folder };
-  const inPool = pool.includes(f);
 
-  const ctl = document.createElement('div');
-  ctl.className = 'controls rnd-ctl';
-  ctl.innerHTML = `<button id="rnd-next" class="rnd-next" type="button">Next random fact →</button>
-    <span class="muted">${hasFilters(F) ? `Drawn from the <b>${fmt(pool.length)}</b> facts under the filters` : `Drawn from all <b>${fmt(pool.length)}</b> facts`}, each with the same chance.
-    Space or → for the next one; ← to go back.${inPool ? '' : ' <b>This fact is not under the filters.</b>'}</span>`;
-  app.appendChild(ctl);
-  $('#rnd-next').onclick = randomFact;
-
-  const grid = document.createElement('div');
-  grid.className = 'rnd-grid';
-  app.appendChild(grid);
-  const main = document.createElement('div');
-  const side = document.createElement('div');
-  grid.append(main, side);
-
-  // the fact
-  const topics = f.topics.map((t) => `<a class="tchip" href="${link('facts', { topic: [t] }, { clear: true })}">${esc(t)}</a><span class="rnd-hit">${esc((f.topicHits[t] || []).join(', '))}</span>`).join(' ');
-  const extra = Object.entries(f.extra || {}).map(([k, v]) => `<div class="extra"><b>${esc(k)}:</b> ${inline(v, ctx)}</div>`).join('');
-  const c1 = document.createElement('section');
-  c1.className = 'card rnd-fact';
-  c1.dataset.k = it.key;
-  c1.innerHTML = `<div class="fact-meta">${kindBadge(it.kind)} ${checkBadge(it.check)}<span class="date" title="${esc(it.dateRaw || '')}">${esc(fmtDate(it.date))}</span>
-      ${f.inferred ? '<span class="badge inf-b" title="The fact is an inference of the reader, marked INFERRED">INFERRED</span>' : ''}
-      ${f.page ? `<span class="page" title="Where in the source">📍 ${esc(f.page)}</span>` : ''}${pageScanButtons(f)}</div>
-    <p class="rnd-text">${hl(f.plain, F)}</p>
-    ${f.quote ? `<blockquote class="fact-quote">${hl(f.quote, F)}</blockquote><p class="muted small">The words in the source${f.lang ? ` (${esc(f.lang)})` : ''}.</p>` : '<p class="muted small">No quote of the source for this fact.</p>'}${extra}
-    <dl class="fields rnd-dl">
-      <dt>Kind</dt><dd>${esc(KIND_LABEL[it.kind])}: ${esc(KIND_HELP[it.kind])}</dd>
-      <dt>Check</dt><dd>${esc(it.check)}: ${esc(CHECK_HELP[it.check] || '')}</dd>
-      <dt>Date</dt><dd>${esc(fmtDate(it.date))}, from ${esc(DATE_FROM[it.dateFrom] || it.dateFrom)}${it.dateRaw ? ` <span class="muted">(“${esc(it.dateRaw.split('\n')[0].slice(0, 120))}”)</span>` : ''}</dd>
-      <dt>Years named</dt><dd>${f.about.length ? f.about.map((y) => `<a href="${link('facts', { a0: y, a1: y }, { clear: true })}">${y}</a>`).join(', ') : '<span class="muted">none</span>'}</dd>
-      <dt>Topics</dt><dd>${topics || '<span class="muted">no topic word matched</span>'}</dd>
-      ${f.section.length ? `<dt>Section</dt><dd>${esc(f.section.join(' › '))}</dd>` : ''}
-    </dl>`;
-  main.appendChild(c1);
-
-  // the neighbours in its record
-  const k = it.facts.indexOf(f);
-  const lo = Math.max(0, k - 3), hi = Math.min(it.facts.length, k + 4);
-  const c2 = card(`In its record: fact ${k + 1} of ${it.facts.length}`, `<a href="${itemHref(it, f.n)}">${esc(it.title)}</a>`);
-  main.appendChild(c2);
-  $('.body', c2).innerHTML = `<ol class="rnd-near" start="${lo + 1}">${it.facts.slice(lo, hi).map((g) => `<li class="${g === f ? 'on' : ''}">${g === f ? `<b>${esc(g.plain)}</b>` : `<a href="${randomHref(g)}" title="Show this fact here (it does not count as a random draw)">${esc(g.plain.length > 260 ? g.plain.slice(0, 258) + '…' : g.plain)}</a>`}${g.page ? ` <span class="muted">(${esc(g.page)})</span>` : ''}</li>`).join('')}</ol>
-    ${it.facts.length > hi - lo ? `<p class="hint"><a href="${itemHref(it, f.n)}">Open the record with all ${it.facts.length} facts →</a></p>` : ''}`;
-
-  // where it sits in time
-  const c3 = card('Where it sits in time', `All the facts${hasFilters(F) ? ' under the filters' : ''} by the year of their record (log scale), 1840–2026. The red line marks the year of this fact${it.date.y ? `: ${it.date.y}` : ' (it has none)'}. Drag across years to see their facts.`);
-  main.appendChild(c3);
-  const bins = new Map();
-  for (const g of pool) add(bins, g.item.date.y, g.item.kind);
-  const ks = kindSeries();
-  $('.body', c3).insertAdjacentHTML('beforebegin', legend(ks));
-  requestAnimationFrame(() => yearHistogram($('.body', c3), {
-    x0: 1840, x1: NOW, bins, series: ks, height: 170, log: true, unit: 'facts', mark: it.date.y || null, markLabel: `this fact: ${it.date.y}`,
-    onPick: (a, b) => go('facts', { y0: a, y1: b }),
-  }));
-
-  // the record
-  const skip = new Set(['Files', 'Leads', 'Status', 'Class', 'Date of the record']);
-  const fields = Object.entries(it.fields).filter(([key]) => !skip.has(key));
-  const c4 = card('The record', `<a href="${itemHref(it, f.n)}">${esc(it.title)}</a>`);
-  side.appendChild(c4);
+  // the images: the page scans of the fact (City of Darkness Revisited), then the images of the record
   const imgs = [];
-  const thumbs = it.files.map((file) => {
+  for (const n of pagesOf(f)) {
+    const p = codrPagePath(n);
+    if (p) imgs.push({ path: p, thumb: thumbOf(p), title: `City of Darkness Revisited, page ${n}`, caption: `The page of the fact: p. ${n}`, item: it, facts: [f] });
+  }
+  const isImg = (file) => file.kind === 'image' || file.kind === 'tiff';
+  for (const file of it.files) {
+    const p = isImg(file) ? filePath(it, file) : null;
+    if (p) imgs.push({ path: p, thumb: thumbOf(p), title: file.name, caption: file.what, item: it, url: file.url });
+  }
+  const bigOf = (e) => (e.path && !/\.tiff?$/i.test(e.path) ? urlOf(e.path) : e.thumb);
+  const otherFiles = it.files.filter((file) => !(isImg(file) && filePath(it, file)));
+  const fileRow = (file) => {
     const p = filePath(it, file);
-    if (!p || (file.kind !== 'image' && file.kind !== 'tiff')) return '';
-    const th = thumbOf(p) || (file.kind === 'image' ? urlOf(p) : '');
-    imgs.push({ path: p, thumb: thumbOf(p), title: file.name, caption: file.what, item: it, url: file.url });
-    return `<button class="thumb" data-i="${imgs.length - 1}">${th ? `<img loading="lazy" src="${th}" alt="">` : '<span class="noimg">TIFF</span>'}<span class="cap">${esc(file.what)}</span></button>`;
-  }).filter(Boolean);
-  $('.body', c4).innerHTML = `<dl class="fields rnd-dl">
-      ${it.fields.Class ? `<dt>Class</dt><dd>${inline(it.fields.Class, ctx)}</dd>` : ''}
-      <dt>Status</dt><dd>${inline(it.status || '–', ctx)}</dd>
-      ${fields.map(([key, v]) => `<dt>${esc(key)}</dt><dd>${key === 'Notes' || key === 'Note' || v.includes('\n') ? renderMd(v, ctx) : inline(v, ctx)}</dd>`).join('')}
-      <dt>Files</dt><dd>${it.files.length ? `${plural(it.files.length, 'file')}${imgs.length ? `, ${plural(imgs.length, 'image')} on this Mac` : ''}` : '<span class="muted">none</span>'}${it.leads.length ? ` · ${plural(it.leads.length, 'lead')}` : ''}</dd>
-    </dl>${thumbs.length ? `<div class="thumbs rnd-thumbs">${thumbs.slice(0, 6).join('')}</div>${thumbs.length > 6 ? `<p class="hint">${thumbs.length - 6} more on <a href="${itemHref(it)}">the record page</a>.</p>` : ''}` : ''}`;
-  $('.body', c4).addEventListener('click', (ev) => { const b = ev.target.closest('.thumb'); if (b) openLightbox(imgs, +b.dataset.i); });
-
-  // the source
-  const srcFacts = src.allItems.reduce((a, x) => a + x.facts.length, 0);
-  const share = (srcFacts / S.idx.facts.length) * 100;
-  const c5 = card('The source', `<a href="${srcHref(src)}"><span class="badge t-${src.tree}">${src.tree}</span> ${esc(src.folder)}</a>`);
-  side.appendChild(c5);
-  $('.body', c5).innerHTML = `<p class="rnd-srctitle">${esc(src.title)}</p>
-    <p>${plural(src.items.length, 'item')} · ${plural(srcFacts, 'fact')}${src.dateRaw ? ` · ${esc(src.dateRaw.split('\n')[0].slice(0, 80))}` : ''}</p>
-    <div class="cmp-track big" title="${share.toFixed(1)}% of all facts"><i class="cmp-s" style="width:${Math.max(0.5, share)}%"></i></div>
-    <p class="muted small">This source holds ${share < 1 ? share.toFixed(2) : share.toFixed(1)}% of all ${fmt(S.idx.facts.length)} facts.${src.twin ? ` It has a twin folder: <a href="${srcHref(S.idx.byId.get(src.twin) || src)}">${esc(src.twin)}</a>.` : ''}</p>`;
-
-  // the tally of this visit
-  const c6 = card(`Your draws so far: ${fmt(RND.drawn.length)}`, 'The random draws of this visit, beside the shares of the pool they come from. With more draws, the dark bars come close to the light ones.');
-  side.appendChild(c6);
-  const n = RND.drawn.length || 1;
-  const pc = (v, t) => (t ? (v / t) * 100 : 0);
-  const rows = (title, keyOf, keys, label, color) => {
-    const sm = countBy(RND.drawn, keyOf), all = countBy(pool, keyOf);
-    return `<h4>${title}</h4>${keys.filter((x) => all.get(x) || sm.get(x)).map((x) => {
-      const a = pc(all.get(x) || 0, pool.length), b = pc(sm.get(x) || 0, n);
-      return `<div class="cmp-row"><span class="cmp-l">${esc(label(x))}</span><span class="cmp-track"><i class="cmp-all" style="width:${a}%"></i><i class="cmp-s" style="width:${b}%;${color ? `background:${color(x)}` : ''}"></i></span><span class="cmp-n">${fmt(sm.get(x) || 0)} <span class="muted">· ${Math.round(b)}% / ${Math.round(a)}%</span></span></div>`;
-    }).join('')}`;
+    const where = p ? `<a href="${urlOf(p)}" target="_blank">${esc(file.name)}</a>` : esc(file.name || 'not downloaded');
+    return `<div>${where} — ${esc(file.what)}${file.url ? ` · <a href="${esc(file.url)}" target="_blank" rel="noopener">host</a>` : ''}</div>`;
   };
-  const dec = (g) => (g.item.date.y ? (g.item.date.y < 1900 ? 'before 1900' : `${Math.floor(g.item.date.y / 10) * 10}s`) : 'undated');
-  const decs = ['before 1900', ...Array.from({ length: 13 }, (_, i) => `${1900 + i * 10}s`), 'undated'];
-  const kc = Object.fromEntries(ks.map((x) => [x.key, x.color]));
-  const srcSeen = new Set(RND.drawn.map((g) => g.item.src)).size;
-  const srcAll = new Set(pool.map((g) => g.item.src)).size;
-  $('.body', c6).innerHTML = `<p class="muted small">Each row: your draws (dark) and the pool (light). The numbers: your count · your share / the share of the pool.</p>
-    ${rows('Kind', (g) => g.item.kind, KINDS, (x) => KIND_LABEL[x], (x) => kc[x])}
-    ${rows('Check', (g) => g.item.check, CHECKS, (x) => x)}
-    ${rows('Decade of the record', dec, decs, (x) => x)}
-    <h4>Sources</h4><p>${fmt(srcSeen)} of the ${fmt(srcAll)} sources of the pool so far.</p>
-    ${RND.drawn.length > 1 ? `<h4>Your last draws</h4><ol class="rnd-trail">${RND.drawn.slice(-8).reverse().map((g) => `<li class="${g === f ? 'on' : ''}"><a href="${randomHref(g)}">${esc(g.plain.slice(0, 90))}${g.plain.length > 90 ? '…' : ''}</a> <span class="muted">${esc(g.item.src.folder)}</span></li>`).join('')}</ol>` : ''}`;
+  const skip = new Set(['Files', 'Leads', 'Status', 'Class', 'Citation', 'Date of the record']);
+  const fields = Object.entries(it.fields).filter(([key]) => !skip.has(key));
+  const extra = Object.entries(f.extra || {}).map(([key, v]) => `<dt>${esc(key)}</dt><dd>${inline(v, ctx)}</dd>`).join('');
+  const dd = (label, html) => (html ? `<dt>${label}</dt><dd>${html}</dd>` : '');
+
+  const el = document.createElement('section');
+  el.className = 'rnd';
+  el.dataset.k = it.key;
+  el.innerHTML = `
+    <div class="rnd-bar"><button id="rnd-next" class="rnd-next" type="button">Next fact →</button><span class="muted">Space or → for the next fact · ← to go back</span></div>
+    <div class="rnd-body${imgs.length ? ' has-img' : ''}">
+      <div class="rnd-main">
+        <p class="rnd-head">${kindBadge(it.kind)} <span class="rnd-date">${esc(fmtDate(it.date))}</span> <a href="${srcHref(src)}">${esc(src.title)}</a></p>
+        <p class="rnd-text">${hl(f.plain, F)}</p>
+        ${f.quote && !/^[\s—–-]*$/.test(f.quote) ? `<blockquote class="rnd-quote">${hl(f.quote, F)}</blockquote>` : ''}
+        <dl class="rnd-dl">
+          ${extra}
+          ${dd('Where in the source', f.page ? `${esc(f.page)} ${pageScanButtons(f)}` : '')}
+          ${dd('Section', f.section.length ? esc(f.section.join(' › ')) : '')}
+          ${dd('Record', `<a href="${itemHref(it, f.n)}">${esc(it.title)}</a>`)}
+          ${dd('Date of the record', it.dateFrom === 'record' ? esc(it.dateRaw) : `${esc(fmtDate(it.date))} <span class="muted">(the record gives no date; this is the date of its ${it.dateFrom})</span>`)}
+          ${dd('Citation', it.fields.Citation ? inline(it.fields.Citation, ctx) : '')}
+          ${dd('Kind', `${esc(KIND_LABEL[it.kind])} <span class="muted">(${esc(KIND_HELP[it.kind])})</span>`)}
+          ${dd('Class', it.fields.Class ? inline(it.fields.Class, ctx) : '')}
+          ${dd('Check', `${esc(it.check)} <span class="muted">(${esc(CHECK_HELP[it.check] || '')})</span>`)}
+          ${dd('Status', it.status ? inline(it.status, ctx) : '')}
+          ${fields.map(([key, v]) => dd(esc(key), key === 'Notes' || key === 'Note' || v.includes('\n') ? renderMd(v, ctx) : inline(v, ctx))).join('')}
+          ${dd('Files', otherFiles.length ? otherFiles.map(fileRow).join('') : '')}
+          ${dd('Leads', it.leads.length ? `<ul>${it.leads.map((l) => `<li>${inline(l, ctx)}</li>`).join('')}</ul>` : '')}
+          ${dd('Source', `<a href="${srcHref(src)}">${esc(src.title)}</a> <span class="muted">(${esc(src.tree)}-sources/${esc(src.folder)})</span>`)}
+        </dl>
+      </div>
+      ${imgs.length ? `<div class="rnd-imgs">
+        <button class="rnd-img" type="button" data-i="0" title="Open large"><img src="${bigOf(imgs[0])}" alt=""></button>
+        <p class="rnd-cap">${esc(imgs[0].caption || imgs[0].title || '')}</p>
+        ${imgs.length > 1 ? `<div class="rnd-thumbs">${imgs.slice(1, 9).map((e, k) => `<button class="rnd-img small" type="button" data-i="${k + 1}" title="${esc(e.caption || '')}">${e.thumb ? `<img loading="lazy" src="${e.thumb}" alt="">` : '<span class="noimg">TIFF</span>'}</button>`).join('')}</div>` : ''}
+      </div>` : ''}
+    </div>`;
+  app.appendChild(el);
+  $('#rnd-next').onclick = randomFact;
+  el.addEventListener('click', (ev) => { const b = ev.target.closest('.rnd-img'); if (b) openLightbox(imgs, +b.dataset.i); });
 }
 
 // ---------- Matrix: which topics the facts name together ----------
@@ -1326,7 +1272,7 @@ function viewHelp() {
     <li><b>Sources</b>: one row per SOURCE.md, then a page per source and a page per item, with its files, page scans and facts. On an item page, <kbd>←</kbd> <kbd>→</kbd> go to the record made just before or after, in any source.</li>
     <li><b>Names</b>: the streets, places, organizations, papers and people that the facts name with an English (中文) pair.</li>
     <li><b>Images</b>: the scans and photos of the items, in date order, with their facts.</li>
-    <li><b>Random</b> (or <kbd>r</kbd>): one random fact at a time, with all its context. <b>Next</b>, <kbd>Space</kbd> or <kbd>→</kbd> draws again; <kbd>←</kbd> goes back. Each fact under the filters has the same chance, so the draws show the true mix of the data. The tally on the right compares your draws with the pool. To draw only from the vices, filter to a topic first, for example Gambling.</li>
+    <li><b>Random</b> (or <kbd>r</kbd>): one random fact on the full screen, raw: the fact, the words of the source, its record, its citation and its images. <b>Next</b>, <kbd>Space</kbd> or <kbd>→</kbd> draws again; <kbd>←</kbd> goes back. Each fact under the filters has the same chance. To draw only from the vices, filter to a topic first, for example Gambling.</li>
   </ul>
   <h2>How to read the data</h2>
   <ul>
