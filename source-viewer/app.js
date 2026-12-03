@@ -1,5 +1,5 @@
 // The source viewer: a local tool to explore the SOURCE.md files of primary-sources/ and secondary-sources/.
-// Views: Overview, Timeline, Facts, Random, Sources (with each folder and item), Names, Images, Help.
+// Views: Overview, Timeline, Facts, Random, Matrix, Sources (with each folder and item), Names, Images, Help.
 // The filters live in the URL (#/<view>?topic=Water&kind=primary...), so the Back button and links work,
 // and the same filters apply on every tab.
 
@@ -7,7 +7,7 @@ import { buildIndex, KINDS } from './parse.js';
 import { tagTopics, TOPICS } from './topics.js';
 import { buildNames, NAME_TYPES } from './names.js';
 import { renderMd, inline, esc } from './md.js';
-import { yearHistogram, hbars, heatmap, fmt, hideTip, showTip } from './charts.js';
+import { yearHistogram, hbars, heatmap, matrix, fmt, hideTip, showTip } from './charts.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const app = $('#app');
@@ -123,11 +123,11 @@ function R() {
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   return { view: parts[0] || 'overview', args: parts.slice(1), p: new URLSearchParams(qs || '') };
 }
-const FILTER_KEYS = ['q', 'kind', 'topic', 'folder', 'check', 'lang', 'inf', 'name', 'y0', 'y1', 'a0', 'a1'];
+const FILTER_KEYS = ['q', 'kind', 'topic', 'tmode', 'folder', 'check', 'lang', 'inf', 'name', 'y0', 'y1', 'a0', 'a1'];
 function filtersOf(p) {
   const list = (k) => (p.get(k) ? p.get(k).split('|').filter(Boolean) : []);
   const num = (k) => (p.get(k) != null && p.get(k) !== '' && !isNaN(+p.get(k)) ? +p.get(k) : null);
-  const F = { q: p.get('q') || '', kind: list('kind'), topic: list('topic'), folder: list('folder'), check: list('check'), lang: list('lang'), inf: p.get('inf') || '', name: p.get('name') || '', y0: num('y0'), y1: num('y1'), a0: num('a0'), a1: num('a1') };
+  const F = { q: p.get('q') || '', kind: list('kind'), topic: list('topic'), tmode: p.get('tmode') === 'all' ? 'all' : '', folder: list('folder'), check: list('check'), lang: list('lang'), inf: p.get('inf') || '', name: p.get('name') || '', y0: num('y0'), y1: num('y1'), a0: num('a0'), a1: num('a1') };
   if (F.y0 != null && F.y1 == null) F.y1 = F.y0;
   if (F.a0 != null && F.a1 == null) F.a1 = F.a0;
   return F;
@@ -162,7 +162,7 @@ function factOk(f, Q, skip) {
   if (skip !== 'folder' && F.folder.length && !F.folder.includes(it.src.id)) return false;
   if (skip !== 'check' && F.check.length && !F.check.includes(it.check)) return false;
   if (skip !== 'lang' && F.lang.length && !F.lang.includes(f.lang || 'none')) return false;
-  if (skip !== 'topic' && F.topic.length && !F.topic.some((t) => f.topics.includes(t))) return false;
+  if (skip !== 'topic' && F.topic.length && !(F.tmode === 'all' ? F.topic.every((t) => f.topics.includes(t)) : F.topic.some((t) => f.topics.includes(t)))) return false;
   if (skip !== 'inf' && F.inf === 'only' && !f.inferred) return false;
   if (skip !== 'inf' && F.inf === 'hide' && f.inferred) return false;
   if (skip !== 'year' && F.y0 != null && !(it.date.y >= F.y0 && it.date.y <= F.y1)) return false;
@@ -210,10 +210,10 @@ function partsBy(facts, fn) {
 
 // ---------- the frame: header, filter bar ----------
 const TABS = [
-  ['overview', 'Overview'], ['timeline', 'Timeline'], ['facts', 'Facts'], ['random', 'Random'], ['sources', 'Sources'],
+  ['overview', 'Overview'], ['timeline', 'Timeline'], ['facts', 'Facts'], ['random', 'Random'], ['matrix', 'Matrix'], ['sources', 'Sources'],
   ['names', 'Names'], ['images', 'Images'], ['help', 'Help'],
 ];
-const FILTER_VIEWS = new Set(['overview', 'timeline', 'facts', 'random', 'names', 'images']);
+const FILTER_VIEWS = new Set(['overview', 'timeline', 'facts', 'random', 'matrix', 'names', 'images']);
 
 function frame(r, F) {
   const tabView = r.view === 'source' || r.view === 'item' ? 'sources' : r.view;
@@ -225,7 +225,8 @@ function frame(r, F) {
   const chips = [];
   const chip = (label, ch) => chips.push(`<a class="chip" href="${link(r.view === 'source' || r.view === 'item' || r.view === 'sources' || r.view === 'help' ? 'facts' : r.view, ch)}" title="Remove this filter">${esc(label)} <b>×</b></a>`);
   for (const k of F.kind) chip(`Kind: ${KIND_LABEL[k]}`, { kind: F.kind.filter((x) => x !== k) });
-  for (const t of F.topic) chip(`Topic: ${t}`, { topic: F.topic.filter((x) => x !== t) });
+  for (const t of F.topic) chip(`Topic: ${t}`, { topic: F.topic.filter((x) => x !== t), ...(F.topic.length <= 2 ? { tmode: null } : {}) });
+  if (F.tmode === 'all' && F.topic.length > 1) chip('Facts with all these topics', { tmode: null });
   for (const s of F.folder) chip(`Source: ${s.split('/')[1]} (${s.split('/')[0]})`, { folder: F.folder.filter((x) => x !== s) });
   for (const c of F.check) chip(`Check: ${c}`, { check: F.check.filter((x) => x !== c) });
   for (const l of F.lang) chip(`Quote: ${l}`, { lang: F.lang.filter((x) => x !== l) });
@@ -1112,6 +1113,119 @@ function viewRandom(r, F) {
     ${RND.drawn.length > 1 ? `<h4>Your last draws</h4><ol class="rnd-trail">${RND.drawn.slice(-8).reverse().map((g) => `<li class="${g === f ? 'on' : ''}"><a href="${randomHref(g)}">${esc(g.plain.slice(0, 90))}${g.plain.length > 90 ? '…' : ''}</a> <span class="muted">${esc(g.item.src.folder)}</span></li>`).join('')}</ol>` : ''}`;
 }
 
+// ---------- Matrix: which topics the facts name together ----------
+// (John, 2026-12-02, from the design lab: "give me correlation matrix".) After Bostock's "Les Misérables
+// Co-occurrence". A cell compares the facts that have both topics with the count that chance would give
+// (lift = both × all facts / (facts of A × facts of B)). It uses every filter but the topic filter.
+const MX_COLORS = () => {
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  // the diverging pair of the dataviz reference: blue <-> red, with a grey midpoint
+  return dark ? { lo: [51, 140, 237], mid: [56, 56, 56], hi: [235, 98, 99] } : { lo: [37, 125, 224], mid: [239, 239, 239], hi: [236, 70, 71] };
+};
+const mixRgb = (a, b, t) => `rgb(${a.map((v, k) => Math.round(v + (b[k] - v) * t)).join(',')})`;
+function liftColor(lift, C) {
+  const l = Math.max(-2, Math.min(2, Math.log2(lift || 1 / 8))) / 2; // ¼× .. 4×
+  return l >= 0 ? mixRgb(C.mid, C.hi, l) : mixRgb(C.mid, C.lo, -l);
+}
+const fmtLift = (v) => (v >= 10 ? Math.round(v) : v.toFixed(1)) + '×';
+function viewMatrix(r, F) {
+  const order = ['size', 'abc'].includes(r.p.get('order')) ? r.p.get('order') : 'kin';
+  const min = [1, 5, 20].includes(+r.p.get('min')) ? +r.p.get('min') : 5;
+  const facts = filtered({ ...F, topic: [], tmode: '' });
+  const names = TOPICS.map((t) => t.name);
+  const n = names.length, N = facts.length;
+  const idx = new Map(names.map((t, i) => [t, i]));
+  const cnt = new Array(n).fill(0);
+  const both = Array.from({ length: n }, () => new Array(n).fill(0));
+  for (const f of facts) {
+    const ts = f.topics.map((t) => idx.get(t));
+    for (const a of ts) { cnt[a]++; for (const b of ts) if (a !== b) both[a][b]++; }
+  }
+  const expect = (a, b) => (cnt[a] * cnt[b]) / (N || 1);
+  const lift = (a, b) => (expect(a, b) ? both[a][b] / expect(a, b) : 0);
+  const shown = (a, b) => both[a][b] >= min;
+  // the order: "kin" joins the topics with like rows (average-linkage clustering of the rows of log lift)
+  let ord = names.map((_, i) => i).filter((i) => cnt[i]);
+  if (order === 'size') ord.sort((a, b) => cnt[b] - cnt[a]);
+  else if (order === 'abc') ord.sort((a, b) => names[a].localeCompare(names[b]));
+  else {
+    const prof = ord.map((a) => ord.map((b) => (a !== b && shown(a, b) ? Math.max(-2, Math.min(2, Math.log2(lift(a, b) || 0.25))) : 0)));
+    const norm = prof.map((v) => Math.hypot(...v) || 1);
+    const sim = (x, y) => prof[x].reduce((s2, v, k) => s2 + v * prof[y][k], 0) / (norm[x] * norm[y]) + (shown(ord[x], ord[y]) ? Math.log2(lift(ord[x], ord[y]) || 1) / 2 : 0);
+    const S2 = prof.map((_, x) => prof.map((__, y) => sim(x, y)));
+    let cl = prof.map((_, x) => [x]);
+    const avg = (A, B) => { let t = 0; for (const x of A) for (const y of B) t += S2[x][y]; return t / (A.length * B.length); };
+    while (cl.length > 1) {
+      let best = null;
+      for (let p = 0; p < cl.length; p++) for (let q = p + 1; q < cl.length; q++) { const v = avg(cl[p], cl[q]); if (!best || v > best.v) best = { p, q, v }; }
+      const A = cl[best.p], B = cl[best.q];
+      // join the two lists at the ends that are most alike
+      const opts2 = [[A, B], [A, [...B].reverse()], [[...A].reverse(), B], [[...A].reverse(), [...B].reverse()]];
+      const [a2, b2] = opts2.reduce((m, o) => (S2[o[0][o[0].length - 1]][o[1][0]] > S2[m[0][m[0].length - 1]][m[1][0]] ? o : m));
+      cl = cl.filter((_, k) => k !== best.p && k !== best.q);
+      cl.push([...a2, ...b2]);
+    }
+    ord = cl[0].map((x) => ord[x]);
+  }
+  const pairArg = (r.p.get('pair') || '').split('|').map((t) => idx.get(t));
+  const sel = pairArg.length === 2 && pairArg.every((x) => x != null) ? pairArg : null;
+
+  const ctl = document.createElement('div');
+  ctl.className = 'controls';
+  const seg = (label, key, val, opts) => `<div class="seg" role="group" aria-label="${label}"><span class="seg-label">${label}</span>${opts.map(([v, t, title]) => `<a href="${link('matrix', { [key]: v }, { keepAll: true })}" class="${String(val) === v ? 'on' : ''}" title="${esc(title || '')}">${t}</a>`).join('')}</div>`;
+  ctl.innerHTML = seg('Order', 'order', order, [['kin', 'By kinship', 'Topics with like rows side by side: the red blocks are clusters'], ['size', 'By size'], ['abc', 'A–Z']]) +
+    seg('Show pairs with at least', 'min', min, [['1', '1 fact'], ['5', '5 facts'], ['20', '20 facts']]);
+  app.appendChild(ctl);
+
+  const grid = document.createElement('div');
+  grid.className = 'mx-grid';
+  app.appendChild(grid);
+  const c1 = card('Which topics the facts name together',
+    `${fmt(N)} facts${hasFilters({ ...F, topic: [], tmode: '' }) ? ' under the filters' : ''}${F.topic.length ? ' (the topic filter does not apply here)' : ''}. Each cell compares the facts that have both topics with the count that chance would give. <b class="mx-red">Red</b>: together more often than chance; <b class="mx-blue">blue</b>: less often; grey: as chance. An empty cell has fewer than ${plural(min, 'fact')}. Click a cell for its facts; click a name for its topic.`);
+  grid.appendChild(c1);
+  const C = MX_COLORS();
+  $('.body', c1).insertAdjacentHTML('beforebegin', `<div class="mx-legend"><span>¼×</span><i style="background:linear-gradient(90deg, ${liftColor(0.25, C)}, ${liftColor(1, C)}, ${liftColor(4, C)})"></i><span>4× chance</span></div>`);
+  const L = ord.map((i) => names[i]);
+  matrix($('.body', c1), L, {
+    fill: (x, y) => { const a = ord[x], b = ord[y]; if (a === b) return 'var(--axis)'; return shown(a, b) ? liftColor(lift(a, b), C) : null; },
+    tip: (x, y) => {
+      const a = ord[x], b = ord[y];
+      if (a === b) return [names[a], [{ value: fmt(cnt[a]), label: 'facts have this topic' }]];
+      return [`${names[a]} × ${names[b]}`, [
+        { value: fmt(both[a][b]), label: 'facts have both' },
+        { value: fmtLift(lift(a, b)), label: `what chance would give (${expect(a, b).toFixed(1)})` },
+        { value: Math.round((100 * both[a][b]) / cnt[a]) + '%', label: `of the ${names[a]} facts` },
+        { value: Math.round((100 * both[a][b]) / cnt[b]) + '%', label: `of the ${names[b]} facts` }]];
+    },
+    onCell: (x, y) => { const a = ord[x], b = ord[y]; if (a === b) go('facts', { topic: [names[a]], tmode: null }); else go('matrix', { pair: [names[a], names[b]].join('|') }, { keepAll: true }); },
+    onLabel: (x) => go('facts', { topic: [names[ord[x]]], tmode: null }),
+    sel: sel ? [ord.indexOf(sel[0]), ord.indexOf(sel[1])] : null,
+  });
+
+  // the side: the facts of the chosen pair, or the strongest and weakest ties
+  const side = document.createElement('div');
+  grid.appendChild(side);
+  const pairs = [];
+  for (const a of ord) for (const b of ord) if (a < b && cnt[a] && cnt[b]) pairs.push({ a, b, lift: lift(a, b), n: both[a][b], e: expect(a, b) });
+  const pairRow = (p) => `<a class="mx-pair" href="${link('matrix', { pair: `${names[p.a]}|${names[p.b]}` }, { keepAll: true })}"><i style="background:${liftColor(p.lift, C)}"></i><span>${esc(names[p.a])} × ${esc(names[p.b])}</span><b>${fmtLift(p.lift)}</b><span class="muted">${fmt(p.n)}</span></a>`;
+  if (sel) {
+    const [a, b] = sel;
+    const list = facts.filter((f) => f.topics.includes(names[a]) && f.topics.includes(names[b])).sort((x, y) => dkey(x.item) - dkey(y.item));
+    const c2 = card(`${esc(names[a])} × ${esc(names[b])}`, `${plural(list.length, 'fact')} have both: ${fmtLift(lift(a, b))} what chance would give (${expect(a, b).toFixed(1)}). That is ${Math.round((100 * both[a][b]) / cnt[a])}% of the ${esc(names[a])} facts and ${Math.round((100 * both[a][b]) / cnt[b])}% of the ${esc(names[b])} facts. Oldest record first. <a href="${link('facts', { topic: [names[a], names[b]], tmode: 'all' })}">Open them in Facts →</a> · <a href="${link('random', { topic: [names[a], names[b]], tmode: 'all' })}">Draw them at random →</a> · <a href="${link('matrix', { pair: null }, { keepAll: true })}">Close</a>`);
+    side.appendChild(c2);
+    factList($('.body', c2), list, F);
+  } else {
+    const strong = pairs.filter((p) => p.n >= Math.max(min, 10)).sort((x, y) => y.lift - x.lift).slice(0, 15);
+    const weak = pairs.filter((p) => p.e >= 20).sort((x, y) => x.lift - y.lift).slice(0, 10);
+    const c2 = card('Strongest ties', `The pairs named together most often, against chance (pairs with ${Math.max(min, 10)} or more facts). The number at the end is the count of facts. Click a pair for its facts.`);
+    side.appendChild(c2);
+    $('.body', c2).innerHTML = strong.map(pairRow).join('') || '<p class="empty">No pairs.</p>';
+    const c3 = card('Weakest ties', 'The pairs that the facts keep apart: chance would give 20 or more facts with both, but there are few.');
+    side.appendChild(c3);
+    $('.body', c3).innerHTML = weak.map(pairRow).join('') || '<p class="empty">No pairs.</p>';
+  }
+}
+
 // ---------- Names ----------
 function viewNames(r, F) {
   const type = r.p.get('type') || '';
@@ -1208,6 +1322,7 @@ function viewHelp() {
     <li><b>Overview</b>: the shape of the data under the filters. With a filter, a faint bar shows the count with no filters.</li>
     <li><b>Timeline</b>: two dates. <i>When the record was made</i> is the item's "Date of the record". <i>Years the facts name</i> are the years written in the fact text, for example a 1987 newspaper that tells of a fire in 1953. Drag across the bars to filter. Below: topics over time, and the chronicle of the records in date order.</li>
     <li><b>Facts</b>: the facts as cards, with facets and counts on the left.</li>
+    <li><b>Matrix</b>: which topics the facts name together. A red cell: the two topics share more facts than chance would give; blue: fewer. Click a cell for the facts with both topics. The side lists the strongest and the weakest ties. The other filters apply, so you can compare, for example, the primary facts with the secondary ones.</li>
     <li><b>Sources</b>: one row per SOURCE.md, then a page per source and a page per item, with its files, page scans and facts. On an item page, <kbd>←</kbd> <kbd>→</kbd> go to the record made just before or after, in any source.</li>
     <li><b>Names</b>: the streets, places, organizations, papers and people that the facts name with an English (中文) pair.</li>
     <li><b>Images</b>: the scans and photos of the items, in date order, with their facts.</li>
@@ -1228,7 +1343,7 @@ function viewHelp() {
   app.appendChild(c);
 }
 
-const VIEWS = { overview: viewOverview, timeline: viewTimeline, facts: viewFacts, random: viewRandom, sources: viewSources, source: viewSource, item: viewItem, names: viewNames, images: viewImages, help: viewHelp };
+const VIEWS = { overview: viewOverview, timeline: viewTimeline, facts: viewFacts, random: viewRandom, matrix: viewMatrix, sources: viewSources, source: viewSource, item: viewItem, names: viewNames, images: viewImages, help: viewHelp };
 
 // ---------- the search box ----------
 const qbox = $('#q');
