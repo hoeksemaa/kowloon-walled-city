@@ -1,0 +1,49 @@
+/* The design lab: sketches of new views (2026-12-02). */
+.lab-title { color: var(--ink-2); font-weight: 600; }
+.top .tab { margin-left: auto; }
+.lab-intro p { max-width: 980px; }
+.lab-toc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.lab-toc a { padding: 4px 10px; border: 1px solid var(--line); border-radius: 16px; font-size: 0.9em; }
+.sketch { scroll-margin-top: 70px; }
+.sketch header h2 .n { display: inline-block; width: 26px; height: 26px; border-radius: 13px; background: var(--ink); color: var(--surface); text-align: center; line-height: 26px; font-size: 0.85em; margin-right: 8px; }
+.sketch .why { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; font-size: 0.88em; color: var(--ink-2); margin: 4px 0 10px; }
+.sketch .why b { color: var(--ink); }
+.sketch .stage { position: relative; }
+.sketch canvas { display: block; touch-action: none; }
+.sketch .ctl { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 8px; font-size: 0.9em; }
+.sketch .ctl input[type=search] { padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink); font: inherit; width: 260px; }
+.sketch .ctl button.seg-btn { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 3px 9px; }
+.sketch .ctl button.seg-btn.on { background: var(--ink); color: var(--surface); }
+.sketch .note { font-size: 0.84em; color: var(--ink-3); margin: 6px 0 0; }
+.sketch .progress { font-size: 0.85em; color: var(--ink-3); }
+.lab-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.85em; color: var(--ink-2); }
+.lab-legend span { cursor: pointer; user-select: none; }
+.lab-legend span.off { opacity: 0.35; text-decoration: line-through; }
+.lab-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+svg.lab { display: block; overflow: visible; }
+svg.lab text { fill: var(--ink-2); font-size: 11px; }
+svg.lab .axis line, svg.lab .axis path { stroke: var(--axis); }
+svg.lab .axis text { fill: var(--ink-3); }
+svg.lab .day { stroke: var(--surface); stroke-width: 1; }
+svg.lab .day:hover { stroke: var(--ink); }
+svg.lab .week86 { fill: none; stroke: var(--accent); stroke-width: 2; }
+svg.lab .layer { transition: opacity 0.15s; }
+svg.lab .layer.dim { opacity: 0.18; }
+svg.lab .lbl { font-size: 11.5px; fill: var(--ink); font-weight: 650; pointer-events: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+svg.lab .bee { stroke: var(--surface); stroke-width: 0.8; cursor: pointer; }
+svg.lab .bee:hover { stroke: var(--ink); stroke-width: 1.5; }
+svg.lab .cellm { cursor: default; }
+svg.lab .cellm:hover { stroke: var(--ink); stroke-width: 1; }
+svg.lab .road { fill: none; stroke: var(--axis); stroke-linecap: round; }
+svg.lab .bldg { fill: var(--grid); stroke: none; }
+svg.lab .pin { fill: var(--accent); fill-opacity: 0.25; stroke: var(--accent); stroke-width: 1.2; cursor: pointer; }
+svg.lab .pin:hover { fill-opacity: 0.5; }
+svg.lab .pinlbl { font-size: 11px; fill: var(--ink); font-weight: 600; pointer-events: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.mapwrap { display: grid; grid-template-columns: 1fr 340px; gap: 14px; }
+.mapside { max-height: 640px; overflow: auto; font-size: 0.9em; }
+.mapside h3 { margin: 0 0 6px; font-size: 1rem; }
+.mapside li { margin-bottom: 6px; }
+@media (max-width: 900px) {
+  .sketch .why { grid-template-columns: 1fr; }
+  .mapwrap { grid-template-columns: 1fr; }
+}
