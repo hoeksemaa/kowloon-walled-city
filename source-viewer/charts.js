@@ -82,6 +82,8 @@ export function yearHistogram(el, opts) {
     const a = Math.max(opts.x0, s0), b = Math.min(opts.x1, s1);
     if (b >= a) root.appendChild(svg('rect', { x: m.l + (a - opts.x0) * bw, y: m.t, width: (b - a + 1) * bw, height: ih, class: 'sel' }));
   }
+  // a marked year (the Random view): a line and a label over the bars, drawn last
+  const markAt = opts.mark != null && opts.mark >= opts.x0 && opts.mark <= opts.x1 ? m.l + (opts.mark - opts.x0 + 0.5) * bw : null;
   // bars
   const gap = bw >= 5 ? 1 : 0;
   const barW = Math.max(1, bw - gap);
@@ -101,6 +103,12 @@ export function yearHistogram(el, opts) {
       root.appendChild(svg('rect', { x, y: top + sepGap, width: barW, height: Math.max(0.8, h - sepGap), fill: s.color, rx: barW >= 8 && k === segs.length - 1 ? 2 : 0 }));
       acc += v;
     });
+  }
+  if (markAt != null) {
+    root.appendChild(svg('line', { x1: markAt, x2: markAt, y1: m.t + 12, y2: m.t + ih, class: 'markline' }));
+    const tx = svg('text', { x: markAt, y: m.t + 8, 'text-anchor': markAt > W - 80 ? 'end' : markAt < 80 ? 'start' : 'middle', class: 'marklab' });
+    tx.textContent = opts.markLabel || String(opts.mark);
+    root.appendChild(tx);
   }
   // interaction layer: hover shows the year, a click picks a year, a drag picks a range
   const hit = svg('rect', { x: m.l, y: m.t, width: iw, height: ih + 20, fill: 'transparent', class: 'hit' });

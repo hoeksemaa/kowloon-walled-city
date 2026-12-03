@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KWC sources · design lab</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html">KWC sources <span class="zh">九龍城寨</span></a>
+    <span class="lab-title">Design lab: eight sketches to choose from</span>
+    <a class="tab" href="index.html">← back to the viewer</a>
+  </header>
+  <main id="lab">
+    <section class="card wide prose lab-intro">
+      <p>Eight sketches of new views, each on the real data, each after a design that I found and liked. They are rough:
+        they show the idea, not the final finish. Try them (hover, click, zoom with the wheel or a pinch, drag), then tell me which
+        ones to build into the viewer. Each sketch links to the work that inspired it.</p>
+      <nav class="lab-toc" id="toc"></nav>
+    </section>
+  </main>
+  <div id="loading"><div class="spinner"></div><p id="loading-status">Loading…</p></div>
+  <div id="lightbox" hidden>
+    <button class="lb-close" type="button" aria-label="Close">×</button>
+    <div class="lb-inner"></div>
+  </div>
+  <script type="module" src="lab.js"></script>
+</body>
+</html>
