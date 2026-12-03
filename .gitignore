@@ -15,3 +15,6 @@ secondary-sources/**/local/
 
 # work files of the source research (agent notes and candidate lists), kept on this machine only
 research/
+
+# the local cache of the source viewer (file list and thumbnails of copyrighted files)
+source-viewer/cache/

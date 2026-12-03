@@ -14,6 +14,7 @@ of the work. John Hoeksema is the creative director: he sets the aims and the ta
 python3 serve.py 8173
 # open http://127.0.0.1:8173/                 the main app
 # open http://127.0.0.1:8173/structure.html   the definitive 3D structure
+# open http://127.0.0.1:8173/source-viewer/   the source viewer (a local tool, see source-viewer/README.md)
 ```
 
 There is no build step. The browser loads the modules as they are, with three.js from a CDN.
@@ -30,6 +31,7 @@ There is no build step. The browser loads the modules as they are, with three.js
 | `tools/` | Scripts that build the data and check the model. The top of each file tells what it does. |
 | `primary-sources/` | Records made at the time, and first-hand testimony. One folder for each source, with a `SOURCE.md`. |
 | `secondary-sources/` | Later histories, essays, captions and films, with the same layout. |
+| `source-viewer/` | A local tool to explore the sources, items and facts (not deployed). |
 
 Copyrighted copies of the sources stay in `local/` folders, which git ignores. The `README.md` of
 each source tree is its index.
