@@ -109,7 +109,7 @@ standpipe in the City (p106), a meter for each unit, and the 200 public lights l
 <p><span class="st ok">SOURCED</span>The weather of each day of the week (data/weather.json): the daily data of the
 Hong Kong Observatory (香港天文台) for 15 to 21 December 1986. A sunny Monday (9.3 hours of sun, 18.6 to 21.6 °C);
 grey from Tuesday to Thursday (no sun at all on Wednesday and Thursday, 1.3 mm of rain on Thursday); then a cold,
-dry, sunny spell: 10.1 °C on Friday morning, the coldest of the month. The tool of the time gives the weather of the day.
+dry, sunny spell: 10.1 °C on Friday morning, the coldest of the month. The title box gives the weather of the day.
 <span class="st prov">INFERRED</span>The cloud of the sky comes from the hours of sun, the same all day. Fewer
 people go up to the roofs on the wet day and on a day under 12 °C, and on the wet day the washing dries in the
 corridor.</p>

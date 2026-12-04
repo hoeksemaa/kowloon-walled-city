@@ -40,8 +40,9 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   border: 2px solid var(--panel-edge);
 }
 
-/* ---- the title box at the top left: the name of the City, the date and the time ----------
-   It is never wider than the space to the left of the menu button, thus the two never meet. */
+/* ---- the title box at the top left: the name of the City, the date and the time, the weather
+   of the day and the speeds of the clock. It is never wider than the space to the left of the
+   menu button, thus the two never meet. ---- */
 #title {
   top: var(--top); left: var(--left); z-index: 5; padding: 7px 11px 8px;
   max-width: calc(100vw - var(--left) - var(--right) - var(--btn) - 10px);
@@ -50,6 +51,17 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 #title .t-cn { font-weight: 700; font-size: 16px; letter-spacing: 0.16em; }
 #title .t-en { font-size: 10px; letter-spacing: 0.06em; }
 #title .t-time { margin-top: 2px; font-size: 10px; letter-spacing: 0.04em; }
+#title .t-wx { font-size: 9px; letter-spacing: 0.04em; color: var(--ink-2); }
+#title .t-wx:empty { display: none; }
+/* the speeds: one row of four buttons, in one frame, the width of the box */
+.speeds { display: flex; margin-top: 7px; border: 2px solid var(--panel-edge); background: var(--panel); }
+.speeds button {
+  flex: 1; height: 34px; border: 0; border-left: 2px solid var(--panel-edge); background: none; cursor: pointer; padding: 0;
+  display: flex; align-items: center; justify-content: center; color: var(--ink);
+}
+.speeds button:first-child { border-left: 0; }
+.speeds button svg { display: block; }
+.speeds button.on { background: var(--label-bg); color: var(--label-ink); }
 /* the colon blinks while the clock runs, thus real time does not look stopped */
 #title.run #t-colon { animation: clk-blink 1s steps(1, end) infinite; }
 @keyframes clk-blink { 50% { opacity: 0; } }
@@ -104,20 +116,6 @@ body.tools-open .ti {
   font-size: 11px; letter-spacing: 0.04em;
 }
 .m-h { margin-bottom: 7px; font-size: 9px; letter-spacing: 0.04em; color: var(--ink-2); }
-
-/* the time: the title box gives the date and the time */
-#wx { margin: 0 0 12px; font-size: 10px; line-height: 1.6; color: var(--ink-2); }
-#wx b { color: var(--ink); font-weight: 700; }
-#spark { position: relative; height: 44px; margin: 0 0 10px; cursor: pointer; border-bottom: 2px solid var(--panel-edge); }
-#spark canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
-#playhead { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--tag); left: 0; }
-.speeds { display: flex; gap: 6px; }
-.speeds button {
-  flex: 1; height: 42px; border: 2px solid var(--panel-edge); background: var(--panel); cursor: pointer; padding: 0;
-  display: flex; align-items: center; justify-content: center; color: var(--ink);
-}
-.speeds button svg { display: block; }
-.speeds button.on { background: var(--label-bg); color: var(--label-ink); }
 
 /* the floors: pull them apart, and the storeys in one row that scrolls */
 .tool {
@@ -226,7 +224,7 @@ body.tools-open .ti {
 #cases .follow { margin: 8px 0 2px; padding: 7px 12px; border: 2px solid var(--panel-edge); background: var(--panel); font-family: var(--pixel); font-size: 9px; cursor: pointer; color: var(--ink); }
 /* the note of a found person, under the title box */
 #found {
-  position: fixed; top: calc(var(--top) + 84px); left: 50%; transform: translate(-50%, -12px); padding: 8px 16px; text-align: center; pointer-events: none;
+  position: fixed; top: calc(var(--top) + 132px); left: 50%; transform: translate(-50%, -12px); padding: 8px 16px; text-align: center; pointer-events: none;
   background: #f3efe2; border: 2px solid var(--panel-edge); box-shadow: 0 0 0 3px var(--accent); opacity: 0; transition: opacity 0.4s, transform 0.4s; z-index: 30;
 }
 #found.show { opacity: 1; transform: translate(-50%, 0); }
@@ -281,9 +279,12 @@ body.tools-open .ti {
   #title .t-cn { font-size: 19px; }
   #title .t-en { font-size: 12px; }
   #title .t-time { margin-top: 3px; font-size: 11px; }
+  #title .t-wx { font-size: 10px; }
+  .speeds { margin-top: 9px; }
+  .speeds button { height: 38px; }
 
   /* the ids, thus these rules win over the heights of the phone (#bld, #cases, #sources) */
-  #time, #floors, #cases, #sources, #bld {
+  #floors, #cases, #sources, #bld {
     --sheet-top: calc(var(--top) + var(--btn) + 10px);
     top: var(--sheet-top); right: var(--right); bottom: auto; left: auto; width: min(420px, 46vw);
     max-height: calc(100vh - var(--sheet-top) - max(var(--edge), env(safe-area-inset-bottom)));
@@ -294,7 +295,7 @@ body.tools-open .ti {
   .sheet { padding-bottom: 14px; }
   #bld { padding-bottom: 0; }
   #levels { flex-wrap: wrap; overflow: visible; padding: 0; } /* room for all the storeys: no scroll */
-  #found { top: calc(var(--top) + 86px); }
+  #found { top: calc(var(--top) + 152px); }
 }
 
 @media (prefers-reduced-motion: reduce) {

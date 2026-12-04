@@ -335,7 +335,7 @@ function hideTooltip() {
 // The menu button opens and closes the column of the tools (style.css: it comes down from the
 // button). Each tool opens its own sheet, and one sheet of a tool is open at a time. The panel
 // of the selected building or person stays under it.
-const TOOLS = ['time', 'floors', 'cases', 'sources']; // each tool: the id of its sheet
+const TOOLS = ['floors', 'cases', 'sources']; // each tool: the id of its sheet
 const toolsOpen = () => document.body.classList.contains('tools-open');
 function setTools(open) {
   document.body.classList.toggle('tools-open', open);
@@ -412,11 +412,6 @@ function buildUI() {
     b.onclick = () => setSpeed(s);
   });
   setSpeed(state.speed);
-  $('spark').onclick = (ev) => {
-    const r = $('spark').getBoundingClientRect();
-    clock.minute = clamp((ev.clientX - r.left) / r.width, 0, 0.999) * 1440;
-  };
-  drawDay();
   $('src-stats').innerHTML = `<b>${S.list.length}</b> buildings · <b>${S.unitNode.size.toLocaleString()}</b> rooms and flats · <b>${S.doors.length.toLocaleString()}</b> doors and links`
     + `<br><b>${pop.persons.length.toLocaleString()}</b> people of the week: ${pop.persons.filter((p) => p.kind === 'real').length} of them real people of the sources`;
 
@@ -539,31 +534,20 @@ function railToSel() {
   ol.scrollTo({ left: li.offsetLeft - ol.offsetLeft - (ol.clientWidth - li.offsetWidth) / 2, behavior: 'smooth' });
 }
 
-// The day under the clock: the night shaded, the hours marked. A click sets the time.
-function drawDay() {
-  const c = $('spark-c'), g = c.getContext('2d');
-  g.clearRect(0, 0, c.width, c.height);
-  g.fillStyle = 'rgba(40,40,60,0.14)';
-  g.fillRect(0, 0, (6.95 / 24) * c.width, c.height); // sunrise about 06:57 (env.js)
-  g.fillRect((17.75 / 24) * c.width, 0, c.width, c.height); // sunset about 17:45
-  g.fillStyle = '#6b6457';
-  g.font = '8px Silkscreen, sans-serif';
-  for (let h = 0; h < 24; h++) g.fillRect((h / 24) * c.width, c.height - (h % 6 ? 4 : 9), 1, h % 6 ? 4 : 9);
-  for (const h of [6, 12, 18]) g.fillText(String(h).padStart(2, '0'), (h / 24) * c.width + 2, 10);
-}
-
 // ---- the weather of the day (data/weather.json: the Hong Kong Observatory (香港天文台)) ----
 // The cloud: the share of the day without sun, 1 - hours of sun / 10.8 (the length of the day
 // in this week, env.js). The same cloud all day is INFERRED.
 const DAY_H = 10.8;
 const cloudOf = (dow) => { const w = weather?.days?.[dow]; return w ? clamp(1 - w.sunH / DAY_H, 0, 1) : 0; };
-// The line of the tool of the time: the sky, the temperatures, the rain and the humidity of the day.
+// The weather line of the title box: short, the temperatures, the sky and the rain of the day.
+// Its title gives all of it: the hours of sun and the humidity too.
 function weatherLine(dow) {
   const w = weather?.days?.[dow];
-  if (!w) return '';
-  const sky = w.sunH >= 7 ? `sunny, ${w.sunH} h of sun` : w.sunH > 0 ? `mostly grey, ${w.sunH} h of sun` : 'grey, no sun';
+  if (!w) return ['', ''];
+  const sky = w.sunH >= 7 ? 'sunny' : w.sunH > 0 ? 'mostly grey' : 'grey';
   const rain = w.rain === 'trace' ? 'a trace of rain' : w.rain > 0 ? `${w.rain} mm of rain` : 'dry';
-  return `<b>${w.minC}–${w.maxC} °C</b> · ${sky} · ${rain} · humidity ${w.rh}%`;
+  return [`${w.minC}–${w.maxC} °C · ${sky} · ${rain}`,
+    `The weather of the day (the Hong Kong Observatory (香港天文台)): ${w.minC}–${w.maxC} °C, ${w.sunH} h of sun, ${rain}, humidity ${w.rh}%`];
 }
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
@@ -576,8 +560,7 @@ function updateClock() {
   $('t-date').textContent = `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
   $('t-paused').textContent = state.speed ? '' : ' · PAUSED';
   const dow = clock.day % 7;
-  if (updateClock.dow !== dow) { updateClock.dow = dow; $('wx').innerHTML = weatherLine(dow); }
-  $('playhead').style.left = `${(clock.minute / 1440) * 100}%`;
+  if (updateClock.dow !== dow) { updateClock.dow = dow; [$('wx').textContent, $('wx').title] = weatherLine(dow); }
 }
 
 function resize() {
