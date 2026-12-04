@@ -801,6 +801,56 @@ export function planDay(p, dow, X) {
       }
       break;
     }
+    case 'sex_worker': {
+      // A woman of a one-woman brothel: she lives alone in her room and receives men in it; 2 in
+      // 3 also wait for men on Lung Shing Road (龍城路) on some evenings (the 1986 study, p63).
+      // Her hours, and 3 evenings in 7 on the road, are INFERRED: late nights, a late morning,
+      // every day of the week. On an evening about 5 to 10 women wait on the road at one time.
+      const room = p.home, road = p.street && (p.id + dow * 3) % 7 < 3;
+      ev.length = 0; // her own night
+      at(0, room, 'waiting for clients in her room');
+      at(J(H(2, 30), 30), room, 'asleep');
+      at(J(H(11, 30), 30), room, 'getting ready');
+      at(J(H(12, 30), 15), room, 'lunch in her room');
+      at(J(H(14, 0), 20), room, 'waiting for clients in her room');
+      at(J(H(17, 45), 15), room, 'dinner in her room');
+      at(J(H(18, 40), 10), room, 'waiting for clients in her room');
+      if (road) {
+        let t = J(H(19, 45), 50);
+        const end = t + J(150, 30);
+        for (; t < end; t += J(45, 15)) at(t, X.lsrSpot(r), 'waiting for clients on Lung Shing Road (1986 study, p63)');
+        at(end, room, 'waiting for clients in her room');
+      }
+      break;
+    }
+    case 'street_woman': {
+      // A woman from outside the City who waits for men on Lung Shing Road (the 1986 study, p63).
+      // That she comes from outside, on 4 evenings in 7, and her hours are INFERRED.
+      ev.length = 0;
+      const home = OUT('home, outside the City');
+      at(0, home, 'home, outside the City');
+      if ((p.n * 5 + dow * 2) % 7 < 4) {
+        let t = J(H(19, 45), 50);
+        const end = Math.min(H(23, 50), t + J(200, 30));
+        for (; t < end; t += J(40, 15)) at(t, X.lsrSpot(r), 'waiting for clients on Lung Shing Road (1986 study, p63)');
+        at(end, home, 'home, outside the City');
+      }
+      break;
+    }
+    case 'pimp': {
+      // A pimp or a minder of the sex trade: on some evenings (5 in 7) on Lung Shing Road and in
+      // the lanes near it. That there were some in 1986, how many, and their hours are INFERRED.
+      ev.length = 0;
+      const home = OUT('home, outside the City');
+      at(0, home, 'home, outside the City');
+      if ((p.n * 3 + dow) % 7 < 5) {
+        let t = J(H(19, 0), 40);
+        const end = Math.min(H(23, 50), t + J(220, 40));
+        for (; t < end; t += J(50, 20)) at(t, r() < 0.7 ? X.lsrSpot(r) : X.laneSpot(r), r() < 0.5 ? 'hanging about on Lung Shing Road' : 'watching the lane');
+        at(end, home, 'home, outside the City');
+      }
+      break;
+    }
     case 'addict': {
       // "A few heroin addicts remained in the City until the end" (p260). Wong Wai Chung: "To beg
       // for some of the white powder [pure heroin], I would get down and grasp the legs of the

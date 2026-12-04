@@ -122,6 +122,15 @@ The floors of the guesses come from the floor spread of the GRS premises of the 
 A factory unit of the model is an inference from the building's form. If the counts do not fill
 it, it is a home: the factory totals come from the sources, not from the unit kinds.
 
+The one-woman brothels (John, 2026-12-04; INFERRED): 17 flats (places V01-V17), with the one
+documented room of a prostitute (A81, No. 23 Kwong Ming Street (光明街), p149), make about 18. No
+source counts them. The estimate: 10 arrests for one-woman brothels in the first seven months of
+1986 (Redevelopment of Kowloon Walled City: a feasibility study, August 1986, p63), about 17 a
+year, at about one raid for each flat in a year (range 10 to 30 flats), of about 9,900 units in
+1987 (about 0.2%). The flats are small flats on 1/F to 6/F, ×6 in the buildings on Lung Shing
+Road (龍城路), where "prostitutes are still found waiting for customers" (p63). They come after
+all the other units, with their own seed (19861204), thus no other unit changes.
+
 The documented places pass the totals of food workshops (105 against 68), metal (65 against 56),
 other workshops (53 against 41), shops, eating houses, offices, services and store rooms. Some of
 these places can be from 1987-1992 and not from 1986.

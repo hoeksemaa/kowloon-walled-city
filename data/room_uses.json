@@ -13,7 +13,7 @@
    "id": "home",
    "label": "flats",
    "note": "homes: flats, divided flats, cubicles, roof huts",
-   "units": 8218
+   "units": 8201
   },
   {
    "id": "dentist",
@@ -115,7 +115,7 @@
    "id": "vice",
    "label": "gambling / drugs / sex",
    "note": "only where a source shows it in the period",
-   "units": 4
+   "units": 21
   }
  ],
  "counts": {
@@ -125,8 +125,8 @@
    "guess": 8407,
    "likely": 132
   },
-  "places": 752,
-  "placed": 701,
+  "places": 769,
+  "placed": 718,
   "unplaced": 51,
   "targets": {
    "dentist": 86,
@@ -17278,6 +17278,363 @@
      "type": "secondary (2014 caption)"
     }
    ]
+  },
+  {
+   "id": "V01",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [0, 2, 1]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V02",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [62, 1, 2]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V03",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [7, 3, 1]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V04",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [166, 3, 4]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V05",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [72, 1, 7]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V06",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [115, 6, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V07",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [166, 4, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V08",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [191, 3, 1]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V09",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [108, 4, 5]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V10",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [106, 5, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V11",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [206, 5, 2]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V12",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [47, 4, 4]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V13",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [231, 4, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V14",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [19, 4, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V15",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [244, 6, 3]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V16",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [252, 6, 0]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "V17",
+   "name": "One-woman brothel (INFERRED)",
+   "use": "a woman sells sex in her own room",
+   "cat": "vice",
+   "basis": "guess",
+   "at": [
+    [175, 5, 2]
+   ],
+   "how": "count",
+   "note": "INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess",
+   "sources": [
+    {
+     "source": "Redevelopment of Kowloon Walled City: a feasibility study (August 1986)",
+     "cite": "p63",
+     "quote": "prostitutes are still found waiting for customers especially on Lung Shing Road.",
+     "date": "1986-08",
+     "type": "primary"
+    }
+   ]
   }
  ],
  "grs_merged_or_dropped": [
@@ -18259,7 +18616,7 @@
   [0, 1, 5, "plastics", "guess", null],
   [0, 1, 6, "home", "guess", null],
   [0, 2, 0, "home", "guess", null],
-  [0, 2, 1, "home", "guess", null],
+  [0, 2, 1, "vice", "guess", "V01"],
   [0, 2, 2, "home", "guess", null],
   [0, 2, 3, "clinic", "verified", "grs:HKRS1255-3-518"],
   [0, 2, 4, "home", "guess", null],
@@ -18601,7 +18958,7 @@
   [7, 2, 2, "home", "guess", null],
   [7, 2, 3, "home", "guess", null],
   [7, 3, 0, "home", "guess", null],
-  [7, 3, 1, "home", "guess", null],
+  [7, 3, 1, "vice", "guess", "V03"],
   [7, 3, 2, "home", "guess", null],
   [7, 3, 3, "home", "guess", null],
   [7, 4, 0, "home", "guess", null],
@@ -18938,7 +19295,7 @@
   [19, 1, 0, "clinic", "verified", "grs:HKRS1255-3-575"],
   [19, 2, 0, "clinic", "verified", "grs:HKRS1255-3-308"],
   [19, 3, 0, "home", "guess", null],
-  [19, 4, 0, "home", "guess", null],
+  [19, 4, 0, "vice", "guess", "V14"],
   [19, 5, 0, "home", "guess", null],
   [19, 6, 0, "home", "guess", null],
   [19, 7, 0, "home", "guess", null],
@@ -19762,7 +20119,7 @@
   [47, 4, 1, "home", "guess", null],
   [47, 4, 2, "home", "guess", null],
   [47, 4, 3, "home", "guess", null],
-  [47, 4, 4, "home", "guess", null],
+  [47, 4, 4, "vice", "guess", "V12"],
   [47, 5, 0, "home", "guess", null],
   [47, 5, 1, "home", "guess", null],
   [47, 5, 2, "home", "guess", null],
@@ -20426,7 +20783,7 @@
   [62, 0, 2, "dentist", "guess", null],
   [62, 1, 0, "home", "guess", null],
   [62, 1, 1, "home", "guess", null],
-  [62, 1, 2, "home", "guess", null],
+  [62, 1, 2, "vice", "guess", "V02"],
   [62, 2, 0, "home", "guess", null],
   [62, 2, 1, "home", "guess", null],
   [62, 2, 2, "home", "guess", null],
@@ -20690,7 +21047,7 @@
   [72, 1, 4, "home", "guess", null],
   [72, 1, 5, "home", "guess", null],
   [72, 1, 6, "home", "guess", null],
-  [72, 1, 7, "home", "guess", null],
+  [72, 1, 7, "vice", "guess", "V05"],
   [72, 1, 8, "home", "guess", null],
   [72, 1, 9, "home", "guess", null],
   [72, 1, 10, "home", "guess", null],
@@ -22149,7 +22506,7 @@
   [106, 2, 0, "foodfac", "verified", "grs:HKRS1255-3-422"],
   [106, 3, 0, "garment", "verified", "grs:HKRS1255-3-423"],
   [106, 4, 0, "home", "guess", null],
-  [106, 5, 0, "home", "guess", null],
+  [106, 5, 0, "vice", "guess", "V10"],
   [106, 6, 0, "home", "guess", null],
   [106, 7, 0, "home", "guess", null],
   [106, 8, 0, "home", "guess", null],
@@ -22273,7 +22630,7 @@
   [108, 4, 2, "home", "guess", null],
   [108, 4, 3, "home", "guess", null],
   [108, 4, 4, "home", "guess", null],
-  [108, 4, 5, "home", "guess", null],
+  [108, 4, 5, "vice", "guess", "V09"],
   [108, 4, 6, "home", "guess", null],
   [108, 4, 7, "home", "guess", null],
   [108, 4, 8, "home", "guess", null],
@@ -22607,7 +22964,7 @@
   [115, 5, 5, "home", "guess", null],
   [115, 5, 6, "home", "guess", null],
   [115, 5, 7, "home", "guess", null],
-  [115, 6, 0, "home", "guess", null],
+  [115, 6, 0, "vice", "guess", "V06"],
   [115, 6, 1, "home", "guess", null],
   [115, 6, 2, "home", "guess", null],
   [115, 6, 3, "home", "guess", null],
@@ -24050,8 +24407,8 @@
   [166, 3, 1, "home", "guess", null],
   [166, 3, 2, "home", "guess", null],
   [166, 3, 3, "home", "guess", null],
-  [166, 3, 4, "home", "guess", null],
-  [166, 4, 0, "home", "guess", null],
+  [166, 3, 4, "vice", "guess", "V04"],
+  [166, 4, 0, "vice", "guess", "V07"],
   [166, 4, 1, "home", "guess", null],
   [166, 4, 2, "home", "guess", null],
   [166, 4, 3, "home", "guess", null],
@@ -24390,7 +24747,7 @@
   [175, 4, 2, "home", "guess", null],
   [175, 5, 0, "home", "guess", null],
   [175, 5, 1, "home", "guess", null],
-  [175, 5, 2, "home", "guess", null],
+  [175, 5, 2, "vice", "guess", "V17"],
   [175, 6, 0, "home", "guess", null],
   [175, 6, 1, "home", "guess", null],
   [175, 6, 2, "home", "guess", null],
@@ -24877,7 +25234,7 @@
   [191, 2, 1, "home", "guess", null],
   [191, 2, 2, "home", "guess", null],
   [191, 3, 0, "home", "guess", null],
-  [191, 3, 1, "home", "guess", null],
+  [191, 3, 1, "vice", "guess", "V08"],
   [191, 3, 2, "home", "guess", null],
   [191, 4, 0, "home", "guess", null],
   [191, 4, 1, "home", "guess", null],
@@ -25397,7 +25754,7 @@
   [206, 4, 3, "home", "guess", null],
   [206, 5, 0, "home", "guess", null],
   [206, 5, 1, "home", "guess", null],
-  [206, 5, 2, "home", "guess", null],
+  [206, 5, 2, "vice", "guess", "V11"],
   [206, 5, 3, "home", "guess", null],
   [206, 6, 0, "home", "guess", null],
   [206, 6, 1, "home", "guess", null],
@@ -26342,7 +26699,7 @@
   [231, 3, 3, "home", "guess", null],
   [231, 3, 4, "home", "guess", null],
   [231, 3, 5, "home", "guess", null],
-  [231, 4, 0, "home", "guess", null],
+  [231, 4, 0, "vice", "guess", "V13"],
   [231, 4, 1, "home", "guess", null],
   [231, 4, 2, "home", "guess", null],
   [231, 4, 3, "home", "guess", null],
@@ -26683,7 +27040,7 @@
   [244, 6, 0, "home", "guess", null],
   [244, 6, 1, "home", "guess", null],
   [244, 6, 2, "home", "guess", null],
-  [244, 6, 3, "home", "guess", null],
+  [244, 6, 3, "vice", "guess", "V15"],
   [244, 6, 4, "home", "guess", null],
   [244, 7, 0, "home", "guess", null],
   [244, 7, 1, "home", "guess", null],
@@ -26828,7 +27185,7 @@
   [252, 3, 0, "home", "guess", null],
   [252, 4, 0, "home", "guess", null],
   [252, 5, 0, "home", "guess", null],
-  [252, 6, 0, "home", "guess", null],
+  [252, 6, 0, "vice", "guess", "V16"],
   [252, 7, 0, "home", "guess", null],
   [252, 8, 0, "home", "guess", null],
   [252, 9, 0, "home", "guess", null],

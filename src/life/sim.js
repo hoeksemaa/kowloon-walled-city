@@ -170,6 +170,10 @@ export class Life {
     const streetNodes = [];
     for (const cells of Object.values(L.streetLanes || {})) for (const k of cells) if (S.laneNode[k] >= 0) streetNodes.push(S.laneNode[k]);
     const streetSpot = (r) => (streetNodes.length ? { kind: 'lane', node: streetNodes[Math.floor(r() * streetNodes.length)] } : this.X.laneSpot(r));
+    // the lanes of Lung Shing Road (龍城路), where "prostitutes are still found waiting for
+    // customers" (the 1986 study, p63)
+    const lsrNodes = (L.streetLanes?.lsr || []).map((k) => S.laneNode[k]).filter((v) => v >= 0);
+    const lsrSpot = (r) => (lsrNodes.length ? { kind: 'lane', node: lsrNodes[Math.floor(r() * lsrNodes.length)] } : streetSpot(r));
     // another home in the same building, for a game of mahjong
     const homesOf = new Map();
     for (const h of pop.homes || []) { if (!homesOf.has(h.b)) homesOf.set(h.b, []); homesOf.get(h.b).push(h); }
@@ -249,7 +253,7 @@ export class Life {
     };
     const wetOf = (dow) => { const w = opts.weather?.days?.[dow]; return !!w && typeof w.rain === 'number' && w.rain >= 0.1; };
     this.X = {
-      places, place: P, roofFor: findRoof, refuse, streetSpot, neighbour, laneBy, minderFor,
+      places, place: P, roofFor: findRoof, refuse, streetSpot, lsrSpot, neighbour, laneBy, minderFor,
       daughterOf: (hid) => kinLinks().daughter.get(hid) || null,
       motherOf: (hid) => kinLinks().mother.get(hid) || null,
       partyGuest: (p) => partyGuests().has(p.id),

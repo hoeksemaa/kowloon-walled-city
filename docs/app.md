@@ -221,6 +221,17 @@ Chang Street (pp259-260) and at the daily prayer of the St Stephen's Society, wi
 addicts who come back "to pray for drug addicts, and pay them visits" (pp261, 263). How many,
 the hours and the places in the lanes are INFERRED.
 
+The sex trade of 1986 (John, 2026-12-04; `SEX_TRADE` in `src/life/population.js`) was small
+and shrinking. "Prostitutes are still found waiting for customers especially on Lung Shing Road
+(龍城路)", and the police made 10 arrests for one-woman brothels in seven months (the 1986
+feasibility study, p63); "by 1990 only the older ones were left" (a policeman, p251). No source
+counts the people: the model is an estimate (INFERRED). A woman lives alone in each of the 18
+one-woman rooms (`docs/rooms.md`) and receives men there, from the afternoon to about 02:30;
+12 of them also wait on Lung Shing Road on 3 evenings in 7. Seven women come in from outside on
+4 evenings in 7, and six pimps or minders on 5. On an evening about 8 to 10 women wait on the
+road at one time. The model shows no clients and nothing explicit. The sources also tell of
+child prostitutes in 1985 (p251): the model does not show them.
+
 At night a window glows where someone is awake in the room behind it (`src/life/windows.js`):
 most flats in the evening, a few after midnight when the water comes, many again before dawn.
 The flats have tungsten bulbs and the corridors fluorescent tubes (Girard and Lambot to HK01);

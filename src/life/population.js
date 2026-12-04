@@ -29,7 +29,21 @@ export const ROLES = {
   homemaker: { label: 'homemaker', share: 0.15, ages: [22, 65] },
   elder: { label: 'elder', share: 0.18, ages: [62, 90] },
   carrier: { label: 'water carrier, paid to carry drinking water up the stairs (p108)', share: 0, ages: [22, 55] },
+  // The women of the one-woman brothels (the 1986 study, p63; see SEX_TRADE below).
+  sex_worker: { label: 'woman who sells sex in her own room, a one-woman brothel (1986 study, p63; INFERRED)', share: 0, ages: [25, 58] },
 };
+
+// ---- the sex trade of 1986 (John, 2026-12-04) ----
+// "prostitutes are still found waiting for customers especially on Lung Shing Road (龍城路)", and
+// 10 arrests for one-woman brothels in the first seven months of 1986 (Redevelopment of Kowloon
+// Walled City: a feasibility study, August 1986, p63). "By 1990 only the older ones were left"
+// (a policeman, City of Darkness Revisited, p251); the police in 1987: vice "has improved
+// compared with before" (大公報, 19 January 1987). No source counts the people. The estimate
+// (INFERRED): about 18 one-woman rooms (data/room_uses.json: A81 and V01-V17), each with one
+// woman who lives in it; 2 in 3 of them also wait for men on Lung Shing Road in the evening; 7
+// more women come from outside to wait there (about 25 women in all); and 6 pimps or minders.
+// The sources also tell of child prostitutes in 1985 (p251): the model does not show them.
+export const SEX_TRADE = { street_woman: 7, pimp: 6 };
 
 // The people who come in from outside. n: how many. The day workers are 33,000 less 28,200
 // (pp339-340). Six police, "two people on each of the three beats a day" (p251), and the 10 sweepers (p104).
@@ -54,6 +68,9 @@ export const OUTSIDERS = {
   // up taking drugs, I still went to the Walled City to pray for drug addicts, and pay them
   // visits" (Wong Wai Chung, p261). How many is INFERRED ("a dozen pairs of eyes", p259).
   former_addict: { label: 'former heroin addict of the St Stephen\u2019s Society (pp261, 263)', n: 10, ages: [20, 45] },
+  // the sex trade (SEX_TRADE above; INFERRED counts)
+  street_woman: { label: 'woman from outside who waits for men on Lung Shing Road (1986 study, p63; INFERRED)', n: SEX_TRADE.street_woman, ages: [28, 58] },
+  pimp: { label: 'pimp or minder of the sex trade (INFERRED)', n: SEX_TRADE.pimp, ages: [25, 50] },
 };
 
 // Workers in a workplace: one for each so many m² of floor (INFERRED). A workshop of 480 sq ft
@@ -162,7 +179,8 @@ export function buildPopulation(S, uses, nav, routines, people, seed = 1986) {
   // sources say who lived there.
   const realHomes = new Set(Object.values(routines?.people || {}).map((R) => R.home).filter(Boolean));
   const realKeys = new Set(Object.values(routines?.people || {}).flatMap((R) => [R.home, R.work, ...Object.values(R.places || {})]).filter(Boolean));
-  const homes = [], works = [];
+  const homes = [], works = [], oneWoman = []; // oneWoman: the rooms of the one-woman brothels
+  const SEXW = /prostitut|brothel/i;
   for (const [key, r] of uses.at) {
     if (r.cat === 'home' && realHomes.has(key)) continue;
     const p = placeOf(key);
@@ -170,6 +188,7 @@ export function buildPopulation(S, uses, nav, routines, people, seed = 1986) {
     const [b, k, u] = key.split(':').map(Number), B = S.list[b];
     p.area = k >= B.n ? 6 : B.phaseOf(k).plan.units.find((x) => x.id === u)?.area || 10;
     if (r.cat === 'home') homes.push(p);
+    else if (r.cat === 'vice' && SEXW.test(`${uses.places.get(r.place)?.use || ''} ${uses.places.get(r.place)?.name || ''}`)) oneWoman.push(p);
     else works.push(p);
   }
 
@@ -338,5 +357,22 @@ export function buildPopulation(S, uses, nav, routines, people, seed = 1986) {
       age: f.age ?? 40, sex: /^f/i.test(f.sex || '') ? 'f' : 'm', home: placeOf(R.home), work: placeOf(R.work), places, seed: rng(),
     });
   }
+  // ---- the sex trade (SEX_TRADE): last, with a random stream of its own, thus the other people
+  // of the model do not change ----
+  const rs = mulberry32(19861204);
+  oneWoman.forEach((home, q) => {
+    const id = households.length;
+    home.owner = persons.length;
+    persons.push({
+      id: persons.length, kind: 'resident', role: 'sex_worker', age: Math.round(25 + Math.pow(rs(), 0.6) * 33), sex: 'f', rel: 'lives alone',
+      home, work: home, hh: id, seed: rs(), street: q % 3 !== 2, // 2 in 3 wait on Lung Shing Road too
+    });
+    households.push({ id, home, kind: 'alone', members: [persons.length - 1], seed: rs() });
+  });
+  for (const role of ['street_woman', 'pimp'])
+    for (let i = 0; i < OUTSIDERS[role].n; i++) {
+      const [a0, a1] = OUTSIDERS[role].ages;
+      persons.push({ id: persons.length, kind: 'outsider', role, age: Math.round(a0 + rs() * (a1 - a0)), sex: role === 'pimp' ? 'm' : 'f', home: null, seed: rs(), n: i });
+    }
   return { persons, homes, works, households };
 }
