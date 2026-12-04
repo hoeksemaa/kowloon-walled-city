@@ -303,7 +303,8 @@ export function planDay(p, dow, X) {
     at(t, w, w.cat === 'foodfac' ? 'working through the night before the festival (pp44, 289)' : 'back at the workshop after dinner: a rush order (p237)');
     return true;
   };
-  at(0, home, p.home ? 'asleep' : home.what);
+  // (a person of the mysteries with no home in the City starts the day at work: realDay)
+  if (!p.stayIn || p.home) at(0, home, p.home ? 'asleep' : home.what);
 
   switch (p.role) {
     case 'child': {
@@ -1048,8 +1049,21 @@ export function planHouse(h, mem, dow, X) {
 
 // The day of a real person, from the slots of data/routines.json. A gap is home (or outside
 // the City, for a person who lives outside).
+// The ten people of the mysteries (p.stayIn) never leave the City (John, 2026-12-03: the game
+// must not send the player away to wait). An hour that the sources put outside the City, they
+// spend at their work in the City, or else about the lanes; a person who lives outside the City
+// spends the evening and the night at work (the postman at the store). All of this is INFERRED:
+// a rule of the game, not of the sources.
 function realDay(p, dow, X, at, r) {
-  const R = p.routine, home = p.home || OUT('outside the City');
+  const R = p.routine, stay = !!p.stayIn;
+  const base = p.work || Object.values(p.places || {})[0] || null;
+  const home = p.home || (stay && base) || OUT('outside the City');
+  const gap = (t) => {
+    if (p.home || !stay || !base) { at(t, home, p.home ? 'at home' : 'outside the City'); return; }
+    at(t, base, 'at work, after hours');
+    if (t < H(22, 0)) at(H(22, 0), base, 'asleep at work');
+  };
+  const laneWords = (R.week || []).find((w) => w.at === 'lanes')?.doing || 'about the lanes of the City';
   const placeFor = (s) => {
     if (!s || s === 'home') return home;
     if (s === 'work') return p.work || home;
@@ -1059,16 +1073,20 @@ function realDay(p, dow, X, at, r) {
     if (/^\d+:\d+:\d+$/.test(s)) return X.place(s) || home;
     return null;
   };
+  if (stay && !p.home) at(0, home, base ? 'asleep at work' : 'outside the City');
   const slots = (R.week || []).filter((w) => daySet(w.days).has(dow)).sort((a, b) => minute(a.from) - minute(b.from));
   let end = -1;
   for (const w of slots) {
     const t0 = minute(w.from), t1 = minute(w.to ?? '23:59'), note = w.basis === 'sourced' ? w.doing : `${w.doing}`;
-    if (end >= 0 && t0 > end + 1) at(end, home, p.home ? 'at home' : 'outside the City');
-    if (w.at === 'round:post') X.postRound(p, t0, t1, at, r, w);
+    if (end >= 0 && t0 > end + 1) gap(end);
+    if (stay && w.at === 'out') {
+      if (p.work && p.work !== p.home) at(t0, p.work, 'at work');
+      else for (let t = t0; t < t1; t += 25 + r() * 15) at(t, X.laneSpot(r), laneWords);
+    } else if (w.at === 'round:post') X.postRound(p, t0, t1, at, r, w);
     else if (w.at === 'lanes') { for (let t = t0; t < t1; t += 25 + r() * 15) at(t, X.laneSpot(r), note, w); }
     else if (w.at.startsWith('route:')) at(t0, placeFor(w.at.split('->')[1]) || home, note, w); // the walk from A to B
     else at(t0, placeFor(w.at) || home, note, w);
     end = t1 >= 1439 ? -1 : t1;
   }
-  if (end >= 0) at(end, home, p.home ? 'at home' : 'outside the City');
+  if (end >= 0) gap(end);
 }

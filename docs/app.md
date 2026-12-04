@@ -287,9 +287,16 @@ Friday and Saturday (a minimum under 12 °C), 3 in 10 of them do not happen.
 ## The mysteries
 
 The tool of the mysteries (the magnifying glass) opens ten cases of `data/mysteries.json`:
-ten real people of the week to find, from easy (1) to hard (10). Each case gives five clues,
-one at a time; the last clue helps a lot but does not give the answer. Click the person in
-the City (for case 10, the room) to solve the case: its circle is checked, and its story opens.
+ten real people of the week to find, from easy (1) to hard (10). A case is a hunt (John,
+2026-12-03, after the rings of the old game "Find them"): a small card at the foot of the screen
+(on a wide screen, at the right) shows one clue at a time, and each clue draws a smaller circle
+on the City round the person (`src/hunt.js`: 55, 30, 16 and 8 m, then 2.6 m). A circle is not
+centred on the person; it keeps its place while they stay in it. The circles of the clues
+before stay, faint. The last circle follows the person, and the City peels to their storey.
+The ten people never leave the City (John, 2026-12-03): the hours that the sources put outside
+the City, the game gives to their work in the City or to the lanes, and the two who live
+outside sleep at their work (`realDay` in `src/life/routines.js`; INFERRED, a rule of the game).
+Click the person (for case 10, the room) to solve the case: its circle is checked, and its story opens.
 Until a case is solved, its person is "SOMEONE" in the box under the pointer, and the places of
 the sources that would give the answer away show no name. The browser keeps the solved cases
 (`src/life/mysteries.js`).
