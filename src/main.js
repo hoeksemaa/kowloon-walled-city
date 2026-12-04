@@ -33,6 +33,7 @@ import { Figures } from './life/figures.js';
 import { LitWindows } from './life/windows.js';
 import { Furnish, ITEM_KIND, thingsHtml } from './life/furnish.js';
 import { Casebook } from './life/mysteries.js';
+import { HuntRings, RADII } from './hunt.js';
 import { StreetNames } from './streetNames.js';
 import { personHtml, personTip, homeHtml } from './life/personPanel.js';
 
@@ -85,7 +86,7 @@ const state = { explode: 0, explodeTarget: 0, lift: 0, zf: 1, peel: -1, speed: S
 // The clock of the week: day 0 is Monday 15 December 1986, day 6 Sunday 21 December.
 const clock = { minute: START_MINUTE, day: 0 };
 let S, layers, uses, places, lighting, planes, maxStorey = 0, storeyCount = [];
-let pop, life, figures, furnish, cases, streets, windows, weather;
+let pop, life, figures, furnish, cases, streets, windows, weather, rings;
 
 async function init() {
   await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 20)));
@@ -116,6 +117,9 @@ async function init() {
   const nav = new Nav(S);
   pop = buildPopulation(S, uses, nav, D.routines, D.people);
   weather = D.weather;
+  // The ten people of the mysteries never leave the City (John, 2026-12-03; routines.js, realDay).
+  const held = new Set((D.mysteries?.cases || []).map((c) => c.person));
+  for (const p of pop.persons) if (held.has(p.real)) p.stayIn = true;
   life = new Life(S, uses, pop, { nav, utilities: D.utilities, weather });
   life.bedSlots = (key) => furnish.bedSlots(key); // the sleepers lie in the beds of their rooms
   figures = new Figures(life, layers);
@@ -124,6 +128,7 @@ async function init() {
   scene.add(windows.mesh);
   // the ten mysteries (data/mysteries.json)
   cases = new Casebook(D.mysteries, D.people, uses, life);
+  rings = new HuntRings(scene);
   scene.add(figures.mesh);
   lighting = new Lighting(scene, new THREE.Vector3(0, 20, 0), site);
   planes = new Planes(scene);
@@ -208,7 +213,7 @@ function renderPanel() {
   const el = $('bld');
   const person = state.person >= 0;
   el.hidden = state.sel < 0 && !person;
-  if (el.hidden) { delete el.dataset.id; return; }
+  if (el.hidden) { delete el.dataset.id; syncHunt(); return; }
   const id = person ? `p${state.person}` : String(state.sel);
   const body = $('bld-body'), top = body.scrollTop, same = el.dataset.id === id;
   $('bld-head').textContent = person ? 'SELECTED PERSON' : 'SELECTED BUILDING';
@@ -216,6 +221,7 @@ function renderPanel() {
     : panelHtml(S, uses, places, state.sel, state.peel, state.selRoom?.roof || state.selRoom?.out ? null : state.selRoom, roomExtra());
   body.scrollTop = same ? top : 0;
   el.dataset.id = id;
+  syncHunt();
 }
 
 // ---- the mysteries ----------------------------------------------------------------------------
@@ -228,11 +234,59 @@ function found(c) {
   clearTimeout(found.t);
   found.t = setTimeout(() => t.classList.remove('show'), 5000);
   cases.open = c.n;
+  if (cases.hunt === c.n) endHunt();
   setTool('cases');
 }
 
 function renderCases() {
   if (!$('cases').hidden) $('cases-body').innerHTML = cases.html();
+}
+
+// ---- the hunt: one case, one clue at a time, a smaller circle for each clue (src/hunt.js) ----
+const hunt = { i: -1, autoPeel: false, zoomTo: 0 };
+function startHunt(n) {
+  const c = cases.cases.find((x) => x.n === n);
+  if (!c) return;
+  cases.hunt = n;
+  cases.view = cases.level(n);
+  hunt.i = cases.personOf(c);
+  selectPerson(-1, false);
+  selectBuilding(-1);
+  setTool(null);
+  rings.set(n, cases.level(n));
+  renderHunt();
+  huntFly(true);
+}
+function endHunt() {
+  cases.hunt = null;
+  hunt.i = -1;
+  rings.set(0, 0);
+  if (hunt.autoPeel) { hunt.autoPeel = false; setPeel(-1); }
+  syncHunt();
+}
+function renderHunt() {
+  $('hunt').innerHTML = cases.card();
+  syncHunt();
+}
+// The card shows while a hunt runs, when no sheet covers its place.
+function syncHunt() {
+  $('hunt').hidden = !cases?.hunt || !!tool || !$('bld').hidden;
+}
+// The place of the person of the hunt [x, y, z] (y lifted with their floor layer), or null.
+function huntSpot() {
+  const h = hunt.i >= 0 ? figures.head(hunt.i) : null;
+  return h ? [h.x, h.y - 2.0, h.z] : null;
+}
+// The camera goes to the newest circle; with zoom, it fits the circle in the view.
+function huntFly(zoom) {
+  rings.update(huntSpot());
+  const f = rings.focus();
+  if (!f) return;
+  state.flyTo = new THREE.Vector3(f.c[0], f.c[1], f.c[2]);
+  if (zoom) {
+    const w = camera.right - camera.left, h = camera.top - camera.bottom;
+    hunt.zoomTo = clamp(Math.min(w, h) / (Math.max(f.r, 7) * 3.2), controls.minZoom, 14);
+  }
 }
 
 // "Show me": follow the person of a solved case, or peel to the room of a case of a room.
@@ -351,6 +405,7 @@ function setTool(name) {
   setTools(false);
   if (name === 'cases') { renderCases(); $('cases').scrollTop = 0; }
   if (name === 'floors') railToSel();
+  syncHunt();
 }
 
 function buildUI() {
@@ -385,8 +440,9 @@ function buildUI() {
   $('bld-close').onclick = () => { selectBuilding(-1); selectPerson(-1); };
   // The mysteries: a case shows its clues one at a time.
   $('cases-body').addEventListener('click', (ev) => {
-    const el = ev.target.closest && ev.target.closest('[data-case], [data-more], [data-show]');
+    const el = ev.target.closest && ev.target.closest('[data-case], [data-more], [data-show], [data-hunt]');
     if (!el) return;
+    if (el.dataset.hunt) { startHunt(+el.dataset.hunt); return; }
     if (el.dataset.case !== undefined) cases.open = +el.dataset.case || null;
     else if (el.dataset.more) cases.more(+el.dataset.more);
     else if (el.dataset.show) {
@@ -397,6 +453,19 @@ function buildUI() {
     if (el.dataset.case !== undefined) $('cases').scrollTop = 0;
   });
   renderCases();
+  $('hunt').addEventListener('click', (ev) => {
+    const el = ev.target.closest && ev.target.closest('[data-hend], [data-hview], [data-hnext]');
+    if (!el || cases.hunt === null) return;
+    if (el.dataset.hend !== undefined) { endHunt(); return; }
+    if (el.dataset.hview) cases.view = +el.dataset.hview;
+    else {
+      cases.more(cases.hunt);
+      cases.view = cases.level(cases.hunt);
+      rings.set(cases.hunt, cases.view);
+      huntFly(true);
+    }
+    renderHunt();
+  });
   $('bld-body').addEventListener('click', (ev) => {
     if (ev.target.closest && ev.target.closest('[data-follow]')) { state.follow = !state.follow; renderPanel(); return; }
     const who = ev.target.closest && ev.target.closest('[data-person]');
@@ -472,6 +541,7 @@ function buildUI() {
       else if (tool) setTool(null);
       else if (state.person >= 0) selectPerson(-1);
       else if (state.sel >= 0) selectBuilding(-1);
+      else if (cases.hunt !== null) endHunt();
       else setPeel(-1);
     } else if (k === ' ') { ev.preventDefault(); setSpeed(state.speed ? 0 : state.lastSpeed); }
     else if (k === '1' || k === '2' || k === '3') setSpeed(SPEEDS[Number(k)]);
@@ -580,7 +650,7 @@ function resize() {
 const shift = [0, 0];
 function sheetCover() {
   const c = [0, 0];
-  for (const id of ['bld', ...TOOLS]) {
+  for (const id of ['bld', 'hunt', ...TOOLS]) {
     const el = $(id);
     if (el.hidden) continue;
     const r = el.getBoundingClientRect();
@@ -646,6 +716,23 @@ function frame(now) {
       if (inside && state.peel !== k) { state.autoPeel = true; setPeel(k); }
       else if (!inside && state.autoPeel && state.peel >= 0) { state.autoPeel = false; setPeel(-1); }
     }
+  }
+  if (cases.hunt !== null) {
+    const p = huntSpot();
+    if (rings.update(p)) huntFly(false); // the newest circle moved: the camera follows it
+    // the last clue: the circle is on the person, and the City peels to their storey
+    const i = hunt.i;
+    if (p && rings.level === RADII.length && state.person < 0 && i >= 0 && state.explode < 0.5) {
+      const k = Math.round(life.misc[i * 4 + 1]), inside = life.misc[i * 4 + 3] === 1;
+      if (inside && state.peel !== k) { hunt.autoPeel = true; setPeel(k); }
+      else if (!inside && hunt.autoPeel && state.peel >= 0) { hunt.autoPeel = false; setPeel(-1); }
+      if (!state.flyTo && Math.hypot(p[0] - controls.target.x, p[2] - controls.target.z) > 14) state.flyTo = new THREE.Vector3(p[0], p[1], p[2]);
+    }
+  }
+  if (hunt.zoomTo) {
+    const z = camera.zoom + (hunt.zoomTo - camera.zoom) * (1 - Math.exp(-dt * 3));
+    if (Math.abs(z - hunt.zoomTo) < 0.01 * hunt.zoomTo) { camera.zoom = hunt.zoomTo; hunt.zoomTo = 0; } else camera.zoom = z;
+    camera.updateProjectionMatrix();
   }
   if (state.flyTo) {
     const d = state.flyTo.clone().sub(controls.target);

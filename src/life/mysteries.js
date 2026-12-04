@@ -1,6 +1,8 @@
 // The ten mysteries of data/mysteries.json: ten real people of the week (data/people.json) to
 // find, from easy (1) to hard (10). Each case gives five clues, one at a time, from weak to
-// strong; the last clue helps a lot but does not give the answer. A click on the person (or, in
+// strong. A case is a hunt (John, 2026-12-03): a small card shows one clue at a time, and each
+// clue draws a smaller circle on the City round the person (src/hunt.js), the last one on the
+// person. The ten people never leave the City (src/life/routines.js, realDay). A click on the person (or, in
 // a case of type "room", on the room) solves the case: its circle is checked, and its story
 // opens. Until a case is solved, the name of its person is hidden in the boxes under the
 // pointer, and the places of the sources that would give the answer away are hidden in the
@@ -21,6 +23,8 @@ export class Casebook {
     this.solved = new Set(saved.solved || []);
     this.seen = saved.seen || {}; // case n -> clues shown (1 to 5)
     this.open = null; // the case shown in the panel, or null for the list
+    this.hunt = null; // the case of the hunt card, or null
+    this.view = 1; // the clue that the hunt card shows (1 to the clues seen)
     // the places of the sources that name a case person, or stand in an answer room
     this.placeCase = new Map();
     for (const c of this.cases) {
@@ -77,10 +81,10 @@ export class Casebook {
     let h = `<div class="cb-head">${n} OF ${this.cases.length} FOUND</div>`;
     const c = this.cases.find((x) => x.n === this.open);
     if (!c) {
-      h += '<div class="sub">Ten real people of this week of December 1986. Each case gives its clues one at a time. Find the person in the City and click them: the circle of the case is then checked.</div>';
+      h += '<div class="sub">Ten real people of this week of December 1986. Pick a case: each clue draws a smaller circle round the person. Find them and tap them.</div>';
       for (const x of this.cases) {
         const ok = this.solved.has(x.n);
-        h += `<button class="cb-row${ok ? ' ok' : ''}" data-case="${x.n}"><span class="cb-dot${ok ? ' on' : ''}" aria-label="${ok ? 'found' : 'not found yet'}"></span><span class="cb-n">${x.n}</span><span class="cb-t">${esc(x.title)} <span class="zh">${esc(x.titleZh || '')}</span>${ok ? `<br><span class="n">${this.nameOf(x)}</span>` : ''}</span></button>`;
+        h += `<button class="cb-row${ok ? ' ok' : ''}" ${ok ? `data-case="${x.n}"` : `data-hunt="${x.n}"`}><span class="cb-dot${ok ? ' on' : ''}" aria-label="${ok ? 'found' : 'not found yet'}"></span><span class="cb-n">${x.n}</span><span class="cb-t">${esc(x.title)} <span class="zh">${esc(x.titleZh || '')}</span>${ok ? `<br><span class="n">${this.nameOf(x)}</span>` : ''}</span></button>`;
       }
       h += '<div class="sub" style="margin-top:8px">The clues and the stories come from the sources; each one names its source. Where the model gives an hour or a room that no source gives, the clue says so (inferred).</div>';
       return h;
@@ -108,4 +112,27 @@ export class Casebook {
   }
 
   more(n) { this.seen[n] = Math.min(5, Math.max(1, this.seen[n] || 1) + 1); this.save(); }
+
+  // The clues seen of case n (1 to 5).
+  level(n) { return Math.min(5, Math.max(1, this.seen[n] || 1)); }
+
+  // The hunt card: the case, the steps of the clues, one clue, and the next clue.
+  card() {
+    const c = this.cases.find((x) => x.n === this.hunt);
+    if (!c) return '';
+    const seen = this.level(c.n), v = Math.min(Math.max(1, this.view), seen), x = c.clues[v - 1];
+    let h = `<div class="hc-head"><span class="hc-t">${c.n}. ${esc(c.title)} <span class="zh">${esc(c.titleZh || '')}</span></span>`
+      + '<button class="x-btn" data-hend title="Stop the hunt (Esc)" aria-label="Stop the hunt"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h2v1H0z M6 0h2v1H6z M1 1h2v1H1z M5 1h2v1H5z M2 2h4v1H2z M3 3h2v2H3z M2 5h4v1H2z M1 6h2v1H1z M5 6h2v1H5z M0 7h2v1H0z M6 7h2v1H6z" fill="currentColor"/></svg></button></div>';
+    if (v === 1) h += `<div class="hc-brief">${esc(c.brief)}</div>`;
+    h += '<div class="hc-steps" role="group" aria-label="The clues">';
+    for (let q = 1; q <= c.clues.length; q++) {
+      h += `<button class="hc-step${q === v ? ' on' : ''}${q > seen ? ' off' : ''}" ${q <= seen ? `data-hview="${q}"` : 'disabled'} aria-label="Clue ${q}${q > seen ? ', not yet shown' : ''}">${q}</button>`;
+    }
+    h += '</div>';
+    h += `<div class="hc-clue">${esc(x.text)}</div><div class="hc-src">${esc(x.source)}${x.cite ? `, ${esc(x.cite)}` : ''}</div>`;
+    h += seen < c.clues.length
+      ? `<button class="hc-next" data-hnext>NEXT CLUE · A SMALLER CIRCLE</button>`
+      : '<div class="hc-last">THE CIRCLE IS ON THEM. TAP THEM.</div>';
+    return h;
+  }
 }
