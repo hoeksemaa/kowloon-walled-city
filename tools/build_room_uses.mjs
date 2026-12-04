@@ -497,6 +497,40 @@ allowYamen = false;
 for (const r of units) if (!r.cat && S.list[r.b].kind === 'yamen') { r.cat = 'community'; r.basis = 'guess'; }
 for (const r of units) if (!r.cat) { r.cat = 'home'; r.basis = 'guess'; } // all other units: flats
 
+// ---- the one-woman brothels of 1986 (INFERRED; John, 2026-12-04) ----
+// "prostitutes are still found waiting for customers especially on Lung Shing Road", and in the
+// first seven months of 1986 the police made 10 arrests for one-woman brothels (Redevelopment of
+// Kowloon Walled City: a feasibility study, August 1986, p63, after Grindrod and Yu, SCMP 1986).
+// No source counts the rooms. The estimate: about 17 arrests a year, at about one raid for each
+// flat in a year, gives about 18 flats (range 10 to 30), the documented room of a prostitute
+// (A81, No. 23 Kwong Ming Street, p149) with them. Which flats is INFERRED: small flats on 1/F to
+// 6/F, more of them in the buildings on Lung Shing Road (龍城路). A separate random stream, thus
+// the other units do not change.
+const ONE_WOMAN = 18;
+const SRC_1986 = {
+  source: 'Redevelopment of Kowloon Walled City: a feasibility study (August 1986)', cite: 'p63',
+  quote: 'prostitutes are still found waiting for customers especially on Lung Shing Road.', date: '1986-08', type: 'primary',
+};
+const SEX = /prostitut|brothel/i;
+const haveSex = places.filter((p) => p.at && p.cat === 'vice' && SEX.test(`${p.use} ${p.name}`)).length;
+const lsrB = new Set((L.addr.lsr?.F || []).map((q) => S.ofPlot[q]));
+const rngV = mulberry32(19861204);
+const poolV = units.filter((r) => r.cat === 'home' && r.basis === 'guess' && !r.place && r.k >= 1 && r.k <= 6
+  && (r.kind === 'flat' || r.kind === 'room') && r.area <= 25 && S.list[r.b].kind !== 'yamen');
+for (let n = 1; n <= ONE_WOMAN - haveSex && poolV.length; n++) {
+  const ws = poolV.map((r) => (lsrB.has(r.b) ? 6 : 1) * (r.kind === 'room' ? 1.5 : 1));
+  let x = rngV() * ws.reduce((a, b) => a + b, 0), j = 0;
+  while (j < ws.length - 1 && (x -= ws[j]) > 0) j++;
+  const r = poolV.splice(j, 1)[0], id = `V${String(n).padStart(2, '0')}`;
+  places.push({
+    id, name: 'One-woman brothel (INFERRED)', use: 'a woman sells sex in her own room', cat: 'vice', basis: 'guess',
+    at: [[r.b, r.k, r.u]], how: 'count',
+    note: 'INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess',
+    sources: [SRC_1986],
+  });
+  r.place = id; r.cat = 'vice'; r.basis = 'guess';
+}
+
 // ---- write ----
 const count = (f) => { const m = {}; for (const r of units) { const k = f(r); m[k] = (m[k] || 0) + 1; } return m; };
 const byCat = count((r) => r.cat), byBasis = count((r) => r.basis);

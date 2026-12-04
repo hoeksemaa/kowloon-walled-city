@@ -2,7 +2,7 @@
 
 Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `data/businesses.json`. Do not edit by hand. See `docs/rooms.md` for the method.
 
-701 documented places have a unit; 51 have no place that the model can use (end of this file). Unit = building:floor:unit (the key of `S.unitNode`). "How": address = the model's building at that address (APPROXIMATE: house-number order); street = a building on that street; map = the 1992 map number; clue = a building that fits a clue; next building = the nearest building with a free unit on that floor.
+718 documented places have a unit; 51 have no place that the model can use (end of this file). Unit = building:floor:unit (the key of `S.unitNode`). "How": address = the model's building at that address (APPROXIMATE: house-number order); street = a building on that street; map = the 1992 map number; clue = a building that fits a clue; next building = the nearest building with a free unit on that floor.
 
 | Unit | Building | Floor | Category | Use | Name | Address in the source | Basis | How | Sources |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 0:0:2 | 2 Tung Tau Tsuen Road | G/F | shop | store | Tat Kee Fruit Store | 2 ttt, G/F | verified | route map, shares a unit | HKRS1255-3-519 |
 | 0:0:3 | 2 Tung Tau Tsuen Road | G/F | shop | store | 陳漢豐鮮菓士多 | 2B ttt, G/F | verified | route map | HKRS1255-3-342A, HKRS1255-3-342B |
 | 0:0:3 | 2 Tung Tau Tsuen Road | G/F | food workshop | roast meat | Lo-Shui Goose Shop | 2 ttt, G/F | verified | route map, shares a unit | HKRS1255-3-513 |
+| 0:2:1 | 2 Tung Tau Tsuen Road | 2/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 0:2:3 | 2 Tung Tau Tsuen Road | 2/F | doctor / clinic | bone-setter | Mei Tung Wah Herbalist (美東華跌打) | 2-3 ttt, 2/F | verified | route map | HKRS1255-3-518 |
 | 0:5:3 | 2 Tung Tau Tsuen Road | 5/F | other workshop | factory | 裕東行 | 1A ttt, 5/F | verified | route map, beyond | HKRS1255-3-509A |
 | 0:11:3 | 2 Tung Tau Tsuen Road | 11/F | flats | family flat (owned) | Ho Chi Kam's flat on Tung Tau Tsuen Road | ttt | likely | street | p28 |
@@ -64,6 +65,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 7:0:0 | 65-59, 67 Lung Shing Road | G/F | dentist | dentist | Wah Koon Dentistry (華冠牙室) | 57B lsr, G/F | verified | route map, next building | HKRS1255-3-362; p33 photo; HKRS1255-3-362 |
 | 7:0:1 | 65-59, 67 Lung Shing Road | G/F | doctor / clinic | clinic | Wai Man Clinic (惠民診所) | 57A lsr, G/F | verified | route map, next building | HKRS1255-3-361 |
 | 7:0:2 | 65-59, 67 Lung Shing Road | G/F | food workshop | noodle maker | Fung Yuen Noodles Restaurant (豐園麵家) | 59 lsr, G/F | verified | route map | HKRS1255-3-355 |
+| 7:3:1 | 65-59, 67 Lung Shing Road | 3/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 8:0:0 | 15, 16, 17 Tung Tau Tsuen Road | G/F | garment, textile + shoe workshop | garment maker | Wing Tak Garment Factory [Factory] (永達製衣廠) | 10A ttt, G/F | verified | route map, between, next building | HKRS1255-3-590 |
 | 8:0:0 | 15, 16, 17 Tung Tau Tsuen Road | G/F | shop | store | Tai Cheong Store (泰昌士多) | 17 ttt, G/F | verified | route map, shares a unit | HKRS1255-3-570; https://lichokiu.blogspot.com/2005/09/blog-post_112754459002873396.html; p284; businesses.json 'G/F, 17 TTT RD. (Tai Cheong Store) 泰昌士多' |
 | 8:0:1 | 15, 16, 17 Tung Tau Tsuen Road | G/F | office / company | trading company | San Hop Hing Company (三合興公司) | 10A ttt, G/F | verified | route map, between, next building | HKRS1255-3-592 |
@@ -118,6 +120,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 19:0:0 | 18 Tung Tau Tsuen Road | G/F | other workshop | industrial company, with a store room opposite | Hong Kong Industrial Co. (香港實業公司) | 2 Lo Yan Back Street, G/F | verified | street | HKRS1255-3-317 |
 | 19:1:0 | 18 Tung Tau Tsuen Road | 1/F | doctor / clinic | clinic | Liu Kwan China New Medical Clinic (廖坤中國新医針灸診所) | 16 ttt, 1/F | verified | route map, next building | HKRS1255-3-575 |
 | 19:2:0 | 18 Tung Tau Tsuen Road | 2/F | doctor / clinic | clinic | Mei Tung Medical Laboratory Centre | 18 ttt, 2/F | verified | route map | HKRS1255-3-308; https://lichokiu.blogspot.com/2005/09/blog-post_112754459002873396.html; p284; businesses.json '2/F, 18, TTT Rd (Mei Tung Medical Laboratory Centre)' |
+| 19:4:0 | 18 Tung Tau Tsuen Road | 4/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 20:0:0 | 32 Tung Tau Tsuen Road | G/F | dentist | dentist | Lam Sam Yuk Dentistry | 32 ttt, G/F | verified | route map | HKRS1255-3-157 |
 | 20:1:0 | 32 Tung Tau Tsuen Road | 1/F | dentist | dentist's surgery | Tak Yuen dentistry (德源牙科) | 32 ttt, 1/F | verified | route map | p9 photo strip |
 | 20:1:1 | 32 Tung Tau Tsuen Road | 1/F | services + utilities | hair salon | Cartik hair salon (卡迪髪廊) | 31D ttt, 1/F | likely | route map, next building | p8 photo; HKRS1255-3-177 |
@@ -256,6 +259,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 47:0:3 | 46, 48 Lung Shing Road | G/F | food workshop | meat products | 永祥盛食品公司 | 48 lsr, G/F | verified | route map | HKRS1255-3-493, HKRS1255-3-494, HKRS1255-3-495, HKRS1255-3-496, HKRS1255-3-497, HKRS1255-3-498, HKRS1255-3-499 |
 | 47:1:1 | 46, 48 Lung Shing Road | 1/F | other workshop | factory | 源成實業公司 | 52 lsr, 1/F | verified | route map, beyond | HKRS1255-3-502, HKRS1255-3-503 |
 | 47:2:1 | 46, 48 Lung Shing Road | 2/F | garment, textile + shoe workshop | shoe or leather maker | with film (志誠鞋廠公司) | 52 lsr, 2/F | verified | route map, beyond | HKRS1255-3-500, HKRS1255-3-501 |
+| 47:4:4 | 46, 48 Lung Shing Road | 4/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 48:1:0 | 42 Kwong Ming Street | 1/F | other workshop | factory | Kwong Ming Enterprise Co. (光明實業公司) | 42 kms, 1/F | verified | route map | HKRS1255-3-523 |
 | 48:3:0 | 42 Kwong Ming Street | 3/F | other workshop | factory | Winner Manufactory (永華製造廠) | 42 kms, 3/F | verified | route map | HKRS1255-3-525 |
 | 48:4:0 | 42 Kwong Ming Street | 4/F | garment, textile + shoe workshop | shoe or leather maker | Tung Hing Shoes | 44 kms, 4/F | verified | route map, between | HKRS1255-3-522 |
@@ -284,6 +288,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 59:0:0 | 11 Lo Yan Street | G/F | plastics factory | plastics factory | Wah Hing Plastic Factory (華興塑興廠) | 12 Lo Yan Back Street, G/F | verified | street, next building | HKRS1255-3-316A, HKRS1255-3-316B; HKRS1255-3-316A, -316B |
 | 59:0:1 | 11 Lo Yan Street | G/F | metal + machine works | metal works | Man Wah Metal Mfy.[Manufactory] (文華金屬製品廠) | 44 lys, G/F | verified | route map, between, next building | HKRS1255-3-582 |
 | 59:2:2 | 11 Lo Yan Street | 2/F | flats | family flat (bought for $68,000 in 1981; held a pigeon cage over 10 ft long) | Chan Kwan Leung's flat | map 1 | likely | map | p319 |
+| 62:1:2 | Building 62 | 1/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 64:0:0 | 44 Lung Shing Road | G/F | food workshop | noodle factory | Noodle factory between Lung Shing Road and Kwong Ming Street (大図解 panorama) (製麺工場) | G/F | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈1150) |
 | 64:0:1 | 44 Lung Shing Road | G/F | eating house | street restaurant | Sang Kee Restaurant sign (生記飯店) | lsr, G/F | guess | street | p33 |
 | 64:0:2 | 44 Lung Shing Road | G/F | plastics factory | factory of plastic parts for toys | Toy plastic-parts factory (大図解 panorama) (おもちゃのプラスチック部品工場) | G/F | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈1349) |
@@ -304,6 +309,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 72:0:5 | 30, 32, 36 Lo Yan Street | G/F | plastics factory | plastics factory | Yat Lee rubber Mfy. [Manufactory] (溢利樹膠製品廠) | 37 lys, G/F | verified | route map, between | HKRS1255-3-320 |
 | 72:0:6 | 30, 32, 36 Lo Yan Street | G/F | temple / church / mission | temple | temple that must move again |  | guess | clue | https://digitalrepository.lib.hku.hk/catalog/2f75zf33f |
 | 72:0:8 | 30, 32, 36 Lo Yan Street | G/F | metal + machine works | metal works | 合發鐵器工程 | 30B lys, G/F | verified | route map | HKRS1255-3-466, HKRS1255-3-467 |
+| 72:1:7 | 30, 32, 36 Lo Yan Street | 1/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 72:2:0 | 30, 32, 36 Lo Yan Street | 2/F | garment, textile + shoe workshop | garment maker | Chiu Sheung Elec. Machine Knitting (潮湘電機針織廠) | 35 lys, 2/F | verified | route map, between | HKRS1255-3-319 |
 | 74:0:0 | 5 Tai Chang Street | G/F | temple / church / mission | Earth God (Tou Dei) shrine | Fuk Tak Temple (福德土地廟) | 5 Tai Chang St 5th Lane, G/F | verified | street | HKRS1255-3-261; HKRS1255-3-261; HKRS1255-2-129; HKRS1077-2-1 |
 | 75:0:0 | Building 75 | G/F | other workshop | racing-pigeon lofts (two cages, over 1000 birds); roof rented at $1500 a month; pigeon business closed January 1987 | Chan Kwan Leung's pigeon lofts | map 1 | likely | map, next building | pp318-321; pp352-353, no. 1 |
@@ -362,7 +368,9 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 106:1:0 | 31 Lung Shing Road | 1/F | food workshop | noodle maker | Lam Ming Shing Noodles Factory (林明城麵廠) | 12 lsr, 1/F | verified | route map, between, next building | HKRS1255-3-407 |
 | 106:2:0 | 31 Lung Shing Road | 2/F | food workshop | noodle maker | Wing Lee Noodles Factory (榮利麵廠) | 12 lsr, 2/F | verified | route map, between, next building | HKRS1255-3-422 |
 | 106:3:0 | 31 Lung Shing Road | 3/F | garment, textile + shoe workshop | shoe or leather maker | Kin Keung Shoes (堅強鞋廠) | 12 lsr, 3/F | verified | route map, between, next building | HKRS1255-3-423 |
+| 106:5:0 | 31 Lung Shing Road | 5/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 108:0:3 | 12 Tai Chang Street | G/F | shop | business premises (trade not in the title) | 龍西園 | 14 + 25 tcs, G/F | guess | route map, between, next building | HKRS1255-3-236 |
+| 108:4:5 | 12 Tai Chang Street | 4/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 109:1:2 | 28 Lo Yan Street | 1/F | other workshop | factory | Hing Cheong (興昌植毛廠) | 27 lys, 1/F | verified | route map, between | HKRS1255-3-321 |
 | 109:3:2 | 28 Lo Yan Street | 3/F | garment, textile + shoe workshop | shoe or leather maker | Chun Sik Shoes Maker | 27 lys, 3/F | verified | route map, between | HKRS1255-3-322 |
 | 109:4:2 | 28 Lo Yan Street | 4/F | dentist | dental surgery | Wong Chun Wah Dentistry (黃振華牙科) | 27 lys, 4/F | verified | route map, between | HKRS1255-3-323 |
@@ -383,6 +391,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 115:1:0 | 24, 26 Kwong Ming Street | 1/F | food workshop | food products | 雙喜號福食 | 12 lsr, 1/F | verified | route map, between, next building | HKRS1255-3-420 |
 | 115:2:0 | 24, 26 Kwong Ming Street | 2/F | office / company | adult-toy wholesaler | Adult-toy wholesaler (大図解 panorama) (大人のおもちゃの問屋) |  | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈2840, y≈956) |
 | 115:3:0 | 24, 26 Kwong Ming Street | 3/F | other workshop | factory | Chu Wong Ornament Mfg. Co. | 22-24 lsr, 3/F | verified | route map, between, next building | HKRS1255-3-476 |
+| 115:6:0 | 24, 26 Kwong Ming Street | 6/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 116:0:0 | 25 Kwong Ming Street | G/F | shop | bakery | Bakery west of Kwong Ming Street (大図解 panorama) (パン屋) | G/F | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈2675) |
 | 116:0:5 | 25 Kwong Ming Street | G/F | shop | business premises (trade not in the title) | Wing Lee (榮利) | 21 kms, G/F | guess | route map, between | HKRS1255-3-448 |
 | 116:3:4 | 25 Kwong Ming Street | 3/F | doctor / clinic | medical clinic with an operating room | Clinic with an operating room, high floor beside Kwong Ming Street (大図解 panorama) (手術室もある医院) |  | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈1890, y≈307) |
@@ -459,6 +468,8 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 160:0:0 | 46A Lo Yan Street | G/F | food workshop | food products | 合興食品公司 | 20 lys, G/F | verified | route map, between | HKRS1255-3-469 |
 | 164:0:2 | 18, 20 Lung Shing Road | G/F | food workshop | noodle maker | 大興粉麵廠 | 18 lsr, G/F | verified | route map | HKRS1255-3-408 |
 | 164:1:2 | 18, 20 Lung Shing Road | 1/F | office / company | trading company | Flat C, 1/F, Tung Sing House, 20-24 Lung Shing Road - Yule A | 20-24 lsr, 1/F | verified | route map | HKRS1255-3-477 |
+| 166:3:4 | Building 165 | 3/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
+| 166:4:0 | Building 165 | 4/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 167:0:0 | 13-14 Sai Shing Road | G/F | metal + machine works | electrical works | 錶殼蝕刻 | 2B ssr, G/F | verified | address | HKRS1255-3-140 |
 | 167:0:1 | 13-14 Sai Shing Road | G/F | food workshop | food products | Shing Fat Food Company | 1 ssr, G/F | verified | address | HKRS1255-3-120 |
 | 167:0:1 | 13-14 Sai Shing Road | G/F | shop | store | Leung Kee Store | No. 9 ssr, G/F | verified | route map, beyond, shares a unit | HKRS1255-3-142 |
@@ -485,6 +496,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 172:2:0 | Building 171 | 2/F | school / kindergarten | free-school centre (rebuilt or converted in the 1970s from the old Lung Tsun Free School) | Free-school centre, former Lung Tsun Free School (義學中心 / 龍津義學) | map 28 | likely | map | https://www.hk01.com/article/39195; pp352-353, no. 28 |
 | 172:2:1 | Building 171 | 2/F | association / community | elderly centre: afternoons Mon-Sat, Sunday worship; afternoon tea, TV, classes; 184 members; kitchen | Old People's Centre | map 27 | likely | map | pp305-306; pp352-353, no. 27; https://web.archive.org/web/20191005145747id_/https://projects.wsj.com/kwc/getData.php?f=grabChapter&chapter=life; https://digitalrepository.lib.hku.hk/catalog/61092k64x |
 | 174:0:0 | Building 173 | G/F | garment, textile + shoe workshop | muslin-weaving factory (large machinery, cloth store) | Yu Hing Wan's muslin factory | lcr, map 40 | likely | map | pp310-311; pp352-353, no. 40 |
+| 175:5:2 | Building 174 | 5/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 176:0:0 | 16 Lung Shing Road | G/F | doctor / clinic | medical clinic, operating room extended through to the next building | Clinic that extended its operating room into the next building (大図解 panorama) |  | guess | clue | https://www.rioleo.org/kowloon/ (crosssection.jpg, x≈2814, y≈1320) |
 | 176:0:1 | 16 Lung Shing Road | G/F | flats | ground-floor premises with an open door to a lit workroom (use not shown) | ground-floor premises at 6 Kwong Ming Street | 6 kms, G/F | guess | route map, next building | pp190-191 |
 | 177:0:0 | 15 Lung Shing Road | G/F | dentist | dentist | 國際牙科及國際牙科分所 | 11 lsr, G/F | verified | route map, next building (the model's building at this address has no room on G/F) | HKRS1255-3-379 |
@@ -498,6 +510,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 186:6:0 | 28 Tai Chang Street | 6/F | food workshop | pig-blood curd workshop | Chan Kee pig blood (陳記豬紅) | 28 Tai Chang St 7th Lane, 6/F | verified | street | HKRS1255-3-197 |
 | 187:0:0 | 150 Lung Chun Road | G/F | dentist | medical or dental clinic (photo) | Clean clinic on Lung Chun Road (not Cheng Koon Yiu's) | lcr | likely | street | p243 |
 | 188:0:0 | 39 Kwong Ming Street | G/F | food workshop | food products | Kong Fat Food Company (廣發食品公司) | 12 kms, G/F | verified | route map, between | HKRS1255-3-419 |
+| 191:3:1 | Building 190 | 3/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 192:0:2 | 19 Sz Kung Street | G/F | food workshop | food products | 義發食品公司 | 19 skg, G/F | verified | address | HKRS1255-3-77 |
 | 192:3:2 | 19 Sz Kung Street | 3/F | other workshop | construction | 廖理 | 19 skg, 3/F | verified | address | HKRS1255-3-94 |
 | 193:0:5 | 24 Sz Kung Street | G/F | other workshop | toy maker | 祥與玩具 | 24 skg, G/F | verified | address | HKRS1255-3-90 |
@@ -524,6 +537,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 205:1:1 | 5-11 Lo Yan Street | 1/F | shop | business premises (trade not in the title) | Lau Fat Mau | 3 lys, 1/F | guess | route map, beyond | HKRS1255-3-60 |
 | 205:4:7 | 5-11 Lo Yan Street | 4/F | garment, textile + shoe workshop | garment factory | Ying Kee Garment Factory (英記製衣) | 12C lcb, 4/F | verified | route map, beyond | HKRS1255-3-471 |
 | 206:0:2 | 6 Sz Kung Street | G/F | metal + machine works | metal works | Lai Ching Metal Factory | No. 6 skg, G/F | verified | address | HKRS1255-3-133 |
+| 206:5:2 | 6 Sz Kung Street | 5/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 211:0:0 | 38 Tai Chang Street | G/F | metal + machine works | metalware factory | Yuen Kong Metal Factory (源江金屬製品廠) | 38 Tai Chang St 7th Lane, G/F | verified | street | HKRS1255-3-152 |
 | 213:0:1 | Building 212 | G/F | food workshop | roast meat shop/workshop | Tai Sam Yuen Roasted Meat (大三元燒臘) | 10 lcb, G/F | verified | street | HKRS1255-3-472 |
 | 213:0:2 | Building 212 | G/F | food workshop | pudding/cake workshop | Law Lun Kee Pudding Product Workshop (back premises) (羅粦記糕品廠) | 1 lcb, G/F | verified | street | HKRS1255-3-451 (ledger -452) |
@@ -563,6 +577,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 228:4:0 | 47 Tai Chang Street | 4/F | flats | family flat (two bedrooms, no taps; water carried up four floors) | Heung Yin-king's family flat, 4/F, Tai Chang Street | tcs, 4/F | likely | street | https://www.thetravelclub.org/articles/travelogues/664-kowloon-walled-city-life-in-the-city-of-darkness |
 | 230:0:0 | 4 Lung Shing Road | G/F | dentist | dentist | Ho Yin Dentistry (何賢牙醫) | 4 lsr, G/F | verified | route map | HKRS1255-3-391 |
 | 230:1:0 | 4 Lung Shing Road | 1/F | garment, textile + shoe workshop | garment maker | Wong Ming Kwai Knitting Factory (黃明桂針織廠) | 4 lsr, 1/F | verified | route map | HKRS1255-3-392 |
+| 231:4:0 | Building 230 | 4/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 232:0:0 | 48 Kwong Ming Street | G/F | shop | business premises (trade not in the title) | Yeung Kee (楊記) | 5B lcr, G/F | guess | address, next building | HKRS1255-3-22 |
 | 232:0:1 | 48 Kwong Ming Street | G/F | temple / church / mission | religious hall in the ground-floor lobby of the high-rise built on the old free-school site | 義德善社 religious hall, G/F lobby of 義學大樓, 5 Lung Chun Road (義德善社 (義學大樓)) | 5 lcr, G/F | likely | address, next building | https://lichokiu.blogspot.com/2005/09/blog-post_112754459002873396.html |
 | 232:0:2 | 48 Kwong Ming Street | G/F | shop | business premises (trade not in the title) | Kwok Kee (郭記) | 10 lcr, G/F | guess | address, next building | HKRS1255-3-450 |
@@ -600,6 +615,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 244:0:2 | 112-118 Lung Chun Road | G/F | metal + machine works | metal works | Wo Kee Electroplating Factory | 43 lcr, G/F | verified | address | HKRS1255-3-98A, HKRS1255-3-98B |
 | 244:0:3 | 112-118 Lung Chun Road | G/F | metal + machine works | metal works | 開利製模 | No. 47 lcr, G/F | verified | address | HKRS1255-3-136 |
 | 244:1:2 | 112-118 Lung Chun Road | 1/F | office / company | trading company | 新豐貿易公司 | 41 lcr, 1/F | verified | address | HKRS1255-3-99 |
+| 244:6:3 | 112-118 Lung Chun Road | 6/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 244:7:2 | 112-118 Lung Chun Road | 7/F | shop | business premises (trade not in the title) | 莊裕宏狗房 | 114 lcr, 7/F | verified | route map | HKRS1255-3-66 |
 | 245:0:0 | Building 244 | G/F | doctor / clinic | clinic | Hon Hin Chung Medical Clinic | 116 lcr | likely | route map, next building | HKRS1255-3-65 |
 | 246:0:0 | 158 Lung Chun Road | G/F | temple / church / mission | nuns' residence; care of elderly residents | Home of three nuns | lcr | likely | street | p263 |
@@ -621,6 +637,7 @@ Made by `node tools/build_room_uses.mjs` from `data/room_research.json` and `dat
 | 252:0:0 | 128 Lung Chun Road | G/F | eating house | ice café (冰室) | 濃香冰室 | 66 - 86 lcr, G/F | verified | address, shares a unit | HKRS1255-3-385; p113; HKRS1255-3-385 |
 | 252:0:0 | 128 Lung Chun Road | G/F | shop | store | 詹忠記茶莊 | 128 lcr, G/F | verified | route map, shares a unit | HKRS1255-3-74 |
 | 252:0:0 | 128 Lung Chun Road | G/F | herbalist / medicine shop | medicine shop | Man Sang Medicine Hong | 130 lcr, G/F | verified | route map, between, shares a unit | HKRS1255-3-75 |
+| 252:6:0 | 128 Lung Chun Road | 6/F | gambling / drugs / sex | a woman sells sex in her own room | One-woman brothel (INFERRED) |  | guess | count (INFERRED: the count is an estimate from the arrests of 1986 (about 18 such rooms in the City); the room is a guess) | p63 |
 | 253:0:0 | 86 Lung Chun Road | G/F | other workshop | factory | 羅粦記糕品廠 | 8 lcr, G/F | verified | address | HKRS1255-3-451 |
 | 253:1:0 | 86 Lung Chun Road | 1/F | garment, textile + shoe workshop | shoe workshop | Kei Lai Shoes (奇麗鞋業) | 8 Lung Chun 3rd Lane, 1/F | verified | street | HKRS1255-3-325 |
 | 253:3:0 | 86 Lung Chun Road | 3/F | food workshop | dim sum workshop | Chau Kee (Dim Sum) (秋記) | 17 Lung Chun 3rd Lane, 3/F | verified | street, next building | HKRS1255-3-335 |
