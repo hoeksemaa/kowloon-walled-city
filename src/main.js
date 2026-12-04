@@ -38,7 +38,7 @@ import { personHtml, personTip, homeHtml } from './life/personPanel.js';
 
 const START_MINUTE = 9 * 60 + 45;
 // The speeds of the clock: pause, then one, two and three arrows.
-const SPEEDS = [0, 1, 60, 2400];
+const SPEEDS = [0, 1, 60, 4800];
 const $ = (id) => document.getElementById(id);
 
 // Haze: things fade into the sky with distance from the centre of the City, from fogNear to
