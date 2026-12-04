@@ -79,11 +79,13 @@ deleted.
   after the other, clockwise, as a spinner. Each petal is a box of its own, thus the
   browser can animate it while the script builds the City.
 - **Layout, mobile first.** The app has one design, for the phone first (`src/style.css`). A
-  title box at the top left gives the name of the City, the date and the time. The menu
-  button at the top right is an icon only (key M). It opens the tools: a column of four icons,
+  title box at the top left gives the name of the City, the date and the time, the weather of
+  the day, and the four speeds of the clock (pause, then one, two and three arrows) in one row
+  (since 2026-12-03, John: the time in one box; the strip of the day went). The menu
+  button at the top right is an icon only (key M). It opens the tools: a column of three icons,
   with no words, that comes down from it. A tap off the icons closes the column. Each tool
-  opens its own sheet: the time (the weather, the day and the speeds), the floors (pull them
-  apart, and peel the City to one storey), the mysteries, and the sources and notes. The
+  opens its own sheet: the floors (pull them apart, and peel the City to one storey), the
+  mysteries, and the sources and notes. The
   title box is never wider than the space to the left of the menu button, thus the two never
   meet. The selected building or person also has a sheet. On a phone, a sheet comes up from
   the foot of the screen. A wide screen (more than 720 px, or a phone on its side) gives the
@@ -274,7 +276,8 @@ Observatory headquarters, and the sunshine of King's Park (京士柏).
 | Sat 20 | 11.7–16.6 | 0 | 9.2 | 64% |
 | Sun 21 | 13.0–19.5 | 0 | 9.5 | 66% |
 
-The tool of the time gives the weather of the day. The hours of sun set the cloud of the sky
+The title box gives the weather of the day (its title gives the hours of sun and the humidity
+too). The hours of sun set the cloud of the sky
 (`Lighting.setCloud` in `src/env.js`): on a grey day the sun is weak, the shadows are faint and
 the sky is grey. The same cloud all day is INFERRED, and the app draws no rain. The effects on
 life are INFERRED (`roofWeather` and `wet` in `src/life/sim.js`). On the wet Thursday, half of
