@@ -62,8 +62,8 @@ deleted.
   City stop it.
 - **Clock and light.** The week starts on Monday 15 December at 09:45, in real time. The
   arrows set the speed: one arrow is real time (1×), two arrows are 60× and three arrows are
-  2400×, a day in 36 seconds. Space stops the clock and starts it again, and the keys 1, 2
-  and 3 choose the arrows. A click on the day bar sets the time. The sun follows the clock
+  4800×, a day in 18 seconds (John, 2026-12-03). Space stops the clock and starts it again,
+  and the keys 1, 2 and 3 choose the arrows. The sun follows the clock
   (`Lighting` in `src/env.js`), and at night a glow comes round the bright things
   (`src/post.js`).
 - **Planes.** Airliners land on Kai Tak (啓德) runway 13, about 89 a day, from 06:30 to 23:50. They
